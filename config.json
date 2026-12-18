@@ -1,0 +1,72 @@
+{
+  "geos": ["CR", "US"],
+  "github_queries": [
+    "ai agent mcp",
+    "automation saas",
+    "ocr invoice",
+    "context compression llm",
+    "local-first agent"
+  ],
+  "github_lookback_days": 7,
+  "github_per_query": 10,
+  "huggingface_models_limit": 20,
+  "huggingface_spaces_limit": 15,
+  "hn_queries": [
+    "Show HN",
+    "MCP",
+    "agent",
+    "micro-saas"
+  ],
+  "hn_lookback_hours": 24,
+  "hn_hits_per_query": 15,
+  "rss_feeds": [
+    {
+      "name": "Google Trends CR",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "geo": "CR"
+    },
+    {
+      "name": "Google Trends US",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "geo": "US"
+    },
+    {
+      "name": "Delfino CR",
+      "url": "https://delfino.cr/feed/",
+      "geo": "CR"
+    }
+  ],
+  "alert_threshold": 68.0,
+  "max_items_in_report": 25,
+  "commercial_keywords": {
+    "high_intent": [
+      "sinpe", "factura", "invoice", "ocr", "mcp", "saas", "b2b",
+      "billing", "stripe", "checkout", "crm", "booking", "calendar",
+      "compliance", "audit", "security", "privacy", "local-first",
+      "turismo", "hotel", "aguinaldo", "pyme", "automation", "workflow",
+      "agent", "harness", "context", "token", "cost", "pricing", "lead",
+      "docling", "pdf", "contract", "legal", "tax", "payroll", "pos"
+    ],
+    "costa_rica": [
+      "costa rica", "cr", "san josé", "san jose", "colones", "colón",
+      "bccr", "hacienda", "sinpe", "mep", "mopt", "turismo", "aguinaldo",
+      "tributación", "ccss", "camscat", "zona franca", "latam", "español"
+    ],
+    "noise_penalty": [
+      "homework", "meme", "awesome-list", "dotfiles", "wallpaper",
+      "cheat-sheet", "curated list", "test repo", "hello world"
+    ]
+  },
+  "llm_arbitration": {
+    "enabled": true,
+    "max_candidates_per_cycle": 5,
+    "min_deterministic_score": 55.0,
+    "timeout_seconds": 30,
+    "openrouter_models": [
+      "openrouter/free"
+    ],
+    "groq_model": "openai/gpt-oss-20b",
+    "gemini_model": "gemini-3.5-flash-lite",
+    "cloudflare_model": "@cf/openai/gpt-oss-20b"
+  }
+}

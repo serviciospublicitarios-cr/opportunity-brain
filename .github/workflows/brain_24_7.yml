@@ -1,0 +1,53 @@
+name: Opportunity Brain 24/7 Scout
+
+on:
+  schedule:
+    # Private repo safe default (hourly ~= 720 min/mo, well under 2,000 free min/mo):
+    - cron: '0 * * * *'
+    # Public repo (unlimited free minutes) can switch to every 15 minutes:
+    # - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Opportunity Brain cycle
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+        run: python brain.py --once
+
+      - name: Upload intelligence reports artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: opportunity-brain-reports
+          path: |
+            reports/latest_report.md
+            reports/latest_signals.json
+          retention-days: 14
+
+      - name: Persist DB and reports back to repo
+        run: |
+          git config user.name "opportunity-brain-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f data/brain.db reports/latest_report.md reports/latest_signals.json
+          git diff --staged --quiet || (git commit -m "chore(brain): update live signals [skip ci]" && git push)
