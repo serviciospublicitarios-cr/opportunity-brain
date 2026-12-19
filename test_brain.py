@@ -117,6 +117,53 @@ class OpportunityBrainTests(unittest.TestCase):
             data = json.loads(Path(meta2["report_json"]).read_text(encoding="utf-8"))
             self.assertEqual(len(data["top_signals"]), 4)
 
+    def test_thompson_weighted_consensus_uses_reputation(self) -> None:
+        """Consensus ponderado por reputación Beta(a,b) aprendida entre ciclos."""
+        sig = brain.fixture_signals()[0]
+        brain.score_signal(sig, self.config)
+
+        def fake_post(url: str, payload: dict, headers: dict | None, timeout: int) -> dict:
+            if "openrouter.ai" in url:
+                return {"choices": [{"message": {"content": '{"monetization_score": 80}'}}]}
+            if "api.groq.com" in url:
+                return {"choices": [{"message": {"content": '{"monetization_score": 90}'}}]}
+            raise AssertionError(f"Unexpected URL: {url}")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            conn = brain.init_db(Path(tmp) / "rep.db")
+            # Groq histórico muy confiable (10 aciertos, 1 fallo); OpenRouter nuevo (1,1)
+            conn.execute(
+                "INSERT INTO provider_reputation (provider, alpha, beta, updated_at) VALUES (?, ?, ?, ?)",
+                ("groq:openai/gpt-oss-20b", 10.0, 1.0, brain.iso_utc()),
+            )
+            conn.commit()
+
+            with mock.patch.dict(
+                "os.environ",
+                {"OPENROUTER_API_KEY": "k1", "GROQ_API_KEY": "k2"},
+                clear=True,
+            ):
+                arb = brain.call_free_llms_for_signal(sig, self.config, poster=fake_post, conn=conn)
+
+            w_groq = 10.0 / 11.0
+            w_or = 0.5
+            expected = round((w_groq * 90.0 + w_or * 80.0) / (w_groq + w_or), 2)
+            self.assertEqual(arb["consensus_score"], expected)
+            self.assertGreater(arb["consensus_score"], 85.0)  # pesa más el modelo confiable
+
+            # Actualización de creencias: ambos votaron bien -> alpha +1
+            row_g = conn.execute(
+                "SELECT alpha, beta FROM provider_reputation WHERE provider = ?",
+                ("groq:openai/gpt-oss-20b",),
+            ).fetchone()
+            self.assertEqual(row_g["alpha"], 11.0)
+            row_o = conn.execute(
+                "SELECT alpha, beta FROM provider_reputation WHERE provider = ?",
+                ("openrouter:openrouter/free",),
+            ).fetchone()
+            self.assertEqual((row_o["alpha"], row_o["beta"]), (2.0, 1.0))
+            conn.close()
+
     def test_load_secrets_env_file(self) -> None:
         """SECRETS.env (secure tokens file) is loaded, never overrides real env vars."""
         with tempfile.TemporaryDirectory() as tmp:

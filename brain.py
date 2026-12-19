@@ -205,10 +205,60 @@ def init_db(db_path: Path) -> sqlite3.Connection:
 
         CREATE INDEX IF NOT EXISTS idx_signals_score ON signals(score DESC);
         CREATE INDEX IF NOT EXISTS idx_signals_last_seen ON signals(last_seen_at DESC);
+
+        CREATE TABLE IF NOT EXISTS provider_reputation (
+            provider TEXT PRIMARY KEY,
+            alpha REAL NOT NULL DEFAULT 1.0,
+            beta REAL NOT NULL DEFAULT 1.0,
+            updated_at TEXT NOT NULL
+        );
         """
     )
     conn.commit()
     return conn
+
+
+def _load_reputations(conn: sqlite3.Connection | None) -> dict[str, tuple[float, float]]:
+    """Historical Beta(a,b) reputation per LLM provider (learned across cycles)."""
+    if conn is None:
+        return {}
+    try:
+        rows = conn.execute("SELECT provider, alpha, beta FROM provider_reputation").fetchall()
+    except sqlite3.Error:
+        return {}
+    return {str(r["provider"]): (float(r["alpha"]), float(r["beta"])) for r in rows}
+
+
+def _bump_reputation(
+    conn: sqlite3.Connection | None,
+    provider: str,
+    success: bool,
+) -> None:
+    """RLAIF-style belief update: valid vote -> alpha+1, error/invalid -> beta+1."""
+    if conn is None:
+        return
+    now = iso_utc()
+    row = conn.execute(
+        "SELECT alpha, beta FROM provider_reputation WHERE provider = ?",
+        (provider,),
+    ).fetchone()
+    if row is None:
+        alpha, beta = 1.0, 1.0
+    else:
+        alpha, beta = float(row["alpha"]), float(row["beta"])
+    alpha += 1.0 if success else 0.0
+    beta += 0.0 if success else 1.0
+    if row is None:
+        conn.execute(
+            "INSERT INTO provider_reputation (provider, alpha, beta, updated_at) VALUES (?, ?, ?, ?)",
+            (provider, alpha, beta, now),
+        )
+    else:
+        conn.execute(
+            "UPDATE provider_reputation SET alpha = ?, beta = ?, updated_at = ? WHERE provider = ?",
+            (alpha, beta, now, provider),
+        )
+    conn.commit()
 
 
 def fetch_github_signals(
@@ -534,10 +584,13 @@ def call_free_llms_for_signal(
     signal: Signal,
     config: dict[str, Any],
     poster: Callable[[str, dict[str, Any], dict[str, str] | None, int], dict[str, Any]] = http_post_json,
+    conn: sqlite3.Connection | None = None,
 ) -> dict[str, Any] | None:
     """
     Multi-model arbitrator using whichever free-tier API keys exist in env vars
     (loaded from SECRETS.env locally, or GitHub Actions Secrets in the cloud).
+    Consensus is weighted by each provider's historical Beta(a,b) reputation
+    (confidence = a/(a+b), learned across cycles — RLAIF without retraining).
     Never fails the pipeline if no keys are configured or a provider returns 429.
     """
     arb_cfg = config.get("llm_arbitration", {})
@@ -547,11 +600,13 @@ def call_free_llms_for_signal(
     prompt = build_arbitration_prompt(signal)
     votes: list[dict[str, Any]] = []
     errors: list[str] = []
+    attempts: set[str] = set()
 
     # 1. OpenRouter (:free open-weight models or custom model slug)
     or_key = os.environ.get("OPENROUTER_API_KEY")
     if or_key:
         for model_id in arb_cfg.get("openrouter_models", ["openrouter/free"]):
+            attempts.add(f"openrouter:{model_id}")
             try:
                 resp = poster(
                     "https://openrouter.ai/api/v1/chat/completions",
@@ -575,6 +630,7 @@ def call_free_llms_for_signal(
     groq_key = os.environ.get("GROQ_API_KEY")
     if groq_key:
         groq_model = arb_cfg.get("groq_model", "openai/gpt-oss-20b")
+        attempts.add(f"groq:{groq_model}")
         try:
             resp = poster(
                 "https://api.groq.com/openai/v1/chat/completions",
@@ -598,6 +654,7 @@ def call_free_llms_for_signal(
     gemini_key = os.environ.get("GEMINI_API_KEY")
     if gemini_key:
         gemini_model = arb_cfg.get("gemini_model", "gemini-3.5-flash-lite")
+        attempts.add(f"gemini:{gemini_model}")
         try:
             url = (
                 f"https://generativelanguage.googleapis.com/v1beta/models/"
@@ -625,6 +682,7 @@ def call_free_llms_for_signal(
     cf_tok = os.environ.get("CLOUDFLARE_API_TOKEN")
     if cf_acc and cf_tok:
         cf_model = arb_cfg.get("cloudflare_model", "@cf/openai/gpt-oss-20b")
+        attempts.add(f"cloudflare:{cf_model}")
         try:
             url = f"https://api.cloudflare.com/client/v4/accounts/{cf_acc}/ai/run/{cf_model}"
             resp = poster(
@@ -643,15 +701,28 @@ def call_free_llms_for_signal(
 
     if not votes and not errors:
         return None
+
+    # Reputation-weighted consensus (Beta a/(a+b) per provider, learned over cycles)
+    reputations = _load_reputations(conn)
+    weighted_sum = 0.0
+    weight_total = 0.0
+    for v in votes:
+        score = v.get("monetization_score")
+        if not isinstance(score, (int, float)):
+            continue
+        alpha, beta = reputations.get(str(v.get("_provider", "unknown")), (1.0, 1.0))
+        weight = max(0.05, alpha / (alpha + beta))
+        weighted_sum += weight * float(score)
+        weight_total += weight
+    consensus = round(weighted_sum / weight_total, 2) if weight_total > 0 else None
+
+    # Persist belief updates: valid vote -> alpha+1, attempted-but-failed -> beta+1
+    voted_providers = {str(v.get("_provider", "")) for v in votes}
+    for provider in sorted(attempts):
+        _bump_reputation(conn, provider, success=provider in voted_providers)
+
     if not votes:
         return {"consensus_score": None, "votes": [], "errors": errors}
-
-    scores = [
-        float(v["monetization_score"])
-        for v in votes
-        if isinstance(v.get("monetization_score"), (int, float))
-    ]
-    consensus = round(sum(scores) / len(scores), 2) if scores else None
     return {
         "consensus_score": consensus,
         "vote_count": len(votes),
@@ -905,7 +976,7 @@ def run_cycle(
     min_score = float(arb_cfg.get("min_deterministic_score", 55.0))
     candidates = [s for s in scored if s.score >= min_score][:max_cand]
     for sig in candidates:
-        arb = call_free_llms_for_signal(sig, config)
+        arb = call_free_llms_for_signal(sig, config, conn=conn)
         if arb is not None:
             sig.arbitration = arb
 
