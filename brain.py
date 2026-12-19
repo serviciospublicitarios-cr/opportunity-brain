@@ -971,10 +971,20 @@ def run_cycle(
     scored.sort(key=lambda s: s.score, reverse=True)
 
     # Optional multi-model free-tier arbitration on top candidates only (saves RPM/RPD!)
+    # Each signal is arbitrated ONCE: signals already holding an arbitration in the
+    # DB are skipped so we never exceed free-tier daily quotas (e.g. OpenRouter 50/día).
     arb_cfg = config.get("llm_arbitration", {})
     max_cand = int(arb_cfg.get("max_candidates_per_cycle", 5))
     min_score = float(arb_cfg.get("min_deterministic_score", 55.0))
-    candidates = [s for s in scored if s.score >= min_score][:max_cand]
+    already_arbitrated = {
+        str(row["uid"])
+        for row in conn.execute("SELECT uid FROM signals WHERE arbitration_json IS NOT NULL")
+    }
+    candidates = [
+        s
+        for s in scored
+        if s.score >= min_score and s.uid() not in already_arbitrated
+    ][:max_cand]
     for sig in candidates:
         arb = call_free_llms_for_signal(sig, config, conn=conn)
         if arb is not None:
