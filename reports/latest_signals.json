@@ -1,10 +1,10 @@
 {
   "run": {
-    "started_at": "2026-12-19T18:29:41Z",
-    "finished_at": "2026-12-19T18:29:46Z",
+    "started_at": "2026-12-19T19:29:03Z",
+    "finished_at": "2026-12-19T19:29:13Z",
     "fetched_count": 171,
-    "new_count": 34,
-    "alert_count": 1,
+    "new_count": 27,
+    "alert_count": 0,
     "errors": []
   },
   "top_signals": [
@@ -122,6 +122,31 @@
     },
     {
       "source": "hackernews",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "summary": "HN points=60, comments=17.",
+      "published_at": "2026-12-19T16:58:16Z",
+      "metrics": {
+        "points": 60,
+        "comments": 17
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 71.52,
+      "score_breakdown": {
+        "traction": 36.38,
+        "recency": 24.14,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T19:29:13Z"
+    },
+    {
+      "source": "hackernews",
       "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "url": "https://arxiv.org/abs/2612.28930",
       "summary": "HN points=88, comments=8.",
@@ -146,39 +171,14 @@
       "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
-      "source": "hackernews",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "HN points=39, comments=12.",
-      "published_at": "2026-12-19T16:58:16Z",
-      "metrics": {
-        "points": 39,
-        "comments": 12
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 69.1,
-      "score_breakdown": {
-        "traction": 33.63,
-        "recency": 24.48,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
-    },
-    {
       "source": "github",
-      "title": "ftooling/fcode (179 stars)",
+      "title": "ftooling/fcode (180 stars)",
       "url": "https://github.com/ftooling/fcode",
       "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
       "published_at": "2026-12-17T20:32:54Z",
       "metrics": {
-        "stars": 179,
-        "forks": 1,
+        "stars": 180,
+        "forks": 2,
         "open_issues": 1
       },
       "tags": [
@@ -191,16 +191,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 68.0,
+      "score": 67.91,
       "score_breakdown": {
-        "traction": 38.3,
-        "recency": 13.21,
+        "traction": 38.38,
+        "recency": 13.03,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "github",
@@ -223,25 +223,25 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.64,
+      "score": 67.56,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.64,
+        "recency": 5.56,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (132 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (133 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 132,
+        "stars": 133,
         "forks": 22,
         "open_issues": 1
       },
@@ -255,16 +255,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.74,
+      "score": 65.7,
       "score_breakdown": {
-        "traction": 37.71,
-        "recency": 6.03,
+        "traction": 37.75,
+        "recency": 5.95,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "rss",
@@ -294,12 +294,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (819 stars)",
+      "title": "huizhi-ai/AI-IAM (820 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 819,
+        "stars": 820,
         "forks": 38,
         "open_issues": 13
       },
@@ -313,48 +313,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.56,
+      "score": 64.45,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 8.06,
+        "recency": 7.95,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
-    },
-    {
-      "source": "github",
-      "title": "Bndrwe/bob (856 stars)",
-      "url": "https://github.com/Bndrwe/bob",
-      "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
-      "published_at": "2026-12-18T20:56:48Z",
-      "metrics": {
-        "stars": 856,
-        "forks": 77,
-        "open_issues": 12
-      },
-      "tags": [
-        "github",
-        "python",
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp"
-      ],
-      "score": 64.03,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 18.53,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "hackernews",
@@ -382,6 +350,38 @@
       "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
+      "source": "github",
+      "title": "Bndrwe/bob (938 stars)",
+      "url": "https://github.com/Bndrwe/bob",
+      "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "published_at": "2026-12-18T20:56:48Z",
+      "metrics": {
+        "stars": 938,
+        "forks": 82,
+        "open_issues": 12
+      },
+      "tags": [
+        "github",
+        "python",
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp"
+      ],
+      "score": 63.78,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 18.28,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T19:29:13Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends US] josh brolin",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -406,6 +406,84 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T17:23:45Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] barcelona - real sociedad",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.89,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.89,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T19:29:13Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] tell me about the recent earthquakes near simi valley and rancho palos verdes in southern california.",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 10:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.77,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.77,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T19:29:13Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] weather forecast",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.72,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.72,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "rss",
@@ -480,27 +558,27 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 58.98,
+      "score": 58.83,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 10.84,
+        "recency": 10.69,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "hf_model",
       "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 277 | Trending: 253.0",
+      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 288 | Trending: 261.0",
       "published_at": "2026-12-18T22:10:22.000Z",
       "metrics": {
-        "likes": 277,
+        "likes": 288,
         "downloads": 134024,
-        "trending_score": 253.0
+        "trending_score": 261.0
       },
       "tags": [
         "hf_model",
@@ -511,16 +589,16 @@
         "muse_glimmer",
         "image-text-to-text"
       ],
-      "score": 58.85,
+      "score": 58.59,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.85,
+        "recency": 18.59,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "rss",
@@ -537,16 +615,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 58.48,
+      "score": 58.16,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.6,
+        "recency": 23.27,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "rss",
@@ -563,16 +641,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 58.48,
+      "score": 58.16,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.6,
+        "recency": 23.27,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
+      "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
       "source": "hackernews",
@@ -601,32 +679,6 @@
     },
     {
       "source": "rss",
-      "title": "[Delfino CR] La captura del SINPE no es un pago",
-      "url": "https://delfino.cr/2026/12/la-captura-del-sinpe-no-es-un-pago",
-      "summary": "A cinco años de la advertencia del Banco Central, el problema no es la tecnología, sino que quien atiende la caja sigue sin tener cómo verificar en tiempo real si el dinero realmente entró.",
-      "published_at": "Sat, 19 Dec 2026 18:27:37 GMT",
-      "metrics": {
-        "approx_traffic": 0,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "delfino_cr",
-        "cr"
-      ],
-      "score": 57.49,
-      "score_breakdown": {
-        "traction": 18.0,
-        "recency": 24.99,
-        "commercial": 5.5,
-        "local_boost": 9.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T18:29:46Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] ind vs sl",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 5000+.",
@@ -650,64 +702,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T08:32:38Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] lecce vs inter",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Fri, 18 Dec 2026 11:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 56.83,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 24.46,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "LambdaTest/embody (111 stars)",
-      "url": "https://github.com/LambdaTest/embody",
-      "summary": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.",
-      "published_at": "2026-12-14T10:20:03Z",
-      "metrics": {
-        "stars": 111,
-        "forks": 5,
-        "open_issues": 3
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-sandbox",
-        "agent-skills",
-        "ai-agents",
-        "android",
-        "android-emulator",
-        "browser-automation"
-      ],
-      "score": 56.47,
-      "score_breakdown": {
-        "traction": 35.57,
-        "recency": 4.4,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
     }
   ]
 }
