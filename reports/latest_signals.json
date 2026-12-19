@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T15:26:32Z",
-    "finished_at": "2026-12-19T15:26:38Z",
+    "started_at": "2026-12-19T16:28:20Z",
+    "finished_at": "2026-12-19T16:28:24Z",
     "fetched_count": 171,
-    "new_count": 29,
+    "new_count": 27,
     "alert_count": 0,
     "errors": []
   },
@@ -147,12 +147,12 @@
     },
     {
       "source": "github",
-      "title": "ftooling/fcode (178 stars)",
+      "title": "ftooling/fcode (179 stars)",
       "url": "https://github.com/ftooling/fcode",
       "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
       "published_at": "2026-12-17T20:32:54Z",
       "metrics": {
-        "stars": 178,
+        "stars": 179,
         "forks": 1,
         "open_issues": 0
       },
@@ -166,25 +166,25 @@
         "mcp",
         "ratatui"
       ],
-      "score": 68.54,
+      "score": 68.38,
       "score_breakdown": {
-        "traction": 38.26,
-        "recency": 13.78,
+        "traction": 38.3,
+        "recency": 13.58,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "github",
-      "title": "icodehq/icode-dive (563 stars)",
+      "title": "icodehq/icode-dive (565 stars)",
       "url": "https://github.com/icodehq/icode-dive",
       "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
       "published_at": "2026-12-15T07:17:07Z",
       "metrics": {
-        "stars": 563,
+        "stars": 565,
         "forks": 24,
         "open_issues": 3
       },
@@ -198,25 +198,25 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.88,
+      "score": 67.8,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.88,
+        "recency": 5.8,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (128 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (130 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 128,
+        "stars": 130,
         "forks": 22,
         "open_issues": 0
       },
@@ -230,25 +230,25 @@
         "macos",
         "mcp"
       ],
-      "score": 65.85,
+      "score": 65.84,
       "score_breakdown": {
-        "traction": 37.55,
-        "recency": 6.29,
+        "traction": 37.63,
+        "recency": 6.2,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (816 stars)",
+      "title": "huizhi-ai/AI-IAM (818 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 816,
+        "stars": 818,
         "forks": 38,
         "open_issues": 13
       },
@@ -262,16 +262,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.91,
+      "score": 64.79,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 8.41,
+        "recency": 8.29,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "rss",
@@ -298,6 +298,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "github",
+      "title": "Bndrwe/bob (674 stars)",
+      "url": "https://github.com/Bndrwe/bob",
+      "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "published_at": "2026-12-18T20:56:48Z",
+      "metrics": {
+        "stars": 674,
+        "forks": 58,
+        "open_issues": 9
+      },
+      "tags": [
+        "github",
+        "python",
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp"
+      ],
+      "score": 64.56,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 19.06,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "hackernews",
@@ -371,16 +403,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 59.45,
+      "score": 59.28,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 11.31,
+        "recency": 11.15,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "rss",
@@ -407,6 +439,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T10:25:58Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester city - hull city",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 59.15,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 24.27,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "hackernews",
@@ -458,32 +516,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T08:32:38Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] manchester city - hull city",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 56.87,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 24.62,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "rss",
@@ -558,16 +590,16 @@
         "github",
         "swift"
       ],
-      "score": 56.46,
+      "score": 56.29,
       "score_breakdown": {
         "traction": 33.38,
-        "recency": 12.08,
+        "recency": 11.91,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "github",
@@ -590,26 +622,26 @@
         "knowledge-graph",
         "local-first"
       ],
-      "score": 56.14,
+      "score": 56.09,
       "score_breakdown": {
         "traction": 30.84,
-        "recency": 3.3,
+        "recency": 3.25,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "github",
-      "title": "nexu-io/opentv (1582 stars)",
+      "title": "nexu-io/opentv (1589 stars)",
       "url": "https://github.com/nexu-io/opentv",
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "published_at": "2026-12-14T16:35:31Z",
       "metrics": {
-        "stars": 1582,
-        "forks": 332,
+        "stars": 1589,
+        "forks": 335,
         "open_issues": 37
       },
       "tags": [
@@ -622,16 +654,16 @@
         "codex",
         "deepseek"
       ],
-      "score": 55.8,
+      "score": 55.73,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 4.8,
+        "recency": 4.73,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
+      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "hackernews",
@@ -683,32 +715,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T14:26:00Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] alonso solís",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Fri, 18 Dec 2026 15:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.78,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 19.9,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
     }
   ]
 }
