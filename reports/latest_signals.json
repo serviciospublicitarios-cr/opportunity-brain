@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T16:28:20Z",
-    "finished_at": "2026-12-19T16:28:24Z",
+    "started_at": "2026-12-19T17:23:39Z",
+    "finished_at": "2026-12-19T17:23:46Z",
     "fetched_count": 171,
-    "new_count": 27,
+    "new_count": 29,
     "alert_count": 0,
     "errors": []
   },
@@ -166,16 +166,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 68.38,
+      "score": 68.21,
       "score_breakdown": {
         "traction": 38.3,
-        "recency": 13.58,
+        "recency": 13.41,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "github",
@@ -198,25 +198,25 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.8,
+      "score": 67.73,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.8,
+        "recency": 5.73,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (130 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (132 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 130,
+        "stars": 132,
         "forks": 22,
         "open_issues": 0
       },
@@ -232,14 +232,14 @@
       ],
       "score": 65.84,
       "score_breakdown": {
-        "traction": 37.63,
-        "recency": 6.2,
+        "traction": 37.71,
+        "recency": 6.12,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "github",
@@ -262,16 +262,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.79,
+      "score": 64.68,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 8.29,
+        "recency": 8.18,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "rss",
@@ -301,14 +301,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (674 stars)",
+      "title": "Bndrwe/bob (760 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 674,
-        "forks": 58,
-        "open_issues": 9
+        "stars": 760,
+        "forks": 68,
+        "open_issues": 15
       },
       "tags": [
         "github",
@@ -320,16 +320,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 64.56,
+      "score": 64.32,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 19.06,
+        "recency": 18.82,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "hackernews",
@@ -358,6 +358,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] josh brolin",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sat, 19 Dec 2026 09:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 62.5,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.86,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T17:23:45Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] earthquake",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
@@ -381,38 +407,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "github",
-      "title": "Jingran96/jr-agent (106 stars)",
-      "url": "https://github.com/Jingran96/jr-agent",
-      "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
-      "published_at": "2026-12-17T06:18:27Z",
-      "metrics": {
-        "stars": 106,
-        "forks": 30,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "dashboard",
-        "indie-hacker",
-        "local-first"
-      ],
-      "score": 59.28,
-      "score_breakdown": {
-        "traction": 37.14,
-        "recency": 11.15,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
     },
     {
       "source": "rss",
@@ -441,6 +435,38 @@
       "last_seen_at": "2026-12-19T10:25:58Z"
     },
     {
+      "source": "github",
+      "title": "Jingran96/jr-agent (106 stars)",
+      "url": "https://github.com/Jingran96/jr-agent",
+      "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
+      "published_at": "2026-12-17T06:18:27Z",
+      "metrics": {
+        "stars": 106,
+        "forks": 30,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "javascript",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "indie-hacker",
+        "local-first"
+      ],
+      "score": 59.14,
+      "score_breakdown": {
+        "traction": 37.14,
+        "recency": 11.0,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T17:23:45Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] manchester city - hull city",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -455,16 +481,42 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 59.15,
+      "score": 58.84,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 24.27,
+        "recency": 23.96,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] finca",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 58.84,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.96,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "hackernews",
@@ -590,16 +642,16 @@
         "github",
         "swift"
       ],
-      "score": 56.29,
+      "score": 56.14,
       "score_breakdown": {
         "traction": 33.38,
-        "recency": 11.91,
+        "recency": 11.76,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "github",
@@ -622,27 +674,27 @@
         "knowledge-graph",
         "local-first"
       ],
-      "score": 56.09,
+      "score": 56.05,
       "score_breakdown": {
         "traction": 30.84,
-        "recency": 3.25,
+        "recency": 3.21,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
       "source": "github",
-      "title": "nexu-io/opentv (1589 stars)",
+      "title": "nexu-io/opentv (1593 stars)",
       "url": "https://github.com/nexu-io/opentv",
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "published_at": "2026-12-14T16:35:31Z",
       "metrics": {
-        "stars": 1589,
-        "forks": 335,
-        "open_issues": 37
+        "stars": 1593,
+        "forks": 336,
+        "open_issues": 36
       },
       "tags": [
         "github",
@@ -654,67 +706,16 @@
         "codex",
         "deepseek"
       ],
-      "score": 55.73,
+      "score": 55.67,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 4.73,
+        "recency": 4.67,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T16:28:24Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic Expands Blocks on LLM Research",
-      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "summary": "HN points=22, comments=3.",
-      "published_at": "2026-12-19T04:20:40Z",
-      "metrics": {
-        "points": 22,
-        "comments": 3
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 55.47,
-      "score_breakdown": {
-        "traction": 28.54,
-        "recency": 21.43,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T15:26:38Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] japón",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Fri, 18 Dec 2026 14:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.97,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 20.08,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T17:23:45Z"
     }
   ]
 }
