@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T10:25:54Z",
-    "finished_at": "2026-12-19T10:25:58Z",
+    "started_at": "2026-12-19T11:25:13Z",
+    "finished_at": "2026-12-19T11:25:18Z",
     "fetched_count": 171,
-    "new_count": 16,
+    "new_count": 20,
     "alert_count": 0,
     "errors": []
   },
@@ -124,26 +124,26 @@
       "source": "hackernews",
       "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "url": "https://arxiv.org/abs/2612.28930",
-      "summary": "HN points=87, comments=8.",
+      "summary": "HN points=88, comments=8.",
       "published_at": "2026-12-18T22:32:29Z",
       "metrics": {
-        "points": 87,
+        "points": 88,
         "comments": 8
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 69.64,
+      "score": 69.42,
       "score_breakdown": {
-        "traction": 37.45,
-        "recency": 21.19,
+        "traction": 37.52,
+        "recency": 20.9,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "github",
@@ -166,16 +166,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 69.53,
+      "score": 69.33,
       "score_breakdown": {
         "traction": 38.26,
-        "recency": 14.77,
+        "recency": 14.57,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "github",
@@ -198,25 +198,25 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 68.31,
+      "score": 68.22,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 6.31,
+        "recency": 6.22,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (121 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (125 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 121,
+        "stars": 125,
         "forks": 21,
         "open_issues": 0
       },
@@ -230,26 +230,26 @@
         "macos",
         "mcp"
       ],
-      "score": 65.95,
+      "score": 66.02,
       "score_breakdown": {
-        "traction": 37.2,
-        "recency": 6.74,
+        "traction": 37.37,
+        "recency": 6.65,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (800 stars)",
+      "title": "huizhi-ai/AI-IAM (808 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 800,
-        "forks": 37,
+        "stars": 808,
+        "forks": 38,
         "open_issues": 13
       },
       "tags": [
@@ -262,16 +262,42 @@
         "mcp",
         "oauth2"
       ],
-      "score": 65.51,
+      "score": 65.39,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 9.01,
+        "recency": 8.89,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] earthquake now",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 64.68,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.68,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "hackernews",
@@ -319,16 +345,42 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 60.26,
+      "score": 60.09,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 12.12,
+        "recency": 11.96,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] earthquake",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.68,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.68,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "rss",
@@ -350,32 +402,6 @@
         "traction": 35.0,
         "recency": 24.23,
         "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
-    },
-    {
-      "source": "github",
-      "title": "wrong-nebula/glide (74 stars)",
-      "url": "https://github.com/wrong-nebula/glide",
-      "summary": "Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror",
-      "published_at": "2026-12-17T11:04:24Z",
-      "metrics": {
-        "stars": 74,
-        "forks": 7,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "swift"
-      ],
-      "score": 57.33,
-      "score_breakdown": {
-        "traction": 33.38,
-        "recency": 12.95,
-        "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
@@ -407,6 +433,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T08:32:38Z"
+    },
+    {
+      "source": "github",
+      "title": "wrong-nebula/glide (74 stars)",
+      "url": "https://github.com/wrong-nebula/glide",
+      "summary": "Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror",
+      "published_at": "2026-12-17T11:04:24Z",
+      "metrics": {
+        "stars": 74,
+        "forks": 7,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "swift"
+      ],
+      "score": 57.16,
+      "score_breakdown": {
+        "traction": 33.38,
+        "recency": 12.77,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "rss",
@@ -455,41 +507,16 @@
         "android-emulator",
         "browser-automation"
       ],
-      "score": 56.79,
+      "score": 56.72,
       "score_breakdown": {
         "traction": 35.57,
-        "recency": 4.72,
+        "recency": 4.65,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic Expands Blocks on LLM Research",
-      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "summary": "HN points=20, comments=3.",
-      "published_at": "2026-12-19T04:20:40Z",
-      "metrics": {
-        "points": 20,
-        "comments": 3
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 56.48,
-      "score_breakdown": {
-        "traction": 28.01,
-        "recency": 22.97,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "github",
@@ -512,27 +539,52 @@
         "knowledge-graph",
         "local-first"
       ],
-      "score": 56.38,
+      "score": 56.33,
       "score_breakdown": {
         "traction": 30.84,
-        "recency": 3.54,
+        "recency": 3.49,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "summary": "HN points=20, comments=3.",
+      "published_at": "2026-12-19T04:20:40Z",
+      "metrics": {
+        "points": 20,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 56.17,
+      "score_breakdown": {
+        "traction": 28.01,
+        "recency": 22.66,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "github",
-      "title": "nexu-io/opentv (1540 stars)",
+      "title": "nexu-io/opentv (1545 stars)",
       "url": "https://github.com/nexu-io/opentv",
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "published_at": "2026-12-14T16:35:31Z",
       "metrics": {
-        "stars": 1540,
-        "forks": 322,
-        "open_issues": 46
+        "stars": 1545,
+        "forks": 325,
+        "open_issues": 48
       },
       "tags": [
         "github",
@@ -544,16 +596,41 @@
         "codex",
         "deepseek"
       ],
-      "score": 56.14,
+      "score": 56.07,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.14,
+        "recency": 5.07,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "summary": "HN points=11, comments=5. I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see  https:&#x2F;&#x2F;tradernews.fyi  and  https:&#x2F;&#x2F;venturenews.fyi ). ML News ( https:&#x2F;&#x2F;mlnews.fyi&#x2F; ) is for ML. Every day it finds interesting ML papers,",
+      "published_at": "2026-12-19T07:25:36Z",
+      "metrics": {
+        "points": 11,
+        "comments": 5
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 55.19,
+      "score_breakdown": {
+        "traction": 26.03,
+        "recency": 23.65,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "rss",
@@ -570,16 +647,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 55.02,
+      "score": 54.74,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 20.13,
+        "recency": 19.86,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
       "source": "rss",
@@ -628,94 +705,16 @@
         "knowledge-base",
         "markdown"
       ],
-      "score": 54.36,
+      "score": 54.27,
       "score_breakdown": {
         "traction": 31.17,
-        "recency": 6.69,
+        "recency": 6.6,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] laura fernández delgado",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Fri, 18 Dec 2026 17:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.34,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 22.08,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] nicaragua",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Thu, 17 Dec 2026 18:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.25,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 19.36,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] chris hemsworth",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Fri, 18 Dec 2026 22:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 53.72,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.83,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T06:39:06Z"
+      "last_seen_at": "2026-12-19T11:25:18Z"
     }
   ]
 }
