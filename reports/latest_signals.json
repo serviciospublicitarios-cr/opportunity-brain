@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T20:26:58Z",
-    "finished_at": "2026-12-19T20:27:04Z",
+    "started_at": "2026-12-19T21:24:50Z",
+    "finished_at": "2026-12-19T21:24:54Z",
     "fetched_count": 171,
-    "new_count": 23,
+    "new_count": 18,
     "alert_count": 0,
     "errors": []
   },
@@ -95,6 +95,31 @@
       "last_seen_at": "2026-12-18T20:33:18Z"
     },
     {
+      "source": "hackernews",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "summary": "HN points=81, comments=22.",
+      "published_at": "2026-12-19T16:58:16Z",
+      "metrics": {
+        "points": 81,
+        "comments": 22
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 72.83,
+      "score_breakdown": {
+        "traction": 38.33,
+        "recency": 23.5,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T21:24:54Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] calendario escolar mep 2027",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -119,31 +144,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "HN points=74, comments=18.",
-      "published_at": "2026-12-19T16:58:16Z",
-      "metrics": {
-        "points": 74,
-        "comments": 18
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 72.34,
-      "score_breakdown": {
-        "traction": 37.52,
-        "recency": 23.82,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "hackernews",
@@ -191,16 +191,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 67.74,
+      "score": 67.57,
       "score_breakdown": {
         "traction": 38.38,
-        "recency": 12.85,
+        "recency": 12.68,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
+      "last_seen_at": "2026-12-19T21:24:54Z"
     },
     {
       "source": "github",
@@ -223,16 +223,41 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.49,
+      "score": 67.42,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.49,
+        "recency": 5.42,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
+      "last_seen_at": "2026-12-19T21:24:54Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "summary": "HN points=70, comments=17.",
+      "published_at": "2026-12-19T19:26:41Z",
+      "metrics": {
+        "points": 70,
+        "comments": 17
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 66.96,
+      "score_breakdown": {
+        "traction": 37.14,
+        "recency": 24.33,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T21:24:54Z"
     },
     {
       "source": "github",
@@ -255,16 +280,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.66,
+      "score": 65.58,
       "score_breakdown": {
         "traction": 37.79,
-        "recency": 5.87,
+        "recency": 5.79,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
+      "last_seen_at": "2026-12-19T21:24:54Z"
     },
     {
       "source": "rss",
@@ -281,16 +306,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 65.56,
+      "score": 65.23,
       "score_breakdown": {
         "traction": 35.0,
-        "recency": 24.56,
+        "recency": 24.23,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
+      "last_seen_at": "2026-12-19T21:24:54Z"
     },
     {
       "source": "rss",
@@ -320,12 +345,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (820 stars)",
+      "title": "huizhi-ai/AI-IAM (821 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 820,
+        "stars": 821,
         "forks": 38,
         "open_issues": 13
       },
@@ -339,16 +364,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.34,
+      "score": 64.24,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.84,
+        "recency": 7.74,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
+      "last_seen_at": "2026-12-19T21:24:54Z"
     },
     {
       "source": "hackernews",
@@ -377,14 +402,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (998 stars)",
+      "title": "Bndrwe/bob (1059 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 998,
-        "forks": 90,
-        "open_issues": 16
+        "stars": 1059,
+        "forks": 93,
+        "open_issues": 19
       },
       "tags": [
         "github",
@@ -396,41 +421,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 63.54,
+      "score": 63.3,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.04,
+        "recency": 17.8,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=40, comments=7.",
-      "published_at": "2026-12-19T19:26:41Z",
-      "metrics": {
-        "points": 40,
-        "comments": 7
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 63.01,
-      "score_breakdown": {
-        "traction": 32.86,
-        "recency": 24.65,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
+      "last_seen_at": "2026-12-19T21:24:54Z"
     },
     {
       "source": "rss",
@@ -634,47 +634,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 58.69,
+      "score": 58.55,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 10.55,
+        "recency": 10.41,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
-    },
-    {
-      "source": "hf_model",
-      "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 293 | Trending: 264.0",
-      "published_at": "2026-12-18T22:10:22.000Z",
-      "metrics": {
-        "likes": 293,
-        "downloads": 134024,
-        "trending_score": 264.0
-      },
-      "tags": [
-        "hf_model",
-        "transformers",
-        "gguf",
-        "unsloth",
-        "meta",
-        "muse_glimmer",
-        "image-text-to-text"
-      ],
-      "score": 58.35,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 18.35,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
+      "last_seen_at": "2026-12-19T21:24:54Z"
     },
     {
       "source": "rss",
@@ -701,6 +670,37 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T19:29:13Z"
+    },
+    {
+      "source": "hf_model",
+      "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 305 | Trending: 272.0",
+      "published_at": "2026-12-18T22:10:22.000Z",
+      "metrics": {
+        "likes": 305,
+        "downloads": 134024,
+        "trending_score": 272.0
+      },
+      "tags": [
+        "hf_model",
+        "transformers",
+        "gguf",
+        "unsloth",
+        "meta",
+        "muse_glimmer",
+        "image-text-to-text"
+      ],
+      "score": 58.1,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 18.1,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T21:24:54Z"
     }
   ]
 }
