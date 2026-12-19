@@ -1,7 +1,7 @@
 {
   "run": {
-    "started_at": "2026-12-19T11:25:13Z",
-    "finished_at": "2026-12-19T11:25:18Z",
+    "started_at": "2026-12-19T12:35:42Z",
+    "finished_at": "2026-12-19T12:35:47Z",
     "fetched_count": 171,
     "new_count": 20,
     "alert_count": 0,
@@ -166,16 +166,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 69.33,
+      "score": 69.09,
       "score_breakdown": {
         "traction": 38.26,
-        "recency": 14.57,
+        "recency": 14.33,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "github",
@@ -198,25 +198,25 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 68.22,
+      "score": 68.12,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 6.22,
+        "recency": 6.12,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (125 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (126 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 125,
+        "stars": 126,
         "forks": 21,
         "open_issues": 0
       },
@@ -230,25 +230,25 @@
         "macos",
         "mcp"
       ],
-      "score": 66.02,
+      "score": 65.96,
       "score_breakdown": {
-        "traction": 37.37,
-        "recency": 6.65,
+        "traction": 37.41,
+        "recency": 6.54,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (808 stars)",
+      "title": "huizhi-ai/AI-IAM (811 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 808,
+        "stars": 811,
         "forks": 38,
         "open_issues": 13
       },
@@ -262,16 +262,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 65.39,
+      "score": 65.25,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 8.89,
+        "recency": 8.75,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "rss",
@@ -345,16 +345,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 60.09,
+      "score": 59.9,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 11.96,
+        "recency": 11.76,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "rss",
@@ -409,6 +409,31 @@
       "last_seen_at": "2026-12-19T10:25:58Z"
     },
     {
+      "source": "hackernews",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "summary": "HN points=15, comments=10. I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see  https:&#x2F;&#x2F;tradernews.fyi  and  https:&#x2F;&#x2F;venturenews.fyi ). ML News ( https:&#x2F;&#x2F;mlnews.fyi&#x2F; ) is for ML. Every day it finds interesting ML papers,",
+      "published_at": "2026-12-19T07:25:36Z",
+      "metrics": {
+        "points": 15,
+        "comments": 10
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 57.99,
+      "score_breakdown": {
+        "traction": 29.22,
+        "recency": 23.27,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T12:35:47Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends US] ind vs sl",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -449,16 +474,16 @@
         "github",
         "swift"
       ],
-      "score": 57.16,
+      "score": 56.95,
       "score_breakdown": {
         "traction": 33.38,
-        "recency": 12.77,
+        "recency": 12.57,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "rss",
@@ -507,16 +532,16 @@
         "android-emulator",
         "browser-automation"
       ],
-      "score": 56.72,
+      "score": 56.65,
       "score_breakdown": {
         "traction": 35.57,
-        "recency": 4.65,
+        "recency": 4.58,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "github",
@@ -539,16 +564,48 @@
         "knowledge-graph",
         "local-first"
       ],
-      "score": 56.33,
+      "score": 56.27,
       "score_breakdown": {
         "traction": 30.84,
-        "recency": 3.49,
+        "recency": 3.43,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
+    },
+    {
+      "source": "github",
+      "title": "nexu-io/opentv (1558 stars)",
+      "url": "https://github.com/nexu-io/opentv",
+      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "published_at": "2026-12-14T16:35:31Z",
+      "metrics": {
+        "stars": 1558,
+        "forks": 327,
+        "open_issues": 45
+      },
+      "tags": [
+        "github",
+        "typescript",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek"
+      ],
+      "score": 55.99,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 4.99,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "hackernews",
@@ -564,80 +621,23 @@
         "hackernews",
         "mcp"
       ],
-      "score": 56.17,
+      "score": 55.8,
       "score_breakdown": {
         "traction": 28.01,
-        "recency": 22.66,
+        "recency": 22.29,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "github",
-      "title": "nexu-io/opentv (1545 stars)",
-      "url": "https://github.com/nexu-io/opentv",
-      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "published_at": "2026-12-14T16:35:31Z",
-      "metrics": {
-        "stars": 1545,
-        "forks": 325,
-        "open_issues": 48
-      },
-      "tags": [
-        "github",
-        "typescript",
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "claude-code",
-        "codex",
-        "deepseek"
-      ],
-      "score": 56.07,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 5.07,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi/",
-      "summary": "HN points=11, comments=5. I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see  https:&#x2F;&#x2F;tradernews.fyi  and  https:&#x2F;&#x2F;venturenews.fyi ). ML News ( https:&#x2F;&#x2F;mlnews.fyi&#x2F; ) is for ML. Every day it finds interesting ML papers,",
-      "published_at": "2026-12-19T07:25:36Z",
-      "metrics": {
-        "points": 11,
-        "comments": 5
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 55.19,
-      "score_breakdown": {
-        "traction": 26.03,
-        "recency": 23.65,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] bayern - werder bremen",
+      "title": "[Google Trends CR] japón",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
-      "published_at": "Fri, 18 Dec 2026 10:50:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 14:40:00 -0800",
       "metrics": {
         "approx_traffic": 2000,
         "geo": "CR"
@@ -647,16 +647,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 54.74,
+      "score": 55.49,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 19.86,
+        "recency": 20.6,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     },
     {
       "source": "rss",
@@ -685,36 +685,30 @@
       "last_seen_at": "2026-12-18T20:33:33Z"
     },
     {
-      "source": "github",
-      "title": "youcan-huang/brainos (42 stars)",
-      "url": "https://github.com/youcan-huang/brainos",
-      "summary": "BrainOS — Personal Context OS: A Local-First, Human-in-the-Loop Second Brain Base for AI Agents",
-      "published_at": "2026-12-15T11:32:19Z",
+      "source": "rss",
+      "title": "[Google Trends CR] bayern - werder bremen",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Fri, 18 Dec 2026 10:50:00 -0800",
       "metrics": {
-        "stars": 42,
-        "forks": 12,
-        "open_issues": 1
+        "approx_traffic": 2000,
+        "geo": "CR"
       },
       "tags": [
-        "github",
-        "unknown",
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "knowledge-base",
-        "markdown"
+        "rss",
+        "google_trends_cr",
+        "cr"
       ],
-      "score": 54.27,
+      "score": 54.42,
       "score_breakdown": {
-        "traction": 31.17,
-        "recency": 6.6,
-        "commercial": 16.5,
-        "local_boost": 0.0,
+        "traction": 28.89,
+        "recency": 19.53,
+        "commercial": 0.0,
+        "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     }
   ]
 }
