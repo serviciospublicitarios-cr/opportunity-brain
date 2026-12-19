@@ -1,10 +1,10 @@
 {
   "run": {
-    "started_at": "2026-12-19T21:24:50Z",
-    "finished_at": "2026-12-19T21:24:54Z",
+    "started_at": "2026-12-19T22:24:08Z",
+    "finished_at": "2026-12-19T22:24:14Z",
     "fetched_count": 171,
-    "new_count": 18,
-    "alert_count": 0,
+    "new_count": 23,
+    "alert_count": 1,
     "errors": []
   },
   "top_signals": [
@@ -171,13 +171,64 @@
       "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
+      "source": "hackernews",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "summary": "HN points=90, comments=20.",
+      "published_at": "2026-12-19T19:26:41Z",
+      "metrics": {
+        "points": 90,
+        "comments": 20
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 68.19,
+      "score_breakdown": {
+        "traction": 38.69,
+        "recency": 23.99,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T22:24:14Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] barcelona - real sociedad",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 67.53,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 23.9,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T22:24:14Z"
+    },
+    {
       "source": "github",
-      "title": "ftooling/fcode (180 stars)",
+      "title": "ftooling/fcode (181 stars)",
       "url": "https://github.com/ftooling/fcode",
       "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
       "published_at": "2026-12-17T20:32:54Z",
       "metrics": {
-        "stars": 180,
+        "stars": 181,
         "forks": 2,
         "open_issues": 1
       },
@@ -191,16 +242,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 67.57,
+      "score": 67.43,
       "score_breakdown": {
-        "traction": 38.38,
-        "recency": 12.68,
+        "traction": 38.42,
+        "recency": 12.51,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
+      "last_seen_at": "2026-12-19T22:24:14Z"
     },
     {
       "source": "github",
@@ -223,41 +274,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.42,
+      "score": 67.34,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.42,
+        "recency": 5.34,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=70, comments=17.",
-      "published_at": "2026-12-19T19:26:41Z",
-      "metrics": {
-        "points": 70,
-        "comments": 17
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 66.96,
-      "score_breakdown": {
-        "traction": 37.14,
-        "recency": 24.33,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
+      "last_seen_at": "2026-12-19T22:24:14Z"
     },
     {
       "source": "github",
@@ -280,42 +306,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.58,
+      "score": 65.5,
       "score_breakdown": {
         "traction": 37.79,
-        "recency": 5.79,
+        "recency": 5.71,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] barcelona - real sociedad",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 65.23,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.23,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
+      "last_seen_at": "2026-12-19T22:24:14Z"
     },
     {
       "source": "rss",
@@ -345,12 +345,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (821 stars)",
+      "title": "huizhi-ai/AI-IAM (822 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 821,
+        "stars": 822,
         "forks": 38,
         "open_issues": 13
       },
@@ -364,16 +364,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.24,
+      "score": 64.13,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.74,
+        "recency": 7.63,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
+      "last_seen_at": "2026-12-19T22:24:14Z"
     },
     {
       "source": "hackernews",
@@ -402,14 +402,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1059 stars)",
+      "title": "Bndrwe/bob (1115 stars)",
       "url": "https://github.com/Bndrwe/bob",
-      "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1059,
-        "forks": 93,
-        "open_issues": 19
+        "stars": 1115,
+        "forks": 96,
+        "open_issues": 7
       },
       "tags": [
         "github",
@@ -421,16 +421,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 63.3,
+      "score": 63.05,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 17.8,
+        "recency": 17.55,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
+      "last_seen_at": "2026-12-19T22:24:14Z"
     },
     {
       "source": "rss",
@@ -634,16 +634,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 58.55,
+      "score": 58.4,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 10.41,
+        "recency": 10.26,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
+      "last_seen_at": "2026-12-19T22:24:14Z"
     },
     {
       "source": "rss",
@@ -672,35 +672,29 @@
       "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
-      "source": "hf_model",
-      "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 305 | Trending: 272.0",
-      "published_at": "2026-12-18T22:10:22.000Z",
+      "source": "hackernews",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "url": "https://mlnews.fyi/",
+      "summary": "HN points=15, comments=10. I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see  https:&#x2F;&#x2F;tradernews.fyi  and  https:&#x2F;&#x2F;venturenews.fyi ). ML News ( https:&#x2F;&#x2F;mlnews.fyi&#x2F; ) is for ML. Every day it finds interesting ML papers,",
+      "published_at": "2026-12-19T07:25:36Z",
       "metrics": {
-        "likes": 305,
-        "downloads": 134024,
-        "trending_score": 272.0
+        "points": 15,
+        "comments": 10
       },
       "tags": [
-        "hf_model",
-        "transformers",
-        "gguf",
-        "unsloth",
-        "meta",
-        "muse_glimmer",
-        "image-text-to-text"
+        "hackernews",
+        "agent"
       ],
-      "score": 58.1,
+      "score": 57.99,
       "score_breakdown": {
-        "traction": 40.0,
-        "recency": 18.1,
-        "commercial": 0.0,
+        "traction": 29.22,
+        "recency": 23.27,
+        "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T21:24:54Z"
+      "last_seen_at": "2026-12-19T12:35:47Z"
     }
   ]
 }
