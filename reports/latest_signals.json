@@ -1,10 +1,10 @@
 {
   "run": {
-    "started_at": "2026-12-19T17:23:39Z",
-    "finished_at": "2026-12-19T17:23:46Z",
+    "started_at": "2026-12-19T18:29:41Z",
+    "finished_at": "2026-12-19T18:29:46Z",
     "fetched_count": 171,
-    "new_count": 29,
-    "alert_count": 0,
+    "new_count": 34,
+    "alert_count": 1,
     "errors": []
   },
   "top_signals": [
@@ -146,6 +146,31 @@
       "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
+      "source": "hackernews",
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "summary": "HN points=39, comments=12.",
+      "published_at": "2026-12-19T16:58:16Z",
+      "metrics": {
+        "points": 39,
+        "comments": 12
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 69.1,
+      "score_breakdown": {
+        "traction": 33.63,
+        "recency": 24.48,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T18:29:46Z"
+    },
+    {
       "source": "github",
       "title": "ftooling/fcode (179 stars)",
       "url": "https://github.com/ftooling/fcode",
@@ -154,7 +179,7 @@
       "metrics": {
         "stars": 179,
         "forks": 1,
-        "open_issues": 0
+        "open_issues": 1
       },
       "tags": [
         "github",
@@ -166,16 +191,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 68.21,
+      "score": 68.0,
       "score_breakdown": {
         "traction": 38.3,
-        "recency": 13.41,
+        "recency": 13.21,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "github",
@@ -198,16 +223,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.73,
+      "score": 67.64,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.73,
+        "recency": 5.64,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "github",
@@ -218,7 +243,7 @@
       "metrics": {
         "stars": 132,
         "forks": 22,
-        "open_issues": 0
+        "open_issues": 1
       },
       "tags": [
         "github",
@@ -230,48 +255,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.84,
+      "score": 65.74,
       "score_breakdown": {
         "traction": 37.71,
-        "recency": 6.12,
+        "recency": 6.03,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
-    },
-    {
-      "source": "github",
-      "title": "huizhi-ai/AI-IAM (818 stars)",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "published_at": "2026-12-16T08:59:17Z",
-      "metrics": {
-        "stars": 818,
-        "forks": 38,
-        "open_issues": 13
-      },
-      "tags": [
-        "github",
-        "java",
-        "ai-agent",
-        "apisix",
-        "iam",
-        "litellm",
-        "mcp",
-        "oauth2"
-      ],
-      "score": 64.68,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 8.18,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "rss",
@@ -301,14 +294,46 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (760 stars)",
+      "title": "huizhi-ai/AI-IAM (819 stars)",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "published_at": "2026-12-16T08:59:17Z",
+      "metrics": {
+        "stars": 819,
+        "forks": 38,
+        "open_issues": 13
+      },
+      "tags": [
+        "github",
+        "java",
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp",
+        "oauth2"
+      ],
+      "score": 64.56,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 8.06,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T18:29:46Z"
+    },
+    {
+      "source": "github",
+      "title": "Bndrwe/bob (856 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 760,
-        "forks": 68,
-        "open_issues": 15
+        "stars": 856,
+        "forks": 77,
+        "open_issues": 12
       },
       "tags": [
         "github",
@@ -320,16 +345,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 64.32,
+      "score": 64.03,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.82,
+        "recency": 18.53,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "hackernews",
@@ -455,16 +480,47 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 59.14,
+      "score": 58.98,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 11.0,
+        "recency": 10.84,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
+      "last_seen_at": "2026-12-19T18:29:46Z"
+    },
+    {
+      "source": "hf_model",
+      "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 277 | Trending: 253.0",
+      "published_at": "2026-12-18T22:10:22.000Z",
+      "metrics": {
+        "likes": 277,
+        "downloads": 134024,
+        "trending_score": 253.0
+      },
+      "tags": [
+        "hf_model",
+        "transformers",
+        "gguf",
+        "unsloth",
+        "meta",
+        "muse_glimmer",
+        "image-text-to-text"
+      ],
+      "score": 58.85,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 18.85,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "rss",
@@ -481,16 +537,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 58.84,
+      "score": 58.48,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.96,
+        "recency": 23.6,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "rss",
@@ -507,16 +563,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 58.84,
+      "score": 58.48,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.96,
+        "recency": 23.6,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "hackernews",
@@ -542,6 +598,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T12:35:47Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Delfino CR] La captura del SINPE no es un pago",
+      "url": "https://delfino.cr/2026/12/la-captura-del-sinpe-no-es-un-pago",
+      "summary": "A cinco años de la advertencia del Banco Central, el problema no es la tecnología, sino que quien atiende la caja sigue sin tener cómo verificar en tiempo real si el dinero realmente entró.",
+      "published_at": "Sat, 19 Dec 2026 18:27:37 GMT",
+      "metrics": {
+        "approx_traffic": 0,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "delfino_cr",
+        "cr"
+      ],
+      "score": 57.49,
+      "score_breakdown": {
+        "traction": 18.0,
+        "recency": 24.99,
+        "commercial": 5.5,
+        "local_boost": 9.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T18:29:46Z"
     },
     {
       "source": "rss",
@@ -626,96 +708,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T15:26:38Z"
-    },
-    {
-      "source": "github",
-      "title": "wrong-nebula/glide (74 stars)",
-      "url": "https://github.com/wrong-nebula/glide",
-      "summary": "Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror",
-      "published_at": "2026-12-17T11:04:24Z",
-      "metrics": {
-        "stars": 74,
-        "forks": 7,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "swift"
-      ],
-      "score": 56.14,
-      "score_breakdown": {
-        "traction": 33.38,
-        "recency": 11.76,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
-    },
-    {
-      "source": "github",
-      "title": "sunnyhuihui/jarvis (57 stars)",
-      "url": "https://github.com/sunnyhuihui/jarvis",
-      "summary": "Local-first Markdown memory for you and your AI agents. Explore a knowledge graph, trace answers to notes, and share context across Codex, Claude and WorkBuddy over MCP. 本地知识库与跨助手长期记忆。",
-      "published_at": "2026-12-13T13:38:25Z",
-      "metrics": {
-        "stars": 57,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "python",
-        "agent-memory",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "knowledge-graph",
-        "local-first"
-      ],
-      "score": 56.05,
-      "score_breakdown": {
-        "traction": 30.84,
-        "recency": 3.21,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
-    },
-    {
-      "source": "github",
-      "title": "nexu-io/opentv (1593 stars)",
-      "url": "https://github.com/nexu-io/opentv",
-      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "published_at": "2026-12-14T16:35:31Z",
-      "metrics": {
-        "stars": 1593,
-        "forks": 336,
-        "open_issues": 36
-      },
-      "tags": [
-        "github",
-        "typescript",
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "claude-code",
-        "codex",
-        "deepseek"
-      ],
-      "score": 55.67,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 4.67,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T17:23:45Z"
     }
   ]
 }
