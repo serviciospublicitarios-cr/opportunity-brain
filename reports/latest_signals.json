@@ -1,10 +1,10 @@
 {
   "run": {
-    "started_at": "2026-12-18T20:33:29Z",
-    "finished_at": "2026-12-18T20:33:33Z",
-    "fetched_count": 171,
-    "new_count": 167,
-    "alert_count": 2,
+    "started_at": "2026-12-19T05:41:09Z",
+    "finished_at": "2026-12-19T05:41:14Z",
+    "fetched_count": 170,
+    "new_count": 65,
+    "alert_count": 1,
     "errors": []
   },
   "top_signals": [
@@ -122,13 +122,13 @@
     },
     {
       "source": "github",
-      "title": "ftooling/fcode (176 stars)",
+      "title": "ftooling/fcode (177 stars)",
       "url": "https://github.com/ftooling/fcode",
       "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
       "published_at": "2026-12-17T20:32:54Z",
       "metrics": {
-        "stars": 176,
-        "forks": 0,
+        "stars": 177,
+        "forks": 1,
         "open_issues": 0
       },
       "tags": [
@@ -141,16 +141,41 @@
         "mcp",
         "ratatui"
       ],
-      "score": 72.54,
+      "score": 70.5,
       "score_breakdown": {
-        "traction": 38.13,
-        "recency": 17.91,
+        "traction": 38.22,
+        "recency": 15.78,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "summary": "HN points=69, comments=2.",
+      "published_at": "2026-12-18T22:32:29Z",
+      "metrics": {
+        "points": 69,
+        "comments": 2
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 68.97,
+      "score_breakdown": {
+        "traction": 35.33,
+        "recency": 22.64,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "github",
@@ -173,26 +198,26 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 69.65,
+      "score": 68.74,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.65,
+        "recency": 6.74,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (733 stars)",
+      "title": "huizhi-ai/AI-IAM (780 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 733,
-        "forks": 28,
+        "stars": 780,
+        "forks": 35,
         "open_issues": 13
       },
       "tags": [
@@ -205,25 +230,25 @@
         "mcp",
         "oauth2"
       ],
-      "score": 67.43,
+      "score": 66.13,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 10.93,
+        "recency": 9.63,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (110 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (114 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 110,
+        "stars": 114,
         "forks": 19,
         "open_issues": 0
       },
@@ -237,26 +262,51 @@
         "macos",
         "mcp"
       ],
-      "score": 66.76,
+      "score": 65.97,
       "score_breakdown": {
-        "traction": 36.58,
-        "recency": 8.18,
+        "traction": 36.76,
+        "recency": 7.2,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "HN points=114, comments=35. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "published_at": "2026-12-19T03:07:18Z",
+      "metrics": {
+        "points": 114,
+        "comments": 35
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 64.12,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.12,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "github",
-      "title": "Jingran96/jr-agent (104 stars)",
+      "title": "Jingran96/jr-agent (106 stars)",
       "url": "https://github.com/Jingran96/jr-agent",
       "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
       "published_at": "2026-12-17T06:18:27Z",
       "metrics": {
-        "stars": 104,
-        "forks": 29,
+        "stars": 106,
+        "forks": 30,
         "open_issues": 0
       },
       "tags": [
@@ -269,16 +319,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 62.68,
+      "score": 61.09,
       "score_breakdown": {
-        "traction": 36.99,
-        "recency": 14.7,
+        "traction": 37.14,
+        "recency": 12.95,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "github",
@@ -295,16 +345,16 @@
         "github",
         "swift"
       ],
-      "score": 59.97,
+      "score": 58.1,
       "score_breakdown": {
         "traction": 33.27,
-        "recency": 15.7,
+        "recency": 13.83,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "github",
@@ -327,80 +377,16 @@
         "android-emulator",
         "browser-automation"
       ],
-      "score": 57.79,
+      "score": 57.11,
       "score_breakdown": {
         "traction": 35.57,
-        "recency": 5.72,
+        "recency": 5.04,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "nexu-io/opentv (1442 stars)",
-      "url": "https://github.com/nexu-io/opentv",
-      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "published_at": "2026-12-14T16:35:31Z",
-      "metrics": {
-        "stars": 1442,
-        "forks": 298,
-        "open_issues": 32
-      },
-      "tags": [
-        "github",
-        "typescript",
-        "agent-skills",
-        "ai-agents",
-        "ai-video",
-        "claude-code",
-        "codex",
-        "deepseek"
-      ],
-      "score": 57.24,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 6.24,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "sunnyhuihui/jarvis (57 stars)",
-      "url": "https://github.com/sunnyhuihui/jarvis",
-      "summary": "Local-first Markdown memory for you and your AI agents. Explore a knowledge graph, trace answers to notes, and share context across Codex, Claude and WorkBuddy over MCP. 本地知识库与跨助手长期记忆。",
-      "published_at": "2026-12-13T13:38:25Z",
-      "metrics": {
-        "stars": 57,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "python",
-        "agent-memory",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "knowledge-graph",
-        "local-first"
-      ],
-      "score": 57.13,
-      "score_breakdown": {
-        "traction": 30.84,
-        "recency": 4.29,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "rss",
@@ -429,11 +415,101 @@
       "last_seen_at": "2026-12-18T20:33:33Z"
     },
     {
+      "source": "github",
+      "title": "sunnyhuihui/jarvis (57 stars)",
+      "url": "https://github.com/sunnyhuihui/jarvis",
+      "summary": "Local-first Markdown memory for you and your AI agents. Explore a knowledge graph, trace answers to notes, and share context across Codex, Claude and WorkBuddy over MCP. 本地知识库与跨助手长期记忆。",
+      "published_at": "2026-12-13T13:38:25Z",
+      "metrics": {
+        "stars": 57,
+        "forks": 0,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "python",
+        "agent-memory",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "knowledge-graph",
+        "local-first"
+      ],
+      "score": 56.62,
+      "score_breakdown": {
+        "traction": 30.84,
+        "recency": 3.78,
+        "commercial": 22.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "github",
+      "title": "nexu-io/opentv (1505 stars)",
+      "url": "https://github.com/nexu-io/opentv",
+      "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "published_at": "2026-12-14T16:35:31Z",
+      "metrics": {
+        "stars": 1505,
+        "forks": 313,
+        "open_issues": 36
+      },
+      "tags": [
+        "github",
+        "typescript",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "codex",
+        "deepseek"
+      ],
+      "score": 56.49,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 5.49,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] bayern - werder bremen",
       "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
+      "summary": "Traffic: 2000+.",
       "published_at": "Fri, 18 Dec 2026 10:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 56.39,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 21.5,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] laura fernández delgado",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Fri, 18 Dec 2026 17:30:00 -0800",
       "metrics": {
         "approx_traffic": 1000,
         "geo": "CR"
@@ -443,27 +519,130 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 56.66,
+      "score": 55.84,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 24.41,
+        "recency": 23.59,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "summary": "HN points=13, comments=3.",
+      "published_at": "2026-12-19T04:20:40Z",
+      "metrics": {
+        "points": 13,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 55.77,
+      "score_breakdown": {
+        "traction": 25.73,
+        "recency": 24.54,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] alonso solís",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Fri, 18 Dec 2026 15:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 55.04,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.78,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] japón",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Fri, 18 Dec 2026 14:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 54.93,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.68,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de bayern contra werder bremen",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Fri, 18 Dec 2026 14:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 54.77,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.52,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "github",
-      "title": "youcan-huang/brainos (40 stars)",
+      "title": "youcan-huang/brainos (41 stars)",
       "url": "https://github.com/youcan-huang/brainos",
       "summary": "BrainOS — Personal Context OS: A Local-First, Human-in-the-Loop Second Brain Base for AI Agents",
       "published_at": "2026-12-15T11:32:19Z",
       "metrics": {
-        "stars": 40,
+        "stars": 41,
         "forks": 12,
-        "open_issues": 2
+        "open_issues": 1
       },
       "tags": [
         "github",
@@ -475,48 +654,16 @@
         "knowledge-base",
         "markdown"
       ],
-      "score": 55.57,
+      "score": 54.71,
       "score_breakdown": {
-        "traction": 30.95,
-        "recency": 8.11,
+        "traction": 31.06,
+        "recency": 7.15,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "willsshan/kaze (84 stars)",
-      "url": "https://github.com/willsshan/kaze",
-      "summary": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
-      "published_at": "2026-12-16T06:59:20Z",
-      "metrics": {
-        "stars": 84,
-        "forks": 3,
-        "open_issues": 7
-      },
-      "tags": [
-        "github",
-        "typescript",
-        "ai-agent",
-        "desktop-app",
-        "electron",
-        "llm",
-        "local-first",
-        "markdown"
-      ],
-      "score": 55.31,
-      "score_breakdown": {
-        "traction": 33.68,
-        "recency": 10.63,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
+      "last_seen_at": "2026-12-19T05:41:14Z"
     },
     {
       "source": "rss",
@@ -565,186 +712,6 @@
         "recency": 19.36,
         "commercial": 0.0,
         "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "zeeekh35k/ai-trading-agent (196 stars)",
-      "url": "https://github.com/zeeekh35k/ai-trading-agent",
-      "summary": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
-      "published_at": "2026-12-13T11:11:21Z",
-      "metrics": {
-        "stars": 196,
-        "forks": 0,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "python",
-        "ai-stock-picker",
-        "ai-stock-prediction",
-        "ai-stock-scanner",
-        "ai-trading-agent",
-        "algorithmic-trading",
-        "claude-code"
-      ],
-      "score": 53.98,
-      "score_breakdown": {
-        "traction": 38.83,
-        "recency": 4.15,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "xsser/agx (755 stars)",
-      "url": "https://github.com/xsser/agx",
-      "summary": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "published_at": "2026-12-12T09:11:12Z",
-      "metrics": {
-        "stars": 755,
-        "forks": 84,
-        "open_issues": 2
-      },
-      "tags": [
-        "github",
-        "python",
-        "antigravity",
-        "cli",
-        "gemini",
-        "mcp-server",
-        "subagents",
-        "tailscale"
-      ],
-      "score": 53.89,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 2.89,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] bayern munich",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Fri, 18 Dec 2026 11:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 53.63,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.75,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "tonyzedginidze/svgdiagram (109 stars)",
-      "url": "https://github.com/tonyzedginidze/svgdiagram",
-      "summary": "1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent Skill, and JS SDK.",
-      "published_at": "2026-12-14T22:35:15Z",
-      "metrics": {
-        "stars": 109,
-        "forks": 8,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "ai-agents",
-        "antigravity",
-        "architecture-diagrams",
-        "claude-code",
-        "codex",
-        "developer-tools"
-      ],
-      "score": 53.48,
-      "score_breakdown": {
-        "traction": 35.7,
-        "recency": 6.78,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Delfino CR] Costa Rica impulsa uso de la inteligencia artificial en salud para mejorar la atención de pacientes",
-      "url": "https://delfino.cr/2026/12/costa-rica-impulsa-uso-de-la-inteligencia-artificial-en-salud-para-mejorar-la-atencion-de-pacientes",
-      "summary": "La Agenda Nacional de Inteligencia Artificial en Salud 2025–2030 es una hoja de ruta de política pública que propone un marco de acción para la incorporación responsable de la IA en salud, alineado con los principios de ética, seguridad, equidad y eficiencia, que guían la transformación digital del país.",
-      "published_at": "Fri, 18 Dec 2026 20:15:07 GMT",
-      "metrics": {
-        "approx_traffic": 0,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "delfino_cr",
-        "cr"
-      ],
-      "score": 51.89,
-      "score_breakdown": {
-        "traction": 18.0,
-        "recency": 24.89,
-        "commercial": 0.0,
-        "local_boost": 9.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "github",
-      "title": "yyexee/ai-stock-screener (160 stars)",
-      "url": "https://github.com/yyexee/ai-stock-screener",
-      "summary": "AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies.",
-      "published_at": "2026-12-12T17:16:16Z",
-      "metrics": {
-        "stars": 160,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "python",
-        "agent-skill",
-        "ai-stock-analysis",
-        "ai-stock-screener",
-        "claude-code",
-        "codex",
-        "dow-jones"
-      ],
-      "score": 51.75,
-      "score_breakdown": {
-        "traction": 37.51,
-        "recency": 3.23,
-        "commercial": 11.0,
-        "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
