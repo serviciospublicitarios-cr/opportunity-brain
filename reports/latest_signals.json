@@ -1,10 +1,10 @@
 {
   "run": {
-    "started_at": "2026-12-19T05:41:09Z",
-    "finished_at": "2026-12-19T05:41:14Z",
+    "started_at": "2026-12-19T06:39:01Z",
+    "finished_at": "2026-12-19T06:39:06Z",
     "fetched_count": 170,
-    "new_count": 65,
-    "alert_count": 1,
+    "new_count": 14,
+    "alert_count": 0,
     "errors": []
   },
   "top_signals": [
@@ -141,41 +141,41 @@
         "mcp",
         "ratatui"
       ],
-      "score": 70.5,
+      "score": 70.29,
       "score_breakdown": {
         "traction": 38.22,
-        "recency": 15.78,
+        "recency": 15.57,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "hackernews",
       "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "url": "https://arxiv.org/abs/2612.28930",
-      "summary": "HN points=69, comments=2.",
+      "summary": "HN points=73, comments=2.",
       "published_at": "2026-12-18T22:32:29Z",
       "metrics": {
-        "points": 69,
+        "points": 73,
         "comments": 2
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 68.97,
+      "score": 69.03,
       "score_breakdown": {
-        "traction": 35.33,
-        "recency": 22.64,
+        "traction": 35.7,
+        "recency": 22.34,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "github",
@@ -185,7 +185,7 @@
       "published_at": "2026-12-15T07:17:07Z",
       "metrics": {
         "stars": 561,
-        "forks": 25,
+        "forks": 24,
         "open_issues": 3
       },
       "tags": [
@@ -198,58 +198,26 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 68.74,
+      "score": 68.65,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 6.74,
+        "recency": 6.65,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (780 stars)",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "published_at": "2026-12-16T08:59:17Z",
-      "metrics": {
-        "stars": 780,
-        "forks": 35,
-        "open_issues": 13
-      },
-      "tags": [
-        "github",
-        "java",
-        "ai-agent",
-        "apisix",
-        "iam",
-        "litellm",
-        "mcp",
-        "oauth2"
-      ],
-      "score": 66.13,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 9.63,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
-    },
-    {
-      "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (114 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (116 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 114,
-        "forks": 19,
+        "stars": 116,
+        "forks": 20,
         "open_issues": 0
       },
       "tags": [
@@ -262,41 +230,73 @@
         "macos",
         "mcp"
       ],
-      "score": 65.97,
+      "score": 66.03,
       "score_breakdown": {
-        "traction": 36.76,
-        "recency": 7.2,
+        "traction": 36.92,
+        "recency": 7.11,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
+    },
+    {
+      "source": "github",
+      "title": "huizhi-ai/AI-IAM (785 stars)",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "published_at": "2026-12-16T08:59:17Z",
+      "metrics": {
+        "stars": 785,
+        "forks": 36,
+        "open_issues": 13
+      },
+      "tags": [
+        "github",
+        "java",
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp",
+        "oauth2"
+      ],
+      "score": 66.0,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 9.5,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "hackernews",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
-      "summary": "HN points=114, comments=35. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
       "published_at": "2026-12-19T03:07:18Z",
       "metrics": {
-        "points": 114,
-        "comments": 35
+        "points": 144,
+        "comments": 41
       },
       "tags": [
         "hackernews",
         "show hn"
       ],
-      "score": 64.12,
+      "score": 63.8,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 24.12,
+        "recency": 23.8,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "github",
@@ -319,16 +319,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 61.09,
+      "score": 60.91,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 12.95,
+        "recency": 12.77,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "github",
@@ -338,23 +338,23 @@
       "published_at": "2026-12-17T11:04:24Z",
       "metrics": {
         "stars": 74,
-        "forks": 6,
+        "forks": 7,
         "open_issues": 0
       },
       "tags": [
         "github",
         "swift"
       ],
-      "score": 58.1,
+      "score": 58.03,
       "score_breakdown": {
-        "traction": 33.27,
-        "recency": 13.83,
+        "traction": 33.38,
+        "recency": 13.65,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "github",
@@ -377,16 +377,16 @@
         "android-emulator",
         "browser-automation"
       ],
-      "score": 57.11,
+      "score": 57.04,
       "score_breakdown": {
         "traction": 35.57,
-        "recency": 5.04,
+        "recency": 4.97,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "rss",
@@ -435,26 +435,26 @@
         "knowledge-graph",
         "local-first"
       ],
-      "score": 56.62,
+      "score": 56.57,
       "score_breakdown": {
         "traction": 30.84,
-        "recency": 3.78,
+        "recency": 3.73,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "github",
-      "title": "nexu-io/opentv (1505 stars)",
+      "title": "nexu-io/opentv (1516 stars)",
       "url": "https://github.com/nexu-io/opentv",
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "published_at": "2026-12-14T16:35:31Z",
       "metrics": {
-        "stars": 1505,
-        "forks": 313,
+        "stars": 1516,
+        "forks": 315,
         "open_issues": 36
       },
       "tags": [
@@ -467,16 +467,41 @@
         "codex",
         "deepseek"
       ],
-      "score": 56.49,
+      "score": 56.42,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.49,
+        "recency": 5.42,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "summary": "HN points=15, comments=3.",
+      "published_at": "2026-12-19T04:20:40Z",
+      "metrics": {
+        "points": 15,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 56.18,
+      "score_breakdown": {
+        "traction": 26.46,
+        "recency": 24.21,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "rss",
@@ -493,16 +518,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 56.39,
+      "score": 56.1,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 21.5,
+        "recency": 21.22,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "rss",
@@ -519,41 +544,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 55.84,
+      "score": 55.53,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 23.59,
+        "recency": 23.27,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic Expands Blocks on LLM Research",
-      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "summary": "HN points=13, comments=3.",
-      "published_at": "2026-12-19T04:20:40Z",
-      "metrics": {
-        "points": 13,
-        "comments": 3
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 55.77,
-      "score_breakdown": {
-        "traction": 25.73,
-        "recency": 24.54,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "rss",
@@ -570,100 +570,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 55.04,
+      "score": 54.73,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.78,
+        "recency": 22.48,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] japón",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Fri, 18 Dec 2026 14:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.93,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 22.68,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] posiciones de bayern contra werder bremen",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Fri, 18 Dec 2026 14:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.77,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 22.52,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
-    },
-    {
-      "source": "github",
-      "title": "youcan-huang/brainos (41 stars)",
-      "url": "https://github.com/youcan-huang/brainos",
-      "summary": "BrainOS — Personal Context OS: A Local-First, Human-in-the-Loop Second Brain Base for AI Agents",
-      "published_at": "2026-12-15T11:32:19Z",
-      "metrics": {
-        "stars": 41,
-        "forks": 12,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "unknown",
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "knowledge-base",
-        "markdown"
-      ],
-      "score": 54.71,
-      "score_breakdown": {
-        "traction": 31.06,
-        "recency": 7.15,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T05:41:14Z"
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "rss",
@@ -690,6 +606,90 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:33Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] japón",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Fri, 18 Dec 2026 14:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 54.63,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.38,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T06:39:06Z"
+    },
+    {
+      "source": "github",
+      "title": "youcan-huang/brainos (41 stars)",
+      "url": "https://github.com/youcan-huang/brainos",
+      "summary": "BrainOS — Personal Context OS: A Local-First, Human-in-the-Loop Second Brain Base for AI Agents",
+      "published_at": "2026-12-15T11:32:19Z",
+      "metrics": {
+        "stars": 41,
+        "forks": 12,
+        "open_issues": 1
+      },
+      "tags": [
+        "github",
+        "unknown",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "cursor",
+        "knowledge-base",
+        "markdown"
+      ],
+      "score": 54.62,
+      "score_breakdown": {
+        "traction": 31.06,
+        "recency": 7.05,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T06:39:06Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de bayern contra werder bremen",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Fri, 18 Dec 2026 14:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 54.47,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.22,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
       "source": "rss",
