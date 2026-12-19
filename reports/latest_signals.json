@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T07:42:04Z",
-    "finished_at": "2026-12-19T07:42:09Z",
+    "started_at": "2026-12-19T08:32:31Z",
+    "finished_at": "2026-12-19T08:32:38Z",
     "fetched_count": 170,
-    "new_count": 17,
+    "new_count": 15,
     "alert_count": 0,
     "errors": []
   },
@@ -141,50 +141,50 @@
         "mcp",
         "ratatui"
       ],
-      "score": 70.07,
+      "score": 69.89,
       "score_breakdown": {
         "traction": 38.22,
-        "recency": 15.34,
+        "recency": 15.16,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "hackernews",
       "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "url": "https://arxiv.org/abs/2612.28930",
-      "summary": "HN points=80, comments=4.",
+      "summary": "HN points=82, comments=5.",
       "published_at": "2026-12-18T22:32:29Z",
       "metrics": {
-        "points": 80,
-        "comments": 4
+        "points": 82,
+        "comments": 5
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 69.53,
+      "score": 69.54,
       "score_breakdown": {
-        "traction": 36.52,
-        "recency": 22.01,
+        "traction": 36.78,
+        "recency": 21.76,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "github",
-      "title": "icodehq/icode-dive (561 stars)",
+      "title": "icodehq/icode-dive (562 stars)",
       "url": "https://github.com/icodehq/icode-dive",
       "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
       "published_at": "2026-12-15T07:17:07Z",
       "metrics": {
-        "stars": 561,
+        "stars": 562,
         "forks": 24,
         "open_issues": 3
       },
@@ -198,16 +198,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 68.55,
+      "score": 68.48,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 6.55,
+        "recency": 6.48,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "github",
@@ -230,25 +230,25 @@
         "macos",
         "mcp"
       ],
-      "score": 66.06,
+      "score": 65.98,
       "score_breakdown": {
         "traction": 37.05,
-        "recency": 7.0,
+        "recency": 6.92,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (788 stars)",
+      "title": "huizhi-ai/AI-IAM (793 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 788,
+        "stars": 793,
         "forks": 36,
         "open_issues": 13
       },
@@ -262,16 +262,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 65.86,
+      "score": 65.75,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 9.36,
+        "recency": 9.25,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "hackernews",
@@ -319,16 +319,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 60.73,
+      "score": 60.58,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 12.59,
+        "recency": 12.44,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "github",
@@ -345,16 +345,42 @@
         "github",
         "swift"
       ],
-      "score": 57.83,
+      "score": 57.68,
       "score_breakdown": {
         "traction": 33.38,
-        "recency": 13.45,
+        "recency": 13.29,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] ind vs sl",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sat, 19 Dec 2026 00:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 57.24,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 24.87,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "github",
@@ -377,16 +403,16 @@
         "android-emulator",
         "browser-automation"
       ],
-      "score": 56.97,
+      "score": 56.91,
       "score_breakdown": {
         "traction": 35.57,
-        "recency": 4.9,
+        "recency": 4.84,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "rss",
@@ -415,6 +441,31 @@
       "last_seen_at": "2026-12-18T20:33:33Z"
     },
     {
+      "source": "hackernews",
+      "title": "Anthropic Expands Blocks on LLM Research",
+      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+      "summary": "HN points=19, comments=3.",
+      "published_at": "2026-12-19T04:20:40Z",
+      "metrics": {
+        "points": 19,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 56.81,
+      "score_breakdown": {
+        "traction": 27.73,
+        "recency": 23.58,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T08:32:38Z"
+    },
+    {
       "source": "github",
       "title": "sunnyhuihui/jarvis (57 stars)",
       "url": "https://github.com/sunnyhuihui/jarvis",
@@ -435,51 +486,26 @@
         "knowledge-graph",
         "local-first"
       ],
-      "score": 56.52,
+      "score": 56.47,
       "score_breakdown": {
         "traction": 30.84,
-        "recency": 3.67,
+        "recency": 3.63,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Anthropic Expands Blocks on LLM Research",
-      "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "summary": "HN points=17, comments=3.",
-      "published_at": "2026-12-19T04:20:40Z",
-      "metrics": {
-        "points": 17,
-        "comments": 3
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 56.49,
-      "score_breakdown": {
-        "traction": 27.13,
-        "recency": 23.86,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "github",
-      "title": "nexu-io/opentv (1522 stars)",
+      "title": "nexu-io/opentv (1527 stars)",
       "url": "https://github.com/nexu-io/opentv",
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "published_at": "2026-12-14T16:35:31Z",
       "metrics": {
-        "stars": 1522,
-        "forks": 315,
+        "stars": 1527,
+        "forks": 317,
         "open_issues": 35
       },
       "tags": [
@@ -492,16 +518,16 @@
         "codex",
         "deepseek"
       ],
-      "score": 56.34,
+      "score": 56.28,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.34,
+        "recency": 5.28,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "rss",
@@ -518,16 +544,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 55.79,
+      "score": 55.55,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 20.91,
+        "recency": 20.67,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "rss",
@@ -544,16 +570,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 55.19,
+      "score": 54.92,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.94,
+        "recency": 22.67,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "rss",
@@ -602,68 +628,16 @@
         "knowledge-base",
         "markdown"
       ],
-      "score": 54.62,
+      "score": 54.54,
       "score_breakdown": {
         "traction": 31.17,
-        "recency": 6.95,
+        "recency": 6.87,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] alonso solís",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Fri, 18 Dec 2026 15:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.41,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 22.15,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] japón",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Fri, 18 Dec 2026 14:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.3,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 22.05,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
     },
     {
       "source": "rss",
@@ -693,10 +667,10 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] posiciones de bayern contra werder bremen",
+      "title": "[Google Trends CR] alonso solís",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
-      "published_at": "Fri, 18 Dec 2026 14:10:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 15:00:00 -0800",
       "metrics": {
         "approx_traffic": 1000,
         "geo": "CR"
@@ -715,7 +689,33 @@
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T07:42:09Z"
+      "last_seen_at": "2026-12-19T08:32:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] japón",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Fri, 18 Dec 2026 14:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 54.05,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 21.8,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T08:32:38Z"
     }
   ]
 }
