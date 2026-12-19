@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T19:29:03Z",
-    "finished_at": "2026-12-19T19:29:13Z",
+    "started_at": "2026-12-19T20:26:58Z",
+    "finished_at": "2026-12-19T20:27:04Z",
     "fetched_count": 171,
-    "new_count": 27,
+    "new_count": 23,
     "alert_count": 0,
     "errors": []
   },
@@ -124,26 +124,26 @@
       "source": "hackernews",
       "title": "Google releases an open-source tool that reduces coding agent token usage",
       "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "HN points=60, comments=17.",
+      "summary": "HN points=74, comments=18.",
       "published_at": "2026-12-19T16:58:16Z",
       "metrics": {
-        "points": 60,
-        "comments": 17
+        "points": 74,
+        "comments": 18
       },
       "tags": [
         "hackernews",
         "agent"
       ],
-      "score": 71.52,
+      "score": 72.34,
       "score_breakdown": {
-        "traction": 36.38,
-        "recency": 24.14,
+        "traction": 37.52,
+        "recency": 23.82,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "hackernews",
@@ -191,16 +191,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 67.91,
+      "score": 67.74,
       "score_breakdown": {
         "traction": 38.38,
-        "recency": 13.03,
+        "recency": 12.85,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "github",
@@ -223,25 +223,25 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.56,
+      "score": 67.49,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.56,
+        "recency": 5.49,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (133 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (134 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 133,
+        "stars": 134,
         "forks": 22,
         "open_issues": 1
       },
@@ -255,16 +255,42 @@
         "macos",
         "mcp"
       ],
-      "score": 65.7,
+      "score": 65.66,
       "score_breakdown": {
-        "traction": 37.75,
-        "recency": 5.95,
+        "traction": 37.79,
+        "recency": 5.87,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] barcelona - real sociedad",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 65.56,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.56,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "rss",
@@ -313,16 +339,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.45,
+      "score": 64.34,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.95,
+        "recency": 7.84,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "hackernews",
@@ -351,14 +377,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (938 stars)",
+      "title": "Bndrwe/bob (998 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 938,
-        "forks": 82,
-        "open_issues": 12
+        "stars": 998,
+        "forks": 90,
+        "open_issues": 16
       },
       "tags": [
         "github",
@@ -370,16 +396,41 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 63.78,
+      "score": 63.54,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.28,
+        "recency": 18.04,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "summary": "HN points=40, comments=7.",
+      "published_at": "2026-12-19T19:26:41Z",
+      "metrics": {
+        "points": 40,
+        "comments": 7
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 63.01,
+      "score_breakdown": {
+        "traction": 32.86,
+        "recency": 24.65,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "rss",
@@ -406,6 +457,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T17:23:45Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "summary": "HN points=64, comments=9. I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; serv",
+      "published_at": "2026-12-19T19:18:21Z",
+      "metrics": {
+        "points": 64,
+        "comments": 9
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 60.37,
+      "score_breakdown": {
+        "traction": 35.77,
+        "recency": 24.61,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "rss",
@@ -558,27 +634,27 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 58.83,
+      "score": 58.69,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 10.69,
+        "recency": 10.55,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "hf_model",
       "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 288 | Trending: 261.0",
+      "summary": "Pipeline: image-text-to-text | Downloads: 134,024 | Likes: 293 | Trending: 264.0",
       "published_at": "2026-12-18T22:10:22.000Z",
       "metrics": {
-        "likes": 288,
+        "likes": 293,
         "downloads": 134024,
-        "trending_score": 261.0
+        "trending_score": 264.0
       },
       "tags": [
         "hf_model",
@@ -589,42 +665,16 @@
         "muse_glimmer",
         "image-text-to-text"
       ],
-      "score": 58.59,
+      "score": 58.35,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.59,
+        "recency": 18.35,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] manchester city - hull city",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 58.16,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.27,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-19T20:27:04Z"
     },
     {
       "source": "rss",
@@ -651,57 +701,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi/",
-      "summary": "HN points=15, comments=10. I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see  https:&#x2F;&#x2F;tradernews.fyi  and  https:&#x2F;&#x2F;venturenews.fyi ). ML News ( https:&#x2F;&#x2F;mlnews.fyi&#x2F; ) is for ML. Every day it finds interesting ML papers,",
-      "published_at": "2026-12-19T07:25:36Z",
-      "metrics": {
-        "points": 15,
-        "comments": 10
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 57.99,
-      "score_breakdown": {
-        "traction": 29.22,
-        "recency": 23.27,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T12:35:47Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] ind vs sl",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sat, 19 Dec 2026 00:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 57.24,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 24.87,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T08:32:38Z"
     }
   ]
 }
