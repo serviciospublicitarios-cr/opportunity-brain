@@ -1,10 +1,10 @@
 {
   "run": {
-    "started_at": "2026-12-19T22:24:08Z",
-    "finished_at": "2026-12-19T22:24:14Z",
+    "started_at": "2026-12-19T23:22:27Z",
+    "finished_at": "2026-12-19T23:22:33Z",
     "fetched_count": 171,
-    "new_count": 23,
-    "alert_count": 1,
+    "new_count": 22,
+    "alert_count": 0,
     "errors": []
   },
   "top_signals": [
@@ -174,84 +174,26 @@
       "source": "hackernews",
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=90, comments=20.",
+      "summary": "HN points=108, comments=24.",
       "published_at": "2026-12-19T19:26:41Z",
       "metrics": {
-        "points": 90,
-        "comments": 20
+        "points": 108,
+        "comments": 24
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 68.19,
+      "score": 69.1,
       "score_breakdown": {
-        "traction": 38.69,
-        "recency": 23.99,
+        "traction": 39.93,
+        "recency": 23.67,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] barcelona - real sociedad",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 67.53,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 23.9,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
-    },
-    {
-      "source": "github",
-      "title": "ftooling/fcode (181 stars)",
-      "url": "https://github.com/ftooling/fcode",
-      "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-      "published_at": "2026-12-17T20:32:54Z",
-      "metrics": {
-        "stars": 181,
-        "forks": 2,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "rust",
-        "acp",
-        "ai",
-        "coding-agent",
-        "desktop",
-        "mcp",
-        "ratatui"
-      ],
-      "score": 67.43,
-      "score_breakdown": {
-        "traction": 38.42,
-        "recency": 12.51,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
+      "last_seen_at": "2026-12-19T23:22:33Z"
     },
     {
       "source": "github",
@@ -274,16 +216,74 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.34,
+      "score": 67.27,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.34,
+        "recency": 5.27,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
+      "last_seen_at": "2026-12-19T23:22:33Z"
+    },
+    {
+      "source": "github",
+      "title": "ftooling/fcode (181 stars)",
+      "url": "https://github.com/ftooling/fcode",
+      "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "published_at": "2026-12-17T20:32:54Z",
+      "metrics": {
+        "stars": 181,
+        "forks": 2,
+        "open_issues": 1
+      },
+      "tags": [
+        "github",
+        "rust",
+        "acp",
+        "ai",
+        "coding-agent",
+        "desktop",
+        "mcp",
+        "ratatui"
+      ],
+      "score": 67.26,
+      "score_breakdown": {
+        "traction": 38.42,
+        "recency": 12.34,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T23:22:33Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] barcelona - real sociedad",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 67.21,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 23.58,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T23:22:33Z"
     },
     {
       "source": "github",
@@ -306,16 +306,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.5,
+      "score": 65.43,
       "score_breakdown": {
         "traction": 37.79,
-        "recency": 5.71,
+        "recency": 5.63,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
+      "last_seen_at": "2026-12-19T23:22:33Z"
     },
     {
       "source": "rss",
@@ -345,13 +345,13 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (822 stars)",
+      "title": "huizhi-ai/AI-IAM (823 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 822,
-        "forks": 38,
+        "stars": 823,
+        "forks": 40,
         "open_issues": 13
       },
       "tags": [
@@ -364,16 +364,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.13,
+      "score": 64.03,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.63,
+        "recency": 7.53,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
+      "last_seen_at": "2026-12-19T23:22:33Z"
     },
     {
       "source": "hackernews",
@@ -402,14 +402,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1115 stars)",
+      "title": "Bndrwe/bob (1162 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1115,
-        "forks": 96,
-        "open_issues": 7
+        "stars": 1162,
+        "forks": 103,
+        "open_issues": 10
       },
       "tags": [
         "github",
@@ -421,16 +421,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 63.05,
+      "score": 62.82,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 17.55,
+        "recency": 17.32,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
+      "last_seen_at": "2026-12-19T23:22:33Z"
     },
     {
       "source": "rss",
@@ -634,16 +634,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 58.4,
+      "score": 58.27,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 10.26,
+        "recency": 10.13,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T22:24:14Z"
+      "last_seen_at": "2026-12-19T23:22:33Z"
     },
     {
       "source": "rss",
