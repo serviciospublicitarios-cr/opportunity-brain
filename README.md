@@ -1,6 +1,7 @@
 # 🧠 Opportunity Brain — Cerebro Investigador 24/7 (costo $0)
 
-Motor autónomo en **Python puro (stdlib, cero dependencias)** que vigila tendencias y
+Motor autónomo en **Python open source** (única regla de stack: **todo debe ser open source** —
+sin vendor lock-in, sin APIs de pago, sin librerías propietarias) que vigila tendencias y
 oportunidades en tiempo real desde **GitHub**, **Hugging Face**, **Hacker News**,
 **Google Trends (CR/US)** y **feeds RSS**, las puntúa matemáticamente (0–100),
 las deduplica en **SQLite**, arbitra las mejores con **LLMs gratuitos en la nube**

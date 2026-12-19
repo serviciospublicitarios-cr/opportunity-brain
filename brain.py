@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Opportunity Brain — Cloud-Ready 24/7 Trend & Opportunity Scout (Stdlib Only).
+Opportunity Brain — Cloud-Ready 24/7 Trend & Opportunity Scout (Open Source Only).
 
 Sources (zero API keys required):
   - GitHub Search API (fast-rising recent repositories)
