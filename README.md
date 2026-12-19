@@ -111,11 +111,45 @@ deduplicación + reportes, y la carga segura de `SECRETS.env`.
 ## Roadmap (visión: tu cerebro, sin dueño empresarial)
 
 - [x] Recolectores públicos + scorer determinístico + SQLite + reportes
-- [x] Arbitraje multi-modelo gratuito con consenso
+- [x] Arbitraje multi-modelo gratuito con consenso ponderado por reputación
 - [x] Nube 24/7 gratis (GitHub Actions) + archivo seguro `SECRETS.env`
-- [ ] **Servidor MCP** para exponer el cerebro como herramienta a cualquier cliente
-- [ ] **Dashboard web** accesible desde cualquier navegador
+- [x] **Servidor MCP** — el cerebro como herramienta para cualquier cliente IA
+      (Claude Desktop, Cursor, agentes propios): `python3 mcp_server.py`
+- [x] **Dashboard web** — estado vivo desde cualquier navegador: `python3 dashboard.py`
+      → `http://localhost:8080` (auto-refresh cada 60 s)
 - [ ] **Memoria RAG** de mejora propia (el cerebro aprende de sus ciclos anteriores)
 - [ ] **Modo PC local**: cuando la nube esté perfecta, migrar el daemon a tu máquina
+
+## Servidor MCP (el cerebro como herramienta)
+
+```bash
+python3 mcp_server.py   # stdio JSON-RPC, sin dependencias
+```
+
+Herramientas expuestas: `brain_status`, `top_signals`, `search_signals`
+(memoria del cerebro), `latest_report` y `run_cycle`.
+
+Config en Claude Desktop (`claude_desktop_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "opportunity-brain": {
+      "command": "python3",
+      "args": ["/ruta/a/opportunity-brain/mcp_server.py"]
+    }
+  }
+}
+```
+
+## Dashboard web
+
+```bash
+python3 dashboard.py          # http://localhost:8080
+PORT=9000 python3 dashboard.py
+```
+
+Ranking de señales, contadores del último ciclo, reputación de los LLM y
+enlace al reporte Markdown — auto-actualización cada 60 segundos.
 
 *Investigación completa de tiers gratis con fuentes: [FREE_TIERS.md](FREE_TIERS.md).*
