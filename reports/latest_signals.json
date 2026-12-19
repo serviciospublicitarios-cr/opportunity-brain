@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T14:25:55Z",
-    "finished_at": "2026-12-19T14:26:01Z",
+    "started_at": "2026-12-19T15:26:32Z",
+    "finished_at": "2026-12-19T15:26:38Z",
     "fetched_count": 171,
-    "new_count": 23,
+    "new_count": 29,
     "alert_count": 0,
     "errors": []
   },
@@ -166,16 +166,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 68.73,
+      "score": 68.54,
       "score_breakdown": {
         "traction": 38.26,
-        "recency": 13.97,
+        "recency": 13.78,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "github",
@@ -198,25 +198,25 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.97,
+      "score": 67.88,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.97,
+        "recency": 5.88,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (126 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (128 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 126,
+        "stars": 128,
         "forks": 22,
         "open_issues": 0
       },
@@ -232,23 +232,23 @@
       ],
       "score": 65.85,
       "score_breakdown": {
-        "traction": 37.47,
-        "recency": 6.38,
+        "traction": 37.55,
+        "recency": 6.29,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (815 stars)",
+      "title": "huizhi-ai/AI-IAM (816 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 815,
+        "stars": 816,
         "forks": 38,
         "open_issues": 13
       },
@@ -262,16 +262,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 65.03,
+      "score": 64.91,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 8.53,
+        "recency": 8.41,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "rss",
@@ -371,16 +371,16 @@
         "indie-hacker",
         "local-first"
       ],
-      "score": 59.6,
+      "score": 59.45,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 11.47,
+        "recency": 11.31,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "rss",
@@ -461,6 +461,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] manchester city - hull city",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 56.87,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.62,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T15:26:38Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] lecce vs inter",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 5000+.",
@@ -487,32 +513,6 @@
     },
     {
       "source": "github",
-      "title": "wrong-nebula/glide (74 stars)",
-      "url": "https://github.com/wrong-nebula/glide",
-      "summary": "Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror",
-      "published_at": "2026-12-17T11:04:24Z",
-      "metrics": {
-        "stars": 74,
-        "forks": 7,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "swift"
-      ],
-      "score": 56.63,
-      "score_breakdown": {
-        "traction": 33.38,
-        "recency": 12.25,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
-    },
-    {
-      "source": "github",
       "title": "LambdaTest/embody (111 stars)",
       "url": "https://github.com/LambdaTest/embody",
       "summary": "TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator, Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.",
@@ -532,16 +532,42 @@
         "android-emulator",
         "browser-automation"
       ],
-      "score": 56.53,
+      "score": 56.47,
       "score_breakdown": {
         "traction": 35.57,
-        "recency": 4.46,
+        "recency": 4.4,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
+    },
+    {
+      "source": "github",
+      "title": "wrong-nebula/glide (74 stars)",
+      "url": "https://github.com/wrong-nebula/glide",
+      "summary": "Fast, local-first native Swift 6 macOS voice & desktop agent with Raycast, FluidAudio ANE STT, and Tailscale iPhone mirror",
+      "published_at": "2026-12-17T11:04:24Z",
+      "metrics": {
+        "stars": 74,
+        "forks": 7,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "swift"
+      ],
+      "score": 56.46,
+      "score_breakdown": {
+        "traction": 33.38,
+        "recency": 12.08,
+        "commercial": 11.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "github",
@@ -564,27 +590,27 @@
         "knowledge-graph",
         "local-first"
       ],
-      "score": 56.19,
+      "score": 56.14,
       "score_breakdown": {
         "traction": 30.84,
-        "recency": 3.35,
+        "recency": 3.3,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "github",
-      "title": "nexu-io/opentv (1572 stars)",
+      "title": "nexu-io/opentv (1582 stars)",
       "url": "https://github.com/nexu-io/opentv",
       "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
       "published_at": "2026-12-14T16:35:31Z",
       "metrics": {
-        "stars": 1572,
-        "forks": 329,
-        "open_issues": 40
+        "stars": 1582,
+        "forks": 332,
+        "open_issues": 37
       },
       "tags": [
         "github",
@@ -596,41 +622,41 @@
         "codex",
         "deepseek"
       ],
-      "score": 55.87,
+      "score": 55.8,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 4.87,
+        "recency": 4.8,
         "commercial": 11.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "hackernews",
       "title": "Anthropic Expands Blocks on LLM Research",
       "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-      "summary": "HN points=21, comments=3.",
+      "summary": "HN points=22, comments=3.",
       "published_at": "2026-12-19T04:20:40Z",
       "metrics": {
-        "points": 21,
+        "points": 22,
         "comments": 3
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 55.51,
+      "score": 55.47,
       "score_breakdown": {
-        "traction": 28.28,
-        "recency": 21.73,
+        "traction": 28.54,
+        "recency": 21.43,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T14:26:00Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     },
     {
       "source": "rss",
@@ -660,10 +686,10 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] diputado",
+      "title": "[Google Trends CR] alonso solís",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
-      "published_at": "Thu, 17 Dec 2026 19:40:00 -0800",
+      "published_at": "Fri, 18 Dec 2026 15:00:00 -0800",
       "metrics": {
         "approx_traffic": 2000,
         "geo": "CR"
@@ -673,42 +699,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 54.66,
+      "score": 54.78,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 19.77,
+        "recency": 19.9,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] bayern - werder bremen",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Fri, 18 Dec 2026 10:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 54.42,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 19.53,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T12:35:47Z"
+      "last_seen_at": "2026-12-19T15:26:38Z"
     }
   ]
 }
