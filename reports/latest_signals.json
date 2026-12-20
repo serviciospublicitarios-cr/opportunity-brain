@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T08:36:25Z",
-    "finished_at": "2026-12-20T08:36:31Z",
+    "started_at": "2026-12-20T09:29:22Z",
+    "finished_at": "2026-12-20T09:29:26Z",
     "fetched_count": 171,
-    "new_count": 19,
+    "new_count": 8,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,16 +13,16 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 6,
-      "mean": 40.88,
-      "cycle_mean": 37.12,
+      "samples": 7,
+      "mean": 40.35,
+      "cycle_mean": 37.17,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
       "tracked": 14,
       "promoted": 0,
-      "pruned": 6
+      "pruned": 8
     },
     "errors": []
   },
@@ -371,6 +371,31 @@
     },
     {
       "source": "hackernews",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "HN points=70, comments=9.",
+      "published_at": "2026-12-20T07:48:49Z",
+      "metrics": {
+        "points": 70,
+        "comments": 9
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 60.7,
+      "score_breakdown": {
+        "traction": 36.28,
+        "recency": 24.42,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T09:29:26Z"
+    },
+    {
+      "source": "hackernews",
       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "url": "https://news.ycombinator.com/item?id=50968901",
       "summary": "HN points=64, comments=9. I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; serv",
@@ -632,52 +657,26 @@
       "source": "hackernews",
       "title": "SSHush – a policy-aware SSH agent",
       "url": "https://sshu.sh/",
-      "summary": "HN points=68, comments=20.",
+      "summary": "HN points=72, comments=21.",
       "published_at": "2026-12-19T22:27:57Z",
       "metrics": {
-        "points": 68,
-        "comments": 20
+        "points": 72,
+        "comments": 21
       },
       "tags": [
         "hackernews",
         "agent"
       ],
-      "score": 59.01,
+      "score": 59.12,
       "score_breakdown": {
-        "traction": 37.3,
-        "recency": 21.71,
+        "traction": 37.67,
+        "recency": 21.45,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T08:36:31Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] finca",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 58.16,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.27,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-20T09:29:26Z"
     }
   ]
 }
