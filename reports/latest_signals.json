@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-19T23:22:27Z",
-    "finished_at": "2026-12-19T23:22:33Z",
+    "started_at": "2026-12-20T00:35:55Z",
+    "finished_at": "2026-12-20T00:35:59Z",
     "fetched_count": 171,
-    "new_count": 22,
+    "new_count": 30,
     "alert_count": 0,
     "errors": []
   },
@@ -174,26 +174,26 @@
       "source": "hackernews",
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=108, comments=24.",
+      "summary": "HN points=124, comments=28.",
       "published_at": "2026-12-19T19:26:41Z",
       "metrics": {
-        "points": 108,
-        "comments": 24
+        "points": 124,
+        "comments": 28
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 69.1,
+      "score": 68.77,
       "score_breakdown": {
-        "traction": 39.93,
-        "recency": 23.67,
+        "traction": 40.0,
+        "recency": 23.27,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "github",
@@ -216,16 +216,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.27,
+      "score": 67.18,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.27,
+        "recency": 5.18,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "github",
@@ -248,16 +248,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 67.26,
+      "score": 67.05,
       "score_breakdown": {
         "traction": 38.42,
-        "recency": 12.34,
+        "recency": 12.13,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "rss",
@@ -274,25 +274,25 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 67.21,
+      "score": 66.82,
       "score_breakdown": {
         "traction": 37.63,
-        "recency": 23.58,
+        "recency": 23.18,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (134 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (135 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 134,
+        "stars": 135,
         "forks": 22,
         "open_issues": 1
       },
@@ -306,16 +306,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.43,
+      "score": 65.37,
       "score_breakdown": {
-        "traction": 37.79,
-        "recency": 5.63,
+        "traction": 37.83,
+        "recency": 5.54,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "rss",
@@ -345,12 +345,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (823 stars)",
+      "title": "huizhi-ai/AI-IAM (826 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 823,
+        "stars": 826,
         "forks": 40,
         "open_issues": 13
       },
@@ -364,16 +364,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 64.03,
+      "score": 63.9,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.53,
+        "recency": 7.4,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "hackernews",
@@ -402,14 +402,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1162 stars)",
+      "title": "Bndrwe/bob (1214 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1162,
-        "forks": 103,
-        "open_issues": 10
+        "stars": 1214,
+        "forks": 107,
+        "open_issues": 5
       },
       "tags": [
         "github",
@@ -421,16 +421,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 62.82,
+      "score": 62.53,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 17.32,
+        "recency": 17.03,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "rss",
@@ -459,6 +459,32 @@
       "last_seen_at": "2026-12-19T17:23:45Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends US] bulls vs mavericks",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sat, 19 Dec 2026 16:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 62.48,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.85,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T00:35:59Z"
+    },
+    {
       "source": "hackernews",
       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "url": "https://news.ycombinator.com/item?id=50968901",
@@ -482,6 +508,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T20:27:04Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] christmas storm forecast",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 16:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.91,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.91,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T00:35:59Z"
     },
     {
       "source": "rss",
@@ -614,87 +666,29 @@
       "last_seen_at": "2026-12-19T10:25:58Z"
     },
     {
-      "source": "github",
-      "title": "Jingran96/jr-agent (106 stars)",
-      "url": "https://github.com/Jingran96/jr-agent",
-      "summary": "本地优先的多站工作台：总览订单/流量/搜索，随手记与待办交给 Codex / Claude Code 领活。A local-first dashboard & work journal for solo builders running many sites.",
-      "published_at": "2026-12-17T06:18:27Z",
-      "metrics": {
-        "stars": 106,
-        "forks": 30,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "dashboard",
-        "indie-hacker",
-        "local-first"
-      ],
-      "score": 58.27,
-      "score_breakdown": {
-        "traction": 37.14,
-        "recency": 10.13,
-        "commercial": 11.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T23:22:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] finca",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 58.16,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.27,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
       "source": "hackernews",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "url": "https://mlnews.fyi/",
-      "summary": "HN points=15, comments=10. I&#x27;m learning ML at the moment + having fun creating &quot;news&quot; sites where agents can do content discovery (see  https:&#x2F;&#x2F;tradernews.fyi  and  https:&#x2F;&#x2F;venturenews.fyi ). ML News ( https:&#x2F;&#x2F;mlnews.fyi&#x2F; ) is for ML. Every day it finds interesting ML papers,",
-      "published_at": "2026-12-19T07:25:36Z",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "summary": "HN points=18, comments=7.",
+      "published_at": "2026-12-19T22:27:57Z",
       "metrics": {
-        "points": 15,
-        "comments": 10
+        "points": 18,
+        "comments": 7
       },
       "tags": [
         "hackernews",
         "agent"
       ],
-      "score": 57.99,
+      "score": 58.71,
       "score_breakdown": {
-        "traction": 29.22,
-        "recency": 23.27,
+        "traction": 28.94,
+        "recency": 24.27,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T12:35:47Z"
+      "last_seen_at": "2026-12-20T00:35:59Z"
     }
   ]
 }
