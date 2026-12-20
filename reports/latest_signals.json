@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T07:45:00Z",
-    "finished_at": "2026-12-20T07:45:10Z",
+    "started_at": "2026-12-20T08:36:25Z",
+    "finished_at": "2026-12-20T08:36:31Z",
     "fetched_count": 171,
-    "new_count": 15,
+    "new_count": 19,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 5,
-      "mean": 41.63,
-      "cycle_mean": 41.45,
+      "samples": 6,
+      "mean": 40.88,
+      "cycle_mean": 37.12,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 13,
+      "tracked": 14,
       "promoted": 0,
       "pruned": 6
     },
@@ -190,38 +190,6 @@
       "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
-      "source": "github",
-      "title": "icodehq/icode-dive (566 stars)",
-      "url": "https://github.com/icodehq/icode-dive",
-      "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
-      "published_at": "2026-12-15T07:17:07Z",
-      "metrics": {
-        "stars": 566,
-        "forks": 24,
-        "open_issues": 3
-      },
-      "tags": [
-        "github",
-        "go",
-        "chatgpt",
-        "claude-code",
-        "codex",
-        "computer-use",
-        "desktop-agent",
-        "desktop-automation"
-      ],
-      "score": 66.69,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 4.69,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends CR] posiciones de fc barcelona contra real sociedad",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -299,70 +267,6 @@
       "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
-      "source": "github",
-      "title": "ftooling/fcode (184 stars)",
-      "url": "https://github.com/ftooling/fcode",
-      "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-      "published_at": "2026-12-17T20:32:54Z",
-      "metrics": {
-        "stars": 184,
-        "forks": 2,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "rust",
-        "acp",
-        "ai",
-        "coding-agent",
-        "desktop",
-        "mcp",
-        "ratatui"
-      ],
-      "score": 66.01,
-      "score_breakdown": {
-        "traction": 38.53,
-        "recency": 10.99,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
-    },
-    {
-      "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (149 stars)",
-      "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
-      "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
-      "published_at": "2026-12-15T12:05:46Z",
-      "metrics": {
-        "stars": 149,
-        "forks": 22,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "computer-use",
-        "macos",
-        "mcp"
-      ],
-      "score": 65.36,
-      "score_breakdown": {
-        "traction": 38.35,
-        "recency": 5.02,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends US] earthquake now",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -390,31 +294,6 @@
     },
     {
       "source": "hackernews",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "summary": "HN points=62, comments=19.",
-      "published_at": "2026-12-19T22:27:57Z",
-      "metrics": {
-        "points": 62,
-        "comments": 19
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 64.23,
-      "score_breakdown": {
-        "traction": 36.75,
-        "recency": 21.97,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
-    },
-    {
-      "source": "hackernews",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
@@ -437,38 +316,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T06:39:06Z"
-    },
-    {
-      "source": "github",
-      "title": "huizhi-ai/AI-IAM (847 stars)",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "published_at": "2026-12-16T08:59:17Z",
-      "metrics": {
-        "stars": 847,
-        "forks": 40,
-        "open_issues": 13
-      },
-      "tags": [
-        "github",
-        "java",
-        "ai-agent",
-        "apisix",
-        "iam",
-        "litellm",
-        "mcp",
-        "oauth2"
-      ],
-      "score": 63.2,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 6.7,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "rss",
@@ -521,38 +368,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T00:35:59Z"
-    },
-    {
-      "source": "github",
-      "title": "Bndrwe/bob (1659 stars)",
-      "url": "https://github.com/Bndrwe/bob",
-      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-      "published_at": "2026-12-18T20:56:48Z",
-      "metrics": {
-        "stars": 1659,
-        "forks": 150,
-        "open_issues": 10
-      },
-      "tags": [
-        "github",
-        "python",
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp"
-      ],
-      "score": 60.92,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 15.42,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "hackernews",
@@ -708,6 +523,161 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T06:41:06Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] protect college sports act",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 23:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.74,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.74,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T07:45:10Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] weather forecast",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.72,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.72,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T19:29:13Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] earthquake",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 02:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.68,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.68,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] sl vs ind",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 00:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.23,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.23,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T10:25:58Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "summary": "HN points=68, comments=20.",
+      "published_at": "2026-12-19T22:27:57Z",
+      "metrics": {
+        "points": 68,
+        "comments": 20
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 59.01,
+      "score_breakdown": {
+        "traction": 37.3,
+        "recency": 21.71,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T08:36:31Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] finca",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sat, 19 Dec 2026 06:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 58.16,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.27,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T19:29:13Z"
     }
   ]
 }
