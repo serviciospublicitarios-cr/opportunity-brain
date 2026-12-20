@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T06:41:00Z",
-    "finished_at": "2026-12-20T06:41:06Z",
+    "started_at": "2026-12-20T07:45:00Z",
+    "finished_at": "2026-12-20T07:45:10Z",
     "fetched_count": 171,
-    "new_count": 17,
+    "new_count": 15,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,16 +13,16 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 4,
-      "mean": 41.67,
-      "cycle_mean": 41.4,
+      "samples": 5,
+      "mean": 41.63,
+      "cycle_mean": 41.45,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 11,
+      "tracked": 13,
       "promoted": 0,
-      "pruned": 0
+      "pruned": 6
     },
     "errors": []
   },
@@ -190,31 +190,6 @@
       "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
-      "source": "hackernews",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=145, comments=31.",
-      "published_at": "2026-12-19T19:26:41Z",
-      "metrics": {
-        "points": 145,
-        "comments": 31
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 66.89,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 21.39,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
-    },
-    {
       "source": "github",
       "title": "icodehq/icode-dive (566 stars)",
       "url": "https://github.com/icodehq/icode-dive",
@@ -235,16 +210,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 66.76,
+      "score": 66.69,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 4.76,
+        "recency": 4.69,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
+      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "rss",
@@ -271,6 +246,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T04:09:47Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+      "summary": "HN points=147, comments=32.",
+      "published_at": "2026-12-19T19:26:41Z",
+      "metrics": {
+        "points": 147,
+        "comments": 32
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 66.57,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 21.07,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "rss",
@@ -319,25 +319,25 @@
         "mcp",
         "ratatui"
       ],
-      "score": 66.17,
+      "score": 66.01,
       "score_breakdown": {
         "traction": 38.53,
-        "recency": 11.15,
+        "recency": 10.99,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
+      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (147 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (149 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 147,
+        "stars": 149,
         "forks": 22,
         "open_issues": 1
       },
@@ -351,16 +351,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.37,
+      "score": 65.36,
       "score_breakdown": {
-        "traction": 38.28,
-        "recency": 5.09,
+        "traction": 38.35,
+        "recency": 5.02,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
+      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "rss",
@@ -392,26 +392,26 @@
       "source": "hackernews",
       "title": "SSHush – a policy-aware SSH agent",
       "url": "https://sshu.sh/",
-      "summary": "HN points=60, comments=19.",
+      "summary": "HN points=62, comments=19.",
       "published_at": "2026-12-19T22:27:57Z",
       "metrics": {
-        "points": 60,
+        "points": 62,
         "comments": 19
       },
       "tags": [
         "hackernews",
         "agent"
       ],
-      "score": 64.4,
+      "score": 64.23,
       "score_breakdown": {
-        "traction": 36.6,
-        "recency": 22.3,
+        "traction": 36.75,
+        "recency": 21.97,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
+      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "hackernews",
@@ -440,12 +440,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (843 stars)",
+      "title": "huizhi-ai/AI-IAM (847 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 843,
+        "stars": 847,
         "forks": 40,
         "open_issues": 13
       },
@@ -459,16 +459,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 63.3,
+      "score": 63.2,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 6.8,
+        "recency": 6.7,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
+      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "rss",
@@ -524,14 +524,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1582 stars)",
+      "title": "Bndrwe/bob (1659 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1582,
-        "forks": 144,
-        "open_issues": 5
+        "stars": 1659,
+        "forks": 150,
+        "open_issues": 10
       },
       "tags": [
         "github",
@@ -543,16 +543,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 61.15,
+      "score": 60.92,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 15.65,
+        "recency": 15.42,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
+      "last_seen_at": "2026-12-20T07:45:10Z"
     },
     {
       "source": "hackernews",
