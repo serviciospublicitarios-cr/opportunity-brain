@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T04:09:41Z",
-    "finished_at": "2026-12-20T04:09:47Z",
+    "started_at": "2026-12-20T04:32:05Z",
+    "finished_at": "2026-12-20T04:32:10Z",
     "fetched_count": 171,
-    "new_count": 14,
+    "new_count": 12,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 1,
-      "mean": 41.91,
-      "cycle_mean": 41.91,
+      "samples": 2,
+      "mean": 41.79,
+      "cycle_mean": 41.67,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -203,16 +203,16 @@
         "hackernews",
         "mcp"
       ],
-      "score": 67.65,
+      "score": 67.53,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 22.15,
+        "recency": 22.03,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
+      "last_seen_at": "2026-12-20T04:32:10Z"
     },
     {
       "source": "github",
@@ -235,16 +235,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 66.93,
+      "score": 66.91,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 4.93,
+        "recency": 4.91,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
+      "last_seen_at": "2026-12-20T04:32:10Z"
     },
     {
       "source": "rss",
@@ -267,38 +267,6 @@
         "recency": 23.06,
         "commercial": 0.0,
         "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
-    },
-    {
-      "source": "github",
-      "title": "ftooling/fcode (182 stars)",
-      "url": "https://github.com/ftooling/fcode",
-      "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
-      "published_at": "2026-12-17T20:32:54Z",
-      "metrics": {
-        "stars": 182,
-        "forks": 2,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "rust",
-        "acp",
-        "ai",
-        "coding-agent",
-        "desktop",
-        "mcp",
-        "ratatui"
-      ],
-      "score": 66.5,
-      "score_breakdown": {
-        "traction": 38.46,
-        "recency": 11.55,
-        "commercial": 16.5,
-        "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
@@ -332,12 +300,44 @@
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (141 stars)",
+      "title": "ftooling/fcode (182 stars)",
+      "url": "https://github.com/ftooling/fcode",
+      "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "published_at": "2026-12-17T20:32:54Z",
+      "metrics": {
+        "stars": 182,
+        "forks": 2,
+        "open_issues": 1
+      },
+      "tags": [
+        "github",
+        "rust",
+        "acp",
+        "ai",
+        "coding-agent",
+        "desktop",
+        "mcp",
+        "ratatui"
+      ],
+      "score": 66.44,
+      "score_breakdown": {
+        "traction": 38.46,
+        "recency": 11.49,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T04:32:10Z"
+    },
+    {
+      "source": "github",
+      "title": "Mars-CRM-Agent/OpenSkydive (142 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 141,
+        "stars": 142,
         "forks": 22,
         "open_issues": 1
       },
@@ -351,16 +351,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.33,
+      "score": 65.34,
       "score_breakdown": {
-        "traction": 38.06,
-        "recency": 5.27,
+        "traction": 38.1,
+        "recency": 5.24,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
+      "last_seen_at": "2026-12-20T04:32:10Z"
     },
     {
       "source": "rss",
@@ -415,12 +415,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (835 stars)",
+      "title": "huizhi-ai/AI-IAM (836 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 835,
+        "stars": 836,
         "forks": 40,
         "open_issues": 13
       },
@@ -434,41 +434,41 @@
         "mcp",
         "oauth2"
       ],
-      "score": 63.55,
+      "score": 63.51,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.05,
+        "recency": 7.01,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
+      "last_seen_at": "2026-12-20T04:32:10Z"
     },
     {
       "source": "hackernews",
       "title": "SSHush – a policy-aware SSH agent",
       "url": "https://sshu.sh/",
-      "summary": "HN points=43, comments=12.",
+      "summary": "HN points=44, comments=13.",
       "published_at": "2026-12-19T22:27:57Z",
       "metrics": {
-        "points": 43,
-        "comments": 12
+        "points": 44,
+        "comments": 13
       },
       "tags": [
         "hackernews",
         "agent"
       ],
-      "score": 62.69,
+      "score": 62.84,
       "score_breakdown": {
-        "traction": 34.09,
-        "recency": 23.1,
+        "traction": 34.36,
+        "recency": 22.98,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
+      "last_seen_at": "2026-12-20T04:32:10Z"
     },
     {
       "source": "rss",
@@ -524,14 +524,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1391 stars)",
+      "title": "Bndrwe/bob (1425 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1391,
-        "forks": 127,
-        "open_issues": 4
+        "stars": 1425,
+        "forks": 130,
+        "open_issues": 6
       },
       "tags": [
         "github",
@@ -543,16 +543,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 61.7,
+      "score": 61.62,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 16.2,
+        "recency": 16.12,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
+      "last_seen_at": "2026-12-20T04:32:10Z"
     },
     {
       "source": "hackernews",
