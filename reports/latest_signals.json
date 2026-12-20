@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T02:31:29Z",
-    "finished_at": "2026-12-20T02:31:35Z",
+    "started_at": "2026-12-20T03:32:57Z",
+    "finished_at": "2026-12-20T03:33:01Z",
     "fetched_count": 171,
-    "new_count": 12,
+    "new_count": 19,
     "alert_count": 0,
     "errors": []
   },
@@ -174,26 +174,26 @@
       "source": "hackernews",
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=134, comments=30.",
+      "summary": "HN points=140, comments=31.",
       "published_at": "2026-12-19T19:26:41Z",
       "metrics": {
-        "points": 134,
-        "comments": 30
+        "points": 140,
+        "comments": 31
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 68.16,
+      "score": 67.84,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 22.66,
+        "recency": 22.34,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T02:31:35Z"
+      "last_seen_at": "2026-12-20T03:33:01Z"
     },
     {
       "source": "github",
@@ -216,25 +216,51 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.04,
+      "score": 66.97,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.04,
+        "recency": 4.97,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T02:31:35Z"
+      "last_seen_at": "2026-12-20T03:33:01Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de fc barcelona contra real sociedad",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sat, 19 Dec 2026 14:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 66.89,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 23.25,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T03:33:01Z"
     },
     {
       "source": "github",
-      "title": "ftooling/fcode (181 stars)",
+      "title": "ftooling/fcode (182 stars)",
       "url": "https://github.com/ftooling/fcode",
       "summary": "Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
       "published_at": "2026-12-17T20:32:54Z",
       "metrics": {
-        "stars": 181,
+        "stars": 182,
         "forks": 2,
         "open_issues": 1
       },
@@ -248,16 +274,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 66.73,
+      "score": 66.6,
       "score_breakdown": {
-        "traction": 38.42,
-        "recency": 11.81,
+        "traction": 38.46,
+        "recency": 11.65,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T02:31:35Z"
+      "last_seen_at": "2026-12-20T03:33:01Z"
     },
     {
       "source": "rss",
@@ -287,12 +313,12 @@
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (137 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (141 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 137,
+        "stars": 141,
         "forks": 22,
         "open_issues": 1
       },
@@ -306,16 +332,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.3,
+      "score": 65.37,
       "score_breakdown": {
-        "traction": 37.91,
-        "recency": 5.39,
+        "traction": 38.06,
+        "recency": 5.32,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T02:31:35Z"
+      "last_seen_at": "2026-12-20T03:33:01Z"
     },
     {
       "source": "rss",
@@ -370,12 +396,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (831 stars)",
+      "title": "huizhi-ai/AI-IAM (832 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 831,
+        "stars": 832,
         "forks": 40,
         "open_issues": 13
       },
@@ -389,16 +415,41 @@
         "mcp",
         "oauth2"
       ],
-      "score": 63.71,
+      "score": 63.61,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.21,
+        "recency": 7.11,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T02:31:35Z"
+      "last_seen_at": "2026-12-20T03:33:01Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "summary": "HN points=41, comments=11.",
+      "published_at": "2026-12-19T22:27:57Z",
+      "metrics": {
+        "points": 41,
+        "comments": 11
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 62.5,
+      "score_breakdown": {
+        "traction": 33.7,
+        "recency": 23.3,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T03:33:01Z"
     },
     {
       "source": "rss",
@@ -454,14 +505,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1297 stars)",
+      "title": "Bndrwe/bob (1356 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1297,
-        "forks": 118,
-        "open_issues": 6
+        "stars": 1356,
+        "forks": 123,
+        "open_issues": 4
       },
       "tags": [
         "github",
@@ -473,41 +524,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 62.08,
+      "score": 61.84,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 16.58,
+        "recency": 16.34,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T02:31:35Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "summary": "HN points=37, comments=8.",
-      "published_at": "2026-12-19T22:27:57Z",
-      "metrics": {
-        "points": 37,
-        "comments": 8
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 61.77,
-      "score_breakdown": {
-        "traction": 32.64,
-        "recency": 23.63,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T02:31:35Z"
+      "last_seen_at": "2026-12-20T03:33:01Z"
     },
     {
       "source": "hackernews",
@@ -663,32 +689,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] sl vs ind",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 00:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.23,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.23,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
     }
   ]
 }
