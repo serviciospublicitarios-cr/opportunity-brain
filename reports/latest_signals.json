@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T00:35:55Z",
-    "finished_at": "2026-12-20T00:35:59Z",
+    "started_at": "2026-12-20T01:41:39Z",
+    "finished_at": "2026-12-20T01:41:45Z",
     "fetched_count": 171,
-    "new_count": 30,
+    "new_count": 15,
     "alert_count": 0,
     "errors": []
   },
@@ -174,35 +174,35 @@
       "source": "hackernews",
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=124, comments=28.",
+      "summary": "HN points=131, comments=29.",
       "published_at": "2026-12-19T19:26:41Z",
       "metrics": {
-        "points": 124,
-        "comments": 28
+        "points": 131,
+        "comments": 29
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 68.77,
+      "score": 68.42,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 23.27,
+        "recency": 22.92,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
+      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "github",
-      "title": "icodehq/icode-dive (565 stars)",
+      "title": "icodehq/icode-dive (566 stars)",
       "url": "https://github.com/icodehq/icode-dive",
       "summary": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
       "published_at": "2026-12-15T07:17:07Z",
       "metrics": {
-        "stars": 565,
+        "stars": 566,
         "forks": 24,
         "open_issues": 3
       },
@@ -216,16 +216,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.18,
+      "score": 67.1,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.18,
+        "recency": 5.1,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
+      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "github",
@@ -248,16 +248,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 67.05,
+      "score": 66.87,
       "score_breakdown": {
         "traction": 38.42,
-        "recency": 12.13,
+        "recency": 11.95,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
+      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "rss",
@@ -274,25 +274,25 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 66.82,
+      "score": 66.47,
       "score_breakdown": {
         "traction": 37.63,
-        "recency": 23.18,
+        "recency": 22.83,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
+      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (135 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (137 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 135,
+        "stars": 137,
         "forks": 22,
         "open_issues": 1
       },
@@ -306,16 +306,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.37,
+      "score": 65.36,
       "score_breakdown": {
-        "traction": 37.83,
-        "recency": 5.54,
+        "traction": 37.91,
+        "recency": 5.46,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
+      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "rss",
@@ -344,38 +344,6 @@
       "last_seen_at": "2026-12-19T11:25:18Z"
     },
     {
-      "source": "github",
-      "title": "huizhi-ai/AI-IAM (826 stars)",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "published_at": "2026-12-16T08:59:17Z",
-      "metrics": {
-        "stars": 826,
-        "forks": 40,
-        "open_issues": 13
-      },
-      "tags": [
-        "github",
-        "java",
-        "ai-agent",
-        "apisix",
-        "iam",
-        "litellm",
-        "mcp",
-        "oauth2"
-      ],
-      "score": 63.9,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 7.4,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
-    },
-    {
       "source": "hackernews",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
@@ -402,35 +370,35 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1214 stars)",
-      "url": "https://github.com/Bndrwe/bob",
-      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
-      "published_at": "2026-12-18T20:56:48Z",
+      "title": "huizhi-ai/AI-IAM (830 stars)",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+      "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 1214,
-        "forks": 107,
-        "open_issues": 5
+        "stars": 830,
+        "forks": 40,
+        "open_issues": 13
       },
       "tags": [
         "github",
-        "python",
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp"
+        "java",
+        "ai-agent",
+        "apisix",
+        "iam",
+        "litellm",
+        "mcp",
+        "oauth2"
       ],
-      "score": 62.53,
+      "score": 63.79,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 17.03,
-        "commercial": 5.5,
+        "recency": 7.29,
+        "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
+      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "rss",
@@ -483,6 +451,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T00:35:59Z"
+    },
+    {
+      "source": "github",
+      "title": "Bndrwe/bob (1260 stars)",
+      "url": "https://github.com/Bndrwe/bob",
+      "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "published_at": "2026-12-18T20:56:48Z",
+      "metrics": {
+        "stars": 1260,
+        "forks": 113,
+        "open_issues": 5
+      },
+      "tags": [
+        "github",
+        "python",
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp"
+      ],
+      "score": 62.27,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 16.77,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "hackernews",
@@ -588,6 +588,31 @@
       "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
+      "source": "hackernews",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "summary": "HN points=23, comments=8.",
+      "published_at": "2026-12-19T22:27:57Z",
+      "metrics": {
+        "points": 23,
+        "comments": 8
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 59.73,
+      "score_breakdown": {
+        "traction": 30.33,
+        "recency": 23.9,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T01:41:45Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends US] weather forecast",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -664,31 +689,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T10:25:58Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "summary": "HN points=18, comments=7.",
-      "published_at": "2026-12-19T22:27:57Z",
-      "metrics": {
-        "points": 18,
-        "comments": 7
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 58.71,
-      "score_breakdown": {
-        "traction": 28.94,
-        "recency": 24.27,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
     }
   ]
 }
