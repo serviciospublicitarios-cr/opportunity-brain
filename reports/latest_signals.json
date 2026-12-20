@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T19:34:37Z",
-    "finished_at": "2026-12-20T19:34:42Z",
+    "started_at": "2026-12-20T20:44:40Z",
+    "finished_at": "2026-12-20T20:44:47Z",
     "fetched_count": 171,
-    "new_count": 28,
+    "new_count": 21,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 17,
-      "mean": 38.69,
-      "cycle_mean": 38.1,
+      "samples": 18,
+      "mean": 38.66,
+      "cycle_mean": 38.09,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -268,10 +268,10 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] arsenal - manchester united",
+      "title": "[Google Trends CR] deportivo - real madrid",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "published_at": "Sun, 20 Dec 2026 11:10:00 -0800",
       "metrics": {
         "approx_traffic": 10000,
         "geo": "CR"
@@ -281,16 +281,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 64.68,
+      "score": 65.46,
       "score_breakdown": {
         "traction": 35.0,
-        "recency": 23.68,
+        "recency": 24.46,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T19:34:42Z"
+      "last_seen_at": "2026-12-20T20:44:47Z"
     },
     {
       "source": "rss",
@@ -317,6 +317,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] arsenal - manchester united",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 64.3,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 23.3,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T20:44:47Z"
     },
     {
       "source": "hackernews",
@@ -651,32 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T19:34:42Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] tell me about the recent earthquakes near simi valley and rancho palos verdes in southern california.",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 10:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.77,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.77,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
     }
   ]
 }
