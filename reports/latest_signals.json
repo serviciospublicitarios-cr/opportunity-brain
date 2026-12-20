@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T17:45:32Z",
-    "finished_at": "2026-12-20T17:45:39Z",
+    "started_at": "2026-12-20T18:40:49Z",
+    "finished_at": "2026-12-20T18:40:54Z",
     "fetched_count": 171,
-    "new_count": 19,
+    "new_count": 20,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 15,
-      "mean": 38.79,
-      "cycle_mean": 37.76,
+      "samples": 16,
+      "mean": 38.73,
+      "cycle_mean": 37.84,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -420,6 +420,32 @@
       "last_seen_at": "2026-12-20T15:30:30Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends CR] arsenal - manchester united",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 62.34,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 23.97,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T18:40:54Z"
+    },
+    {
       "source": "hackernews",
       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "url": "https://news.ycombinator.com/item?id=50968901",
@@ -524,6 +550,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] buccaneers",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sun, 20 Dec 2026 10:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.88,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.88,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T18:40:54Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] dune cast",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
@@ -625,58 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T07:45:10Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] weather forecast",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.72,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.72,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] earthquake",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 02:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.68,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.68,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-20T17:45:39Z`
-- **Fetched:** 171 | **New:** 19 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-20T18:40:54Z`
+- **Fetched:** 171 | **New:** 20 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 15 en seguimiento
@@ -23,13 +23,13 @@
 | **62.5** | `rss` | [[Google Trends US] josh brolin](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] bulls vs mavericks](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `hackernews` | [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `40/22/0/0/-0` | — |
+| **62.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `32/24/0/6/-0` | — |
 | **60.4** | `hackernews` | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | `36/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] christmas storm forecast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] what football games are on today](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
+| **59.9** | `rss` | [[Google Trends US] buccaneers](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.8** | `rss` | [[Google Trends US] dune cast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.8** | `rss` | [[Google Trends US] tell me about the recent earthquakes near simi valley and rancho palos verdes in southern california.](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.8** | `rss` | [[Google Trends US] danny ramirez](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.7** | `rss` | [[Google Trends US] protect college sports act](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
-| **59.7** | `rss` | [[Google Trends US] weather forecast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
-| **59.7** | `rss` | [[Google Trends US] earthquake](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
