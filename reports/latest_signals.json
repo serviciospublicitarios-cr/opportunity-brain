@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T18:40:49Z",
-    "finished_at": "2026-12-20T18:40:54Z",
+    "started_at": "2026-12-20T19:34:37Z",
+    "finished_at": "2026-12-20T19:34:42Z",
     "fetched_count": 171,
-    "new_count": 20,
+    "new_count": 28,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 16,
-      "mean": 38.73,
-      "cycle_mean": 37.84,
+      "samples": 17,
+      "mean": 38.69,
+      "cycle_mean": 38.1,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -268,6 +268,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] arsenal - manchester united",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 64.68,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 23.68,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T19:34:42Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] earthquake now",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -370,6 +396,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] colts",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 20 Dec 2026 11:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 62.49,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.86,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T19:34:42Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] bulls vs mavericks",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -418,32 +470,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T15:30:30Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] arsenal - manchester united",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 62.34,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 23.97,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T18:40:54Z"
     },
     {
       "source": "hackernews",
@@ -602,6 +628,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] deportivo - real madrid",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sun, 20 Dec 2026 11:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.8,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.8,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T19:34:42Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] tell me about the recent earthquakes near simi valley and rancho palos verdes in southern california.",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
@@ -625,58 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] danny ramirez",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 22:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.76,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.76,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T06:41:06Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] protect college sports act",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 23:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.74,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.74,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
     }
   ]
 }
