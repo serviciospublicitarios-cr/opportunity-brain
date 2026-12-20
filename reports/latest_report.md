@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-20T15:30:30Z`
-- **Fetched:** 171 | **New:** 25 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-20T16:48:26Z`
+- **Fetched:** 171 | **New:** 37 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 0 promovidas · 10 podadas · 15 en seguimiento
+- **Evolución de keywords:** 0 promovidas · 11 podadas · 15 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -25,6 +25,7 @@
 | **62.5** | `hackernews` | [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `40/22/0/0/-0` | — |
 | **60.4** | `hackernews` | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | `36/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] christmas storm forecast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
+| **59.9** | `rss` | [[Google Trends US] what football games are on today](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.8** | `rss` | [[Google Trends US] dune cast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.8** | `rss` | [[Google Trends US] tell me about the recent earthquakes near simi valley and rancho palos verdes in southern california.](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
@@ -32,4 +33,3 @@
 | **59.7** | `rss` | [[Google Trends US] protect college sports act](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.7** | `rss` | [[Google Trends US] weather forecast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.7** | `rss` | [[Google Trends US] earthquake](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
-| **59.2** | `rss` | [[Google Trends US] sl vs ind](https://trends.google.com/trending/rss?geo=US) | `35/24/0/0/-0` | — |

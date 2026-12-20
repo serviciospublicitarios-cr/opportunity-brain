@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T15:30:14Z",
-    "finished_at": "2026-12-20T15:30:30Z",
+    "started_at": "2026-12-20T16:48:22Z",
+    "finished_at": "2026-12-20T16:48:26Z",
     "fetched_count": 171,
-    "new_count": 25,
+    "new_count": 37,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,16 +13,16 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 13,
-      "mean": 38.93,
-      "cycle_mean": 37.85,
+      "samples": 14,
+      "mean": 38.86,
+      "cycle_mean": 37.88,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
       "tracked": 15,
       "promoted": 0,
-      "pruned": 10
+      "pruned": 11
     },
     "errors": []
   },
@@ -472,6 +472,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] what football games are on today",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sun, 20 Dec 2026 08:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.89,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.89,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T16:48:26Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] barcelona - real sociedad",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
@@ -651,32 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] sl vs ind",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 00:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.23,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.23,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T10:25:58Z"
     }
   ]
 }
