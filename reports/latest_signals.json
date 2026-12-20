@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T11:25:44Z",
-    "finished_at": "2026-12-20T11:25:50Z",
+    "started_at": "2026-12-20T12:36:58Z",
+    "finished_at": "2026-12-20T12:37:02Z",
     "fetched_count": 171,
-    "new_count": 12,
+    "new_count": 19,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,16 +13,16 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 9,
-      "mean": 39.6,
-      "cycle_mean": 37.06,
+      "samples": 10,
+      "mean": 39.36,
+      "cycle_mean": 37.22,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
       "tracked": 14,
       "promoted": 0,
-      "pruned": 8
+      "pruned": 10
     },
     "errors": []
   },
@@ -294,6 +294,31 @@
     },
     {
       "source": "hackernews",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "summary": "HN points=105, comments=59. Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment:  https:&#x2F;&#x2F;canvasbrowser.io",
+      "published_at": "2026-12-20T09:50:06Z",
+      "metrics": {
+        "points": 105,
+        "comments": 59
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 64.05,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.05,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T12:37:02Z"
+    },
+    {
+      "source": "hackernews",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
@@ -321,26 +346,26 @@
       "source": "hackernews",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "HN points=188, comments=39.",
+      "summary": "HN points=231, comments=60.",
       "published_at": "2026-12-20T07:48:49Z",
       "metrics": {
-        "points": 188,
-        "comments": 39
+        "points": 231,
+        "comments": 60
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 63.78,
+      "score": 63.39,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 23.78,
+        "recency": 23.39,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T11:25:50Z"
+      "last_seen_at": "2026-12-20T12:37:02Z"
     },
     {
       "source": "rss",
@@ -600,31 +625,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "summary": "HN points=43, comments=20. Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment:  https:&#x2F;&#x2F;canvasbrowser.io",
-      "published_at": "2026-12-20T09:50:06Z",
-      "metrics": {
-        "points": 43,
-        "comments": 20
-      },
-      "tags": [
-        "hackernews",
-        "show hn"
-      ],
-      "score": 59.71,
-      "score_breakdown": {
-        "traction": 35.26,
-        "recency": 24.45,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T11:25:50Z"
     },
     {
       "source": "rss",
