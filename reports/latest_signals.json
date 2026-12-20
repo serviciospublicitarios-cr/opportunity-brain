@@ -1,7 +1,7 @@
 {
   "run": {
-    "started_at": "2026-12-20T10:26:33Z",
-    "finished_at": "2026-12-20T10:26:39Z",
+    "started_at": "2026-12-20T11:25:44Z",
+    "finished_at": "2026-12-20T11:25:50Z",
     "fetched_count": 171,
     "new_count": 12,
     "alert_count": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 8,
-      "mean": 39.92,
-      "cycle_mean": 36.94,
+      "samples": 9,
+      "mean": 39.6,
+      "cycle_mean": 37.06,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -294,31 +294,6 @@
     },
     {
       "source": "hackernews",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "HN points=130, comments=27.",
-      "published_at": "2026-12-20T07:48:49Z",
-      "metrics": {
-        "points": 130,
-        "comments": 27
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 64.1,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.1,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T10:26:39Z"
-    },
-    {
-      "source": "hackernews",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
@@ -341,6 +316,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T06:39:06Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "HN points=188, comments=39.",
+      "published_at": "2026-12-20T07:48:49Z",
+      "metrics": {
+        "points": 188,
+        "comments": 39
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 63.78,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.78,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T11:25:50Z"
     },
     {
       "source": "rss",
@@ -602,6 +602,31 @@
       "last_seen_at": "2026-12-19T19:29:13Z"
     },
     {
+      "source": "hackernews",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "summary": "HN points=43, comments=20. Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment:  https:&#x2F;&#x2F;canvasbrowser.io",
+      "published_at": "2026-12-20T09:50:06Z",
+      "metrics": {
+        "points": 43,
+        "comments": 20
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 59.71,
+      "score_breakdown": {
+        "traction": 35.26,
+        "recency": 24.45,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T11:25:50Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends US] earthquake",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -652,31 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T10:25:58Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "summary": "HN points=72, comments=21.",
-      "published_at": "2026-12-19T22:27:57Z",
-      "metrics": {
-        "points": 72,
-        "comments": 21
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 59.12,
-      "score_breakdown": {
-        "traction": 37.67,
-        "recency": 21.45,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T09:29:26Z"
     }
   ]
 }
