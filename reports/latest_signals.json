@@ -1,10 +1,29 @@
 {
   "run": {
-    "started_at": "2026-12-20T03:32:57Z",
-    "finished_at": "2026-12-20T03:33:01Z",
+    "started_at": "2026-12-20T04:09:41Z",
+    "finished_at": "2026-12-20T04:09:47Z",
     "fetched_count": 171,
-    "new_count": 19,
+    "new_count": 14,
     "alert_count": 0,
+    "alerts_detail": {
+      "sent": 0,
+      "deferred": 0
+    },
+    "concept_drift": {
+      "enabled": true,
+      "detected": false,
+      "drift_count": 0,
+      "samples": 1,
+      "mean": 41.91,
+      "cycle_mean": 41.91,
+      "last_drift_at": null
+    },
+    "keyword_evolution": {
+      "enabled": true,
+      "tracked": 11,
+      "promoted": 0,
+      "pruned": 0
+    },
     "errors": []
   },
   "top_signals": [
@@ -174,26 +193,26 @@
       "source": "hackernews",
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=140, comments=31.",
+      "summary": "HN points=141, comments=31.",
       "published_at": "2026-12-19T19:26:41Z",
       "metrics": {
-        "points": 140,
+        "points": 141,
         "comments": 31
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 67.84,
+      "score": 67.65,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 22.34,
+        "recency": 22.15,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "github",
@@ -216,16 +235,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 66.97,
+      "score": 66.93,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 4.97,
+        "recency": 4.93,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "rss",
@@ -242,16 +261,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 66.89,
+      "score": 66.69,
       "score_breakdown": {
         "traction": 37.63,
-        "recency": 23.25,
+        "recency": 23.06,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "github",
@@ -274,16 +293,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 66.6,
+      "score": 66.5,
       "score_breakdown": {
         "traction": 38.46,
-        "recency": 11.65,
+        "recency": 11.55,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "rss",
@@ -332,16 +351,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.37,
+      "score": 65.33,
       "score_breakdown": {
         "traction": 38.06,
-        "recency": 5.32,
+        "recency": 5.27,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "rss",
@@ -396,12 +415,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (832 stars)",
+      "title": "huizhi-ai/AI-IAM (835 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 832,
+        "stars": 835,
         "forks": 40,
         "open_issues": 13
       },
@@ -415,41 +434,41 @@
         "mcp",
         "oauth2"
       ],
-      "score": 63.61,
+      "score": 63.55,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.11,
+        "recency": 7.05,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "hackernews",
       "title": "SSHush – a policy-aware SSH agent",
       "url": "https://sshu.sh/",
-      "summary": "HN points=41, comments=11.",
+      "summary": "HN points=43, comments=12.",
       "published_at": "2026-12-19T22:27:57Z",
       "metrics": {
-        "points": 41,
-        "comments": 11
+        "points": 43,
+        "comments": 12
       },
       "tags": [
         "hackernews",
         "agent"
       ],
-      "score": 62.5,
+      "score": 62.69,
       "score_breakdown": {
-        "traction": 33.7,
-        "recency": 23.3,
+        "traction": 34.09,
+        "recency": 23.1,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "rss",
@@ -505,13 +524,13 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1356 stars)",
+      "title": "Bndrwe/bob (1391 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1356,
-        "forks": 123,
+        "stars": 1391,
+        "forks": 127,
         "open_issues": 4
       },
       "tags": [
@@ -524,16 +543,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 61.84,
+      "score": 61.7,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 16.34,
+        "recency": 16.2,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T03:33:01Z"
+      "last_seen_at": "2026-12-20T04:09:47Z"
     },
     {
       "source": "hackernews",
@@ -614,6 +633,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] dune cast",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 19 Dec 2026 19:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 59.83,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.83,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T04:09:47Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] tell me about the recent earthquakes near simi valley and rancho palos verdes in southern california.",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
@@ -663,32 +708,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] earthquake",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 02:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.68,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.68,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
     }
   ]
 }
