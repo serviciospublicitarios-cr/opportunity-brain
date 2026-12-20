@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T01:41:39Z",
-    "finished_at": "2026-12-20T01:41:45Z",
+    "started_at": "2026-12-20T02:31:29Z",
+    "finished_at": "2026-12-20T02:31:35Z",
     "fetched_count": 171,
-    "new_count": 15,
+    "new_count": 12,
     "alert_count": 0,
     "errors": []
   },
@@ -174,26 +174,26 @@
       "source": "hackernews",
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=131, comments=29.",
+      "summary": "HN points=134, comments=30.",
       "published_at": "2026-12-19T19:26:41Z",
       "metrics": {
-        "points": 131,
-        "comments": 29
+        "points": 134,
+        "comments": 30
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 68.42,
+      "score": 68.16,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 22.92,
+        "recency": 22.66,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
+      "last_seen_at": "2026-12-20T02:31:35Z"
     },
     {
       "source": "github",
@@ -216,16 +216,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 67.1,
+      "score": 67.04,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 5.1,
+        "recency": 5.04,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
+      "last_seen_at": "2026-12-20T02:31:35Z"
     },
     {
       "source": "github",
@@ -248,16 +248,16 @@
         "mcp",
         "ratatui"
       ],
-      "score": 66.87,
+      "score": 66.73,
       "score_breakdown": {
         "traction": 38.42,
-        "recency": 11.95,
+        "recency": 11.81,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
+      "last_seen_at": "2026-12-20T02:31:35Z"
     },
     {
       "source": "rss",
@@ -306,16 +306,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.36,
+      "score": 65.3,
       "score_breakdown": {
         "traction": 37.91,
-        "recency": 5.46,
+        "recency": 5.39,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
+      "last_seen_at": "2026-12-20T02:31:35Z"
     },
     {
       "source": "rss",
@@ -370,12 +370,12 @@
     },
     {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (830 stars)",
+      "title": "huizhi-ai/AI-IAM (831 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 830,
+        "stars": 831,
         "forks": 40,
         "open_issues": 13
       },
@@ -389,16 +389,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 63.79,
+      "score": 63.71,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 7.29,
+        "recency": 7.21,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
+      "last_seen_at": "2026-12-20T02:31:35Z"
     },
     {
       "source": "rss",
@@ -454,14 +454,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1260 stars)",
+      "title": "Bndrwe/bob (1297 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1260,
-        "forks": 113,
-        "open_issues": 5
+        "stars": 1297,
+        "forks": 118,
+        "open_issues": 6
       },
       "tags": [
         "github",
@@ -473,16 +473,41 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 62.27,
+      "score": 62.08,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 16.77,
+        "recency": 16.58,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
+      "last_seen_at": "2026-12-20T02:31:35Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "summary": "HN points=37, comments=8.",
+      "published_at": "2026-12-19T22:27:57Z",
+      "metrics": {
+        "points": 37,
+        "comments": 8
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 61.77,
+      "score_breakdown": {
+        "traction": 32.64,
+        "recency": 23.63,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T02:31:35Z"
     },
     {
       "source": "hackernews",
@@ -586,31 +611,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "summary": "HN points=23, comments=8.",
-      "published_at": "2026-12-19T22:27:57Z",
-      "metrics": {
-        "points": 23,
-        "comments": 8
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 59.73,
-      "score_breakdown": {
-        "traction": 30.33,
-        "recency": 23.9,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
     },
     {
       "source": "rss",
