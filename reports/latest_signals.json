@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T14:42:32Z",
-    "finished_at": "2026-12-20T14:42:38Z",
+    "started_at": "2026-12-20T15:30:14Z",
+    "finished_at": "2026-12-20T15:30:30Z",
     "fetched_count": 171,
-    "new_count": 23,
+    "new_count": 25,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 12,
-      "mean": 39.02,
-      "cycle_mean": 37.32,
+      "samples": 13,
+      "mean": 38.93,
+      "cycle_mean": 37.85,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -343,31 +343,6 @@
       "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
-      "source": "hackernews",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "HN points=298, comments=77.",
-      "published_at": "2026-12-20T07:48:49Z",
-      "metrics": {
-        "points": 298,
-        "comments": 77
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 62.72,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 22.72,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T14:42:38Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends US] josh brolin",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -418,6 +393,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T00:35:59Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "HN points=333, comments=87.",
+      "published_at": "2026-12-20T07:48:49Z",
+      "metrics": {
+        "points": 333,
+        "comments": 87
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 62.47,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 22.47,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T15:30:30Z"
     },
     {
       "source": "hackernews",

@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-20T14:42:38Z`
-- **Fetched:** 171 | **New:** 23 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-20T15:30:30Z`
+- **Fetched:** 171 | **New:** 25 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 10 podadas · 15 en seguimiento
@@ -20,9 +20,9 @@
 | **64.7** | `rss` | [[Google Trends US] earthquake now](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.0** | `hackernews` | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `40/24/0/0/-0` | — |
 | **63.8** | `hackernews` | [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | `40/24/0/0/-0` | — |
-| **62.7** | `hackernews` | [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `40/23/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] josh brolin](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] bulls vs mavericks](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
+| **62.5** | `hackernews` | [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `40/22/0/0/-0` | — |
 | **60.4** | `hackernews` | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | `36/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] christmas storm forecast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
