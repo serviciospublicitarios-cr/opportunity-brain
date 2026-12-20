@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T05:29:12Z",
-    "finished_at": "2026-12-20T05:29:16Z",
+    "started_at": "2026-12-20T06:41:00Z",
+    "finished_at": "2026-12-20T06:41:06Z",
     "fetched_count": 171,
-    "new_count": 12,
+    "new_count": 17,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 3,
-      "mean": 41.76,
-      "cycle_mean": 41.7,
+      "samples": 4,
+      "mean": 41.67,
+      "cycle_mean": 41.4,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -193,26 +193,26 @@
       "source": "hackernews",
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
       "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=144, comments=31.",
+      "summary": "HN points=145, comments=31.",
       "published_at": "2026-12-19T19:26:41Z",
       "metrics": {
-        "points": 144,
+        "points": 145,
         "comments": 31
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 67.25,
+      "score": 66.89,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 21.75,
+        "recency": 21.39,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T05:29:16Z"
+      "last_seen_at": "2026-12-20T06:41:06Z"
     },
     {
       "source": "github",
@@ -235,16 +235,16 @@
         "desktop-agent",
         "desktop-automation"
       ],
-      "score": 66.84,
+      "score": 66.76,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 4.84,
+        "recency": 4.76,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T05:29:16Z"
+      "last_seen_at": "2026-12-20T06:41:06Z"
     },
     {
       "source": "rss",
@@ -319,25 +319,25 @@
         "mcp",
         "ratatui"
       ],
-      "score": 66.36,
+      "score": 66.17,
       "score_breakdown": {
         "traction": 38.53,
-        "recency": 11.34,
+        "recency": 11.15,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T05:29:16Z"
+      "last_seen_at": "2026-12-20T06:41:06Z"
     },
     {
       "source": "github",
-      "title": "Mars-CRM-Agent/OpenSkydive (143 stars)",
+      "title": "Mars-CRM-Agent/OpenSkydive (147 stars)",
       "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
       "summary": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
       "published_at": "2026-12-15T12:05:46Z",
       "metrics": {
-        "stars": 143,
+        "stars": 147,
         "forks": 22,
         "open_issues": 1
       },
@@ -351,16 +351,16 @@
         "macos",
         "mcp"
       ],
-      "score": 65.31,
+      "score": 65.37,
       "score_breakdown": {
-        "traction": 38.13,
-        "recency": 5.18,
+        "traction": 38.28,
+        "recency": 5.09,
         "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T05:29:16Z"
+      "last_seen_at": "2026-12-20T06:41:06Z"
     },
     {
       "source": "rss",
@@ -390,6 +390,31 @@
     },
     {
       "source": "hackernews",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "summary": "HN points=60, comments=19.",
+      "published_at": "2026-12-19T22:27:57Z",
+      "metrics": {
+        "points": 60,
+        "comments": 19
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 64.4,
+      "score_breakdown": {
+        "traction": 36.6,
+        "recency": 22.3,
+        "commercial": 5.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T06:41:06Z"
+    },
+    {
+      "source": "hackernews",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
@@ -414,38 +439,13 @@
       "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
-      "source": "hackernews",
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://sshu.sh/",
-      "summary": "HN points=51, comments=15.",
-      "published_at": "2026-12-19T22:27:57Z",
-      "metrics": {
-        "points": 51,
-        "comments": 15
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 63.53,
-      "score_breakdown": {
-        "traction": 35.35,
-        "recency": 22.68,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T05:29:16Z"
-    },
-    {
       "source": "github",
-      "title": "huizhi-ai/AI-IAM (841 stars)",
+      "title": "huizhi-ai/AI-IAM (843 stars)",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
       "metrics": {
-        "stars": 841,
+        "stars": 843,
         "forks": 40,
         "open_issues": 13
       },
@@ -459,16 +459,16 @@
         "mcp",
         "oauth2"
       ],
-      "score": 63.42,
+      "score": 63.3,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 6.92,
+        "recency": 6.8,
         "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T05:29:16Z"
+      "last_seen_at": "2026-12-20T06:41:06Z"
     },
     {
       "source": "rss",
@@ -524,14 +524,14 @@
     },
     {
       "source": "github",
-      "title": "Bndrwe/bob (1504 stars)",
+      "title": "Bndrwe/bob (1582 stars)",
       "url": "https://github.com/Bndrwe/bob",
       "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
       "metrics": {
-        "stars": 1504,
-        "forks": 137,
-        "open_issues": 6
+        "stars": 1582,
+        "forks": 144,
+        "open_issues": 5
       },
       "tags": [
         "github",
@@ -543,16 +543,16 @@
         "llm-tools",
         "mcp"
       ],
-      "score": 61.41,
+      "score": 61.15,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 15.91,
+        "recency": 15.65,
         "commercial": 5.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T05:29:16Z"
+      "last_seen_at": "2026-12-20T06:41:06Z"
     },
     {
       "source": "hackernews",
@@ -685,10 +685,10 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends US] weather forecast",
+      "title": "[Google Trends US] danny ramirez",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 10:40:00 -0800",
+      "published_at": "Sat, 19 Dec 2026 22:00:00 -0800",
       "metrics": {
         "approx_traffic": 10000,
         "geo": "US"
@@ -698,16 +698,16 @@
         "google_trends_us",
         "us"
       ],
-      "score": 59.72,
+      "score": 59.76,
       "score_breakdown": {
         "traction": 35.0,
-        "recency": 24.72,
+        "recency": 24.76,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
+      "last_seen_at": "2026-12-20T06:41:06Z"
     }
   ]
 }
