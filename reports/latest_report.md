@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-20T09:29:26Z`
-- **Fetched:** 171 | **New:** 8 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-20T10:26:39Z`
+- **Fetched:** 171 | **New:** 12 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 8 podadas · 14 en seguimiento
@@ -18,10 +18,10 @@
 | **66.6** | `hackernews` | [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) | `40/21/6/0/-0` | — |
 | **66.5** | `rss` | [[Google Trends CR] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **64.7** | `rss` | [[Google Trends US] earthquake now](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
+| **64.1** | `hackernews` | [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `40/24/0/0/-0` | — |
 | **63.8** | `hackernews` | [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | `40/24/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] josh brolin](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] bulls vs mavericks](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
-| **60.7** | `hackernews` | [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) | `36/24/0/0/-0` | — |
 | **60.4** | `hackernews` | [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) | `36/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] christmas storm forecast](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
 | **59.9** | `rss` | [[Google Trends US] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=US) | `35/25/0/0/-0` | — |
