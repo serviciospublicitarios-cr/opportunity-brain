@@ -176,6 +176,22 @@ def render() -> str:
             + "</div>"
         )
 
+    drift = run.get("concept_drift") or {}
+    if drift.get("enabled") and drift.get("detected"):
+        parts.append(
+            '<div class="empty" style="border-color:var(--amber);color:var(--amber)">'
+            f"⚠️ <strong>Concept Drift detectado</strong> — la distribución del mercado cambió "
+            f"(media del ciclo {drift.get('cycle_mean')}, detección #{drift.get('drift_count', 1)})"
+            "</div>"
+        )
+    evo = run.get("keyword_evolution") or {}
+    if evo.get("enabled"):
+        parts.append(
+            f'<div class="tag" style="margin:8px 0">🧬 Evolución de keywords: '
+            f'{evo.get("promoted", 0)} promovidas · {evo.get("pruned", 0)} podadas · '
+            f'{evo.get("tracked", 0)} en seguimiento</div>'
+        )
+
     # ---- ranking ----
     parts.append("<h2> ranking de oportunidades (0–100) </h2>".strip())
     signals = data["signals"]

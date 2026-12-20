@@ -23,6 +23,7 @@ Safety & Ethics:
 from __future__ import annotations
 
 import argparse
+import copy
 import dataclasses
 import datetime as dt
 import hashlib
@@ -212,8 +213,41 @@ def init_db(db_path: Path) -> sqlite3.Connection:
             beta REAL NOT NULL DEFAULT 1.0,
             updated_at TEXT NOT NULL
         );
+
+        CREATE TABLE IF NOT EXISTS drift_state (
+            id INTEGER PRIMARY KEY CHECK (id = 1),
+            samples INTEGER NOT NULL DEFAULT 0,
+            mean REAL NOT NULL DEFAULT 0.0,
+            ph_up REAL NOT NULL DEFAULT 0.0,
+            m_up REAL NOT NULL DEFAULT 0.0,
+            ph_dn REAL NOT NULL DEFAULT 0.0,
+            m_dn REAL NOT NULL DEFAULT 0.0,
+            drift_count INTEGER NOT NULL DEFAULT 0,
+            last_drift_at TEXT,
+            updated_at TEXT NOT NULL
+        );
+
+        CREATE TABLE IF NOT EXISTS keyword_evolution (
+            word TEXT PRIMARY KEY,
+            origin TEXT NOT NULL,
+            hits INTEGER NOT NULL DEFAULT 0,
+            exposures INTEGER NOT NULL DEFAULT 0,
+            promoted INTEGER NOT NULL DEFAULT 0,
+            pruned INTEGER NOT NULL DEFAULT 0,
+            cycles_seen INTEGER NOT NULL DEFAULT 0,
+            updated_at TEXT NOT NULL
+        );
         """
     )
+    try:
+        # Migración: BD creadas sin cycles_seen (solo una vez — si ya existe, falla y se ignora)
+        conn.execute(
+            "ALTER TABLE keyword_evolution ADD COLUMN cycles_seen INTEGER NOT NULL DEFAULT 0"
+        )
+        # Data-fix único: ninguna fila podía cumplir el nuevo criterio (>=5 ciclos) aún
+        conn.execute("UPDATE keyword_evolution SET pruned = 0")
+    except sqlite3.Error:
+        pass
     conn.commit()
     return conn
 
@@ -259,6 +293,304 @@ def _bump_reputation(
             (alpha, beta, now, provider),
         )
     conn.commit()
+
+
+# ---------------------------------------------------------------------------
+# P1.1 — Guardián de fatiga de alertas (Cadenas de Markov aplicadas al usuario)
+# ---------------------------------------------------------------------------
+
+def apply_alert_fatigue(
+    alerts: list[Signal],
+    cfg: dict[str, Any],
+) -> tuple[list[Signal], list[Signal]]:
+    """
+    Limita el volumen de alertas para no 'quemar' al usuario:
+    tope por ciclo + tope por fuente, priorizando siempre el mayor score.
+    Returns (kept, deferred). Las diferidas se re-ofrecen en ciclos posteriores.
+    """
+    if not cfg.get("enabled", True):
+        return list(alerts), []
+    max_cycle = int(cfg.get("max_alerts_per_cycle", 5))
+    max_source = int(cfg.get("max_alerts_per_source", 3))
+    ordered = sorted(alerts, key=lambda s: s.score, reverse=True)
+    kept: list[Signal] = []
+    deferred: list[Signal] = []
+    per_source: dict[str, int] = {}
+    for sig in ordered:
+        if len(kept) >= max_cycle:
+            deferred.append(sig)
+            continue
+        seen = per_source.get(sig.source, 0)
+        if seen >= max_source:
+            deferred.append(sig)
+            continue
+        per_source[sig.source] = seen + 1
+        kept.append(sig)
+    return kept, deferred
+
+
+def load_pending_alerts(conn: sqlite3.Connection, threshold: float) -> list[Signal]:
+    """Señales diferidas por el guardián (alerted=0 pero score >= umbral)."""
+    try:
+        rows = conn.execute(
+            """
+            SELECT source, external_id, title, url, summary, published_at,
+                   metrics_json, tags_json, score
+            FROM signals
+            WHERE alerted = 0 AND score >= ?
+            ORDER BY score DESC
+            LIMIT 50
+            """,
+            (threshold,),
+        ).fetchall()
+    except sqlite3.Error:
+        return []
+    pending: list[Signal] = []
+    for r in rows:
+        pending.append(
+            Signal(
+                source=r["source"],
+                external_id=r["external_id"],
+                title=r["title"],
+                url=r["url"],
+                summary=r["summary"],
+                published_at=r["published_at"],
+                metrics=json.loads(r["metrics_json"]),
+                tags=json.loads(r["tags_json"]),
+                score=float(r["score"]),
+            )
+        )
+    return pending
+
+
+# ---------------------------------------------------------------------------
+# P1.2 — Detección de Concept Drift (Page-Hinkley bilateral)
+# ---------------------------------------------------------------------------
+
+def update_concept_drift(
+    conn: sqlite3.Connection,
+    cycle_mean: float,
+    cfg: dict[str, Any],
+) -> dict[str, Any]:
+    """
+    Page-Hinkley sobre la media de scores de cada ciclo.
+    Detecta cambios sostenidos de distribución ('el mercado se movió'):
+    subida (ola nueva) o bajada. Estado persistido en drift_state (una fila).
+    """
+    if not cfg.get("enabled", True):
+        return {"enabled": False, "detected": False}
+    delta = float(cfg.get("delta", 1.0))
+    lam = float(cfg.get("lambda", 15.0))
+    min_samples = int(cfg.get("min_samples", 10))
+
+    row = conn.execute("SELECT * FROM drift_state WHERE id = 1").fetchone()
+    if row is None:
+        samples, mean = 0, 0.0
+        ph_up = m_up = ph_dn = m_dn = 0.0
+        drift_count, last_drift = 0, None
+    else:
+        samples = int(row["samples"])
+        mean = float(row["mean"])
+        ph_up, m_up = float(row["ph_up"]), float(row["m_up"])
+        ph_dn, m_dn = float(row["ph_dn"]), float(row["m_dn"])
+        drift_count = int(row["drift_count"])
+        last_drift = row["last_drift_at"]
+
+    x = float(cycle_mean)
+    samples += 1
+    mean += (x - mean) / samples
+    ph_up += (x - mean - delta)
+    m_up = min(m_up, ph_up)
+    ph_dn += (-x + mean - delta)
+    m_dn = min(m_dn, ph_dn)
+
+    detected = samples >= min_samples and (
+        (ph_up - m_up > lam) or (ph_dn - m_dn > lam)
+    )
+    if detected:
+        drift_count += 1
+        last_drift = iso_utc()
+        samples, mean = 0, 0.0
+        ph_up = m_up = ph_dn = m_dn = 0.0
+
+    conn.execute(
+        """
+        INSERT INTO drift_state (id, samples, mean, ph_up, m_up, ph_dn, m_dn, drift_count, last_drift_at, updated_at)
+        VALUES (1, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(id) DO UPDATE SET
+            samples = excluded.samples, mean = excluded.mean,
+            ph_up = excluded.ph_up, m_up = excluded.m_up,
+            ph_dn = excluded.ph_dn, m_dn = excluded.m_dn,
+            drift_count = excluded.drift_count,
+            last_drift_at = excluded.last_drift_at,
+            updated_at = excluded.updated_at
+        """,
+        (samples, mean, ph_up, m_up, ph_dn, m_dn, drift_count, last_drift, iso_utc()),
+    )
+    conn.commit()
+    return {
+        "enabled": True,
+        "detected": detected,
+        "drift_count": drift_count,
+        "samples": samples,
+        "mean": round(mean, 2),
+        "cycle_mean": x,
+        "last_drift_at": last_drift,
+    }
+
+
+# ---------------------------------------------------------------------------
+# P1.3 — Evolución genética de palabras clave (aprendizaje del scorer)
+# ---------------------------------------------------------------------------
+
+_KEYWORD_STOP = {
+    "the", "and", "for", "with", "this", "that", "from", "using", "free",
+    "open", "source", "code", "work", "based", "new", "can", "your", "into",
+    "over", "when", "have", "been", "will", "like", "make", "just", "also",
+    "more", "most", "them", "then", "they", "what", "how", "all", "any",
+    "our", "are", "its", "not", "but", "you", "one", "two", "get", "via",
+    "per", "top", "api", "app", "web", "run", "use", "tool", "tools",
+    "data", "list", "best", "good", "fast", "easy", "step", "guide",
+}
+
+
+def merge_evolved_keywords(conn: sqlite3.Connection, config: dict[str, Any]) -> dict[str, Any]:
+    """
+    Genoma efectivo = palabras base del config ⊕ aprendido en la BD
+    (candidatas promovidas − base podadas). Nunca baja del mínimo de seguridad.
+    """
+    out = copy.deepcopy(config)
+    try:
+        rows = conn.execute(
+            "SELECT word, origin, promoted, pruned FROM keyword_evolution"
+        ).fetchall()
+    except sqlite3.Error:
+        return out
+    pruned_base = {str(r["word"]) for r in rows if r["origin"] == "base" and int(r["pruned"]) == 1}
+    promoted = [
+        str(r["word"])
+        for r in rows
+        if r["origin"] == "candidate" and int(r["promoted"]) == 1 and int(r["pruned"]) == 0
+    ]
+    base = list(out.get("commercial_keywords", {}).get("high_intent", []))
+    merged = [w for w in base if w not in pruned_base]
+    min_floor = int(out.get("keyword_evolution", {}).get("min_high_intent", 15))
+    if len(merged) < min_floor:
+        merged = list(base)  # seguridad: no podar por debajo del suelo
+    for w in promoted:
+        if w not in merged:
+            merged.append(w)
+    out.setdefault("commercial_keywords", {})["high_intent"] = merged
+    return out
+
+
+def evolve_keywords(
+    conn: sqlite3.Connection,
+    config: dict[str, Any],
+    scored: list[Signal],
+) -> dict[str, Any]:
+    """
+    Feedback de dinero sobre el vocabulario del scorer:
+    - palabra base presente en señal NO alertada  → exposures+1
+    - palabra presente en señal ALERTADA          → hits+1
+    - token nuevo que aparece en 3+ alertas       → se PROMUEVE al genoma
+    - palabra base con 10+ exposures y 0 hits     → se PODA del genoma
+    El genoma vive en la BD (persiste con el brain.db en la nube).
+    """
+    cfg = config.get("keyword_evolution", {})
+    if not cfg.get("enabled", True):
+        return {"enabled": False}
+    threshold = float(config.get("alert_threshold", 68.0))
+    promote_hits = int(cfg.get("promote_hits", 3))
+    prune_exposures = int(cfg.get("prune_min_exposures", 10))
+    min_cycles = int(cfg.get("min_cycles_before_prune", 5))
+    scan_limit = int(cfg.get("scan_limit_signals", 50))
+    base_words = [str(w).lower() for w in config.get("commercial_keywords", {}).get("high_intent", [])]
+    base_set = set(base_words)
+    now = iso_utc()
+    alerted_texts: list[str] = []
+    exposed_words: set[str] = set()
+
+    for sig in scored[:scan_limit]:
+        text = f"{sig.title} {sig.summary} {' '.join(sig.tags)}".lower()
+        is_alert = sig.score >= threshold
+        for w in base_words:
+            if not re.search(rf"\b{re.escape(w)}\b", text):
+                continue
+            exposed_words.add(w)
+            row = conn.execute(
+                "SELECT word FROM keyword_evolution WHERE word = ?", (w,)
+            ).fetchone()
+            if row is None:
+                conn.execute(
+                    "INSERT INTO keyword_evolution (word, origin, hits, exposures, promoted, pruned, updated_at) "
+                    "VALUES (?, 'base', ?, 1, 0, 0, ?)",
+                    (w, 1 if is_alert else 0, now),
+                )
+            elif is_alert:
+                # Hit = evidencia de dinero → suma hit y REDEME cualquier poda previa
+                conn.execute(
+                    "UPDATE keyword_evolution SET exposures = exposures + 1, hits = hits + 1, "
+                    "pruned = 0, updated_at = ? WHERE word = ?",
+                    (now, w),
+                )
+            else:
+                conn.execute(
+                    "UPDATE keyword_evolution SET exposures = exposures + 1, updated_at = ? WHERE word = ?",
+                    (now, w),
+                )
+        if is_alert:
+            alerted_texts.append(text)
+
+    for text in alerted_texts:
+        for tok in set(re.findall(r"[a-z][a-z0-9\-]{3,12}", text)):
+            if tok in base_set or tok in _KEYWORD_STOP:
+                continue
+            row = conn.execute(
+                "SELECT origin FROM keyword_evolution WHERE word = ?", (tok,)
+            ).fetchone()
+            if row is None:
+                conn.execute(
+                    "INSERT INTO keyword_evolution (word, origin, hits, exposures, promoted, pruned, updated_at) "
+                    "VALUES (?, 'candidate', 1, 1, 0, 0, ?)",
+                    (tok, now),
+                )
+            elif row["origin"] == "candidate":
+                conn.execute(
+                    "UPDATE keyword_evolution SET hits = hits + 1, exposures = exposures + 1, updated_at = ? "
+                    "WHERE word = ?",
+                    (now, tok),
+                )
+
+    # Cada palabra observada en este ciclo suma1 ciclo de evidencia
+    if exposed_words:
+        conn.executemany(
+            "UPDATE keyword_evolution SET cycles_seen = cycles_seen + 1, updated_at = ? WHERE word = ?",
+            [(now, w) for w in exposed_words],
+        )
+
+    conn.execute(
+        "UPDATE keyword_evolution SET promoted = 1 WHERE origin = 'candidate' AND promoted = 0 AND hits >= ?",
+        (promote_hits,),
+    )
+    # Poda con evidencia MÚLTIPLE: ≥min_cycles ciclos observada Y ≥prune_exposures
+    # apariciones Y cero hits. Un solo ciclo nunca poda.
+    conn.execute(
+        "UPDATE keyword_evolution SET pruned = 1 WHERE origin = 'base' AND pruned = 0 "
+        "AND exposures >= ? AND hits = 0 AND cycles_seen >= ?",
+        (prune_exposures, min_cycles),
+    )
+    conn.commit()
+    return {
+        "enabled": True,
+        "tracked": conn.execute("SELECT COUNT(*) c FROM keyword_evolution").fetchone()["c"],
+        "promoted": conn.execute(
+            "SELECT COUNT(*) c FROM keyword_evolution WHERE promoted = 1"
+        ).fetchone()["c"],
+        "pruned": conn.execute(
+            "SELECT COUNT(*) c FROM keyword_evolution WHERE pruned = 1"
+        ).fetchone()["c"],
+    }
 
 
 def fetch_github_signals(
@@ -882,6 +1214,25 @@ def write_reports(
         "| Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |",
         "| :---: | :--- | :--- | :--- | :---: |",
     ]
+    extra: list[str] = []
+    detail = run_meta.get("alerts_detail") or {}
+    if detail:
+        extra.append(
+            f"- **Alertas guardián:** enviadas {detail.get('sent', 0)} · diferidas {detail.get('deferred', 0)} (fatiga)"
+        )
+    drift = run_meta.get("concept_drift") or {}
+    if drift.get("enabled") and drift.get("detected"):
+        extra.append(
+            f"- **⚠️ CONCEPT DRIFT detectado** (#{drift.get('drift_count', 1)}) — la distribución del mercado cambió "
+            f"(media del ciclo {drift.get('cycle_mean')})"
+        )
+    evo = run_meta.get("keyword_evolution") or {}
+    if evo.get("enabled"):
+        extra.append(
+            f"- **Evolución de keywords:** {evo.get('promoted', 0)} promovidas · {evo.get('pruned', 0)} podadas · "
+            f"{evo.get('tracked', 0)} en seguimiento"
+        )
+    md_lines[5:5] = extra
     for item in items:
         bd = item["score_breakdown"]
         bd_str = f"{bd['traction']:.0f}/{bd['recency']:.0f}/{bd['commercial']:.0f}/{bd['local_boost']:.0f}/{bd['penalty']:.0f}"
@@ -958,6 +1309,9 @@ def run_cycle(
     errors: list[str] = []
     collected: list[Signal] = []
 
+    # Genoma efectivo: palabras base ⊕ evolución aprendida (promovidas − podadas)
+    config = merge_evolved_keywords(conn, config)
+
     if use_fixture:
         collected.extend(fixture_signals())
     else:
@@ -969,6 +1323,10 @@ def run_cycle(
     now = utc_now()
     scored = [score_signal(sig, config, now=now) for sig in collected]
     scored.sort(key=lambda s: s.score, reverse=True)
+
+    # Concept Drift (Page-Hinkley): ¿la distribución de scores del ciclo cambió?
+    cycle_mean = round(sum(s.score for s in scored) / len(scored), 2) if scored else 0.0
+    drift = update_concept_drift(conn, cycle_mean, config.get("concept_drift", {}))
 
     # Optional multi-model free-tier arbitration on top candidates only (saves RPM/RPD!)
     # Each signal is arbitrated ONCE: signals already holding an arbitration in the
@@ -990,9 +1348,33 @@ def run_cycle(
         if arb is not None:
             sig.arbitration = arb
 
+    # Evolución de keywords: este ciclo entrena al scorer para el próximo
+    evo_stats = evolve_keywords(conn, config, scored)
+
     alert_threshold = float(config.get("alert_threshold", 68.0))
     new_count, new_alerts = persist_signals(conn, scored, alert_threshold)
-    wh_err = send_alert_webhook(new_alerts)
+
+    # Guardián de fatiga: tope por ciclo/fuente; lo diferido se re-ofrece después
+    pending = load_pending_alerts(conn, alert_threshold)
+    alert_candidates: dict[str, Signal] = {s.uid(): s for s in new_alerts}
+    for p in pending:
+        alert_candidates.setdefault(p.uid(), p)
+    kept, deferred = apply_alert_fatigue(
+        list(alert_candidates.values()), config.get("alert_fatigue", {})
+    )
+    kept_uids = [s.uid() for s in kept]
+    deferred_uids = [s.uid() for s in deferred]
+    if deferred_uids:
+        conn.executemany(
+            "UPDATE signals SET alerted = 0 WHERE uid = ?", [(u,) for u in deferred_uids]
+        )
+    if kept_uids:
+        conn.executemany(
+            "UPDATE signals SET alerted = 1 WHERE uid = ?", [(u,) for u in kept_uids]
+        )
+    conn.commit()
+
+    wh_err = send_alert_webhook(kept)
     if wh_err:
         errors.append(wh_err)
 
@@ -1002,7 +1384,10 @@ def run_cycle(
         "finished_at": finished_at,
         "fetched_count": len(scored),
         "new_count": new_count,
-        "alert_count": len(new_alerts),
+        "alert_count": len(kept),
+        "alerts_detail": {"sent": len(kept), "deferred": len(deferred)},
+        "concept_drift": drift,
+        "keyword_evolution": evo_stats,
         "errors": errors,
     }
     conn.execute(
@@ -1010,7 +1395,7 @@ def run_cycle(
         INSERT INTO runs (started_at, finished_at, fetched_count, new_count, alert_count, errors_json)
         VALUES (?, ?, ?, ?, ?, ?)
         """,
-        (started_at, finished_at, len(scored), new_count, len(new_alerts), json.dumps(errors, ensure_ascii=False)),
+        (started_at, finished_at, len(scored), new_count, len(kept), json.dumps(errors, ensure_ascii=False)),
     )
     conn.commit()
     md_path, json_path = write_reports(conn, reports_dir, config, run_meta)

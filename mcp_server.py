@@ -167,6 +167,30 @@ def _tool_brain_status(_: dict[str, Any]) -> dict[str, Any]:
                     "errors": json.loads(last["errors_json"] or "[]"),
                 }
             status["reputacion_llm"] = _reputation_rows(conn)
+            try:
+                d = conn.execute(
+                    "SELECT drift_count, last_drift_at FROM drift_state WHERE id = 1"
+                ).fetchone()
+                status["concept_drift"] = {
+                    "drift_count": int(d["drift_count"]) if d else 0,
+                    "last_drift_at": d["last_drift_at"] if d else None,
+                }
+            except sqlite3.Error:
+                pass
+            try:
+                e = conn.execute(
+                    "SELECT "
+                    "SUM(CASE WHEN promoted = 1 THEN 1 ELSE 0 END) p, "
+                    "SUM(CASE WHEN pruned = 1 THEN 1 ELSE 0 END) r, "
+                    "COUNT(*) t FROM keyword_evolution"
+                ).fetchone()
+                status["evolucion_keywords"] = {
+                    "seguimiento": int(e["t"] or 0),
+                    "promovidas": int(e["p"] or 0),
+                    "podadas": int(e["r"] or 0),
+                }
+            except sqlite3.Error:
+                pass
     return status
 
 

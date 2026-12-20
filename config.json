@@ -68,5 +68,24 @@
     "groq_model": "openai/gpt-oss-20b",
     "gemini_model": "gemini-3.5-flash-lite",
     "cloudflare_model": "@cf/openai/gpt-oss-20b"
+  },
+  "alert_fatigue": {
+    "enabled": true,
+    "max_alerts_per_cycle": 5,
+    "max_alerts_per_source": 3
+  },
+  "concept_drift": {
+    "enabled": true,
+    "delta": 1.0,
+    "lambda": 15.0,
+    "min_samples": 10
+  },
+  "keyword_evolution": {
+    "enabled": true,
+    "promote_hits": 3,
+    "prune_min_exposures": 10,
+    "min_cycles_before_prune": 5,
+    "min_high_intent": 15,
+    "scan_limit_signals": 50
   }
 }

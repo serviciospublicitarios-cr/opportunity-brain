@@ -117,6 +117,11 @@ deduplicación + reportes, y la carga segura de `SECRETS.env`.
       (Claude Desktop, Cursor, agentes propios): `python3 mcp_server.py`
 - [x] **Dashboard web** — estado vivo desde cualquier navegador: `python3 dashboard.py`
       → `http://localhost:8080` (auto-refresh cada 60 s)
+- [x] **P1 — Tres mejoras del compendio Grok+Gravity** (commit de esta fase):
+      - **Guardián de fatiga de alertas** — tope por ciclo/fuente + rotación (no quema tu atención)
+      - **Concept Drift (Page-Hinkley bilateral)** — detecta cuando el mercado cambió de onda
+      - **Evolución de keywords** — el scorer aprende solo: promueve palabras que generan
+        alertas y poda las que nunca puntúan (genoma persistido en `brain.db`)
 - [ ] **Memoria RAG** de mejora propia (el cerebro aprende de sus ciclos anteriores)
 - [ ] **Modo PC local**: cuando la nube esté perfecta, migrar el daemon a tu máquina
 
