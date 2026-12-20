@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T13:46:38Z",
-    "finished_at": "2026-12-20T13:46:43Z",
+    "started_at": "2026-12-20T14:42:32Z",
+    "finished_at": "2026-12-20T14:42:38Z",
     "fetched_count": 171,
-    "new_count": 24,
+    "new_count": 23,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 11,
-      "mean": 39.18,
-      "cycle_mean": 37.33,
+      "samples": 12,
+      "mean": 39.02,
+      "cycle_mean": 37.32,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 14,
+      "tracked": 15,
       "promoted": 0,
       "pruned": 10
     },
@@ -346,26 +346,26 @@
       "source": "hackernews",
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "HN points=275, comments=68.",
+      "summary": "HN points=298, comments=77.",
       "published_at": "2026-12-20T07:48:49Z",
       "metrics": {
-        "points": 275,
-        "comments": 68
+        "points": 298,
+        "comments": 77
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 63.01,
+      "score": 62.72,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 23.01,
+        "recency": 22.72,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T13:46:43Z"
+      "last_seen_at": "2026-12-20T14:42:38Z"
     },
     {
       "source": "rss",
