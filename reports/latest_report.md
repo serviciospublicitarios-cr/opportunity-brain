@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-21T14:46:38Z`
-- **Fetched:** 171 | **New:** 33 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-21T15:42:44Z`
+- **Fetched:** 171 | **New:** 36 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 20 en seguimiento
@@ -31,5 +31,5 @@
 | **64.0** | `hackernews` | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `40/24/0/0/-0` | — |
 | **63.9** | `hackernews` | [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) | `40/24/0/0/-0` | — |
 | **63.8** | `hackernews` | [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | `40/24/0/0/-0` | — |
-| **63.8** | `github` | [kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit (317 stars)](https://github.com/kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit) | `40/24/0/0/-0` | — |
-| **63.7** | `github` | [teresamelendez/kling-ai-video-luma-dream-machine-kit (318 stars)](https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit) | `40/24/0/0/-0` | — |
+| **63.7** | `hackernews` | [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | `40/24/0/0/-0` | — |
+| **63.5** | `github` | [kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit (347 stars)](https://github.com/kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit) | `40/23/0/0/-0` | — |

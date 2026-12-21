@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-21T14:46:33Z",
-    "finished_at": "2026-12-21T14:46:38Z",
+    "started_at": "2026-12-21T15:42:38Z",
+    "finished_at": "2026-12-21T15:42:44Z",
     "fetched_count": 171,
-    "new_count": 33,
+    "new_count": 36,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 34,
-      "mean": 38.19,
-      "cycle_mean": 37.77,
+      "samples": 35,
+      "mean": 38.17,
+      "cycle_mean": 37.65,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -634,13 +634,38 @@
       "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
+      "source": "hackernews",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "HN points=159, comments=75.",
+      "published_at": "2026-12-21T01:58:31Z",
+      "metrics": {
+        "points": 159,
+        "comments": 75
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 63.67,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.67,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T05:53:57Z"
+    },
+    {
       "source": "github",
-      "title": "kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit (317 stars)",
+      "title": "kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit (347 stars)",
       "url": "https://github.com/kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit",
       "summary": "Production Agent Skills for Faceless Video Automation & Ai Music Suno Prompts Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
       "published_at": "2026-12-21T11:12:30Z",
       "metrics": {
-        "stars": 317,
+        "stars": 347,
         "forks": 0,
         "open_issues": 0
       },
@@ -654,48 +679,16 @@
         "claude-code",
         "claude-skills"
       ],
-      "score": 63.79,
+      "score": 63.48,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 23.79,
+        "recency": 23.48,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-21T14:46:38Z"
-    },
-    {
-      "source": "github",
-      "title": "teresamelendez/kling-ai-video-luma-dream-machine-kit (318 stars)",
-      "url": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit",
-      "summary": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "published_at": "2026-12-21T10:59:27Z",
-      "metrics": {
-        "stars": 318,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-skills",
-        "ai-agents",
-        "anthropic",
-        "claude-code",
-        "claude-skills",
-        "cline"
-      ],
-      "score": 63.72,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.72,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T14:46:38Z"
+      "last_seen_at": "2026-12-21T15:42:44Z"
     }
   ]
 }
