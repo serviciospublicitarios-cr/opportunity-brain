@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-20T23:33:13Z",
-    "finished_at": "2026-12-20T23:33:17Z",
+    "started_at": "2026-12-21T01:03:57Z",
+    "finished_at": "2026-12-21T01:04:18Z",
     "fetched_count": 171,
-    "new_count": 18,
+    "new_count": 31,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 21,
-      "mean": 38.53,
-      "cycle_mean": 37.6,
+      "samples": 22,
+      "mean": 38.5,
+      "cycle_mean": 37.92,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 15,
+      "tracked": 16,
       "promoted": 0,
       "pruned": 11
     },
@@ -191,32 +191,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] deportivo - real madrid",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 67.16,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 23.52,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T23:33:17Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] posiciones de fc barcelona contra real sociedad",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 20000+.",
@@ -240,6 +214,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T04:09:47Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] deportivo - real madrid",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 20 Dec 2026 11:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 66.66,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 23.03,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T01:04:18Z"
     },
     {
       "source": "hackernews",
@@ -317,6 +317,58 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T21:40:20Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] broncos nfl standings",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 200000+.",
+      "published_at": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 200000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 64.86,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.86,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T01:04:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] nfl games tonight",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Sun, 20 Dec 2026 16:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 64.8,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.8,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T01:04:18Z"
     },
     {
       "source": "rss",
@@ -422,6 +474,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] nfl standings cowboys",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 20 Dec 2026 16:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 62.55,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.92,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T01:04:18Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] josh brolin",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -524,6 +602,32 @@
       "last_seen_at": "2026-12-20T15:30:30Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends US] south carolina vs notre dame",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 20 Dec 2026 16:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 62.44,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.8,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T01:04:18Z"
+    },
+    {
       "source": "hackernews",
       "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
       "url": "https://news.ycombinator.com/item?id=50968901",
@@ -573,110 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T00:35:59Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] what football games are on today",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 20 Dec 2026 08:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.89,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.89,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T16:48:26Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] barcelona - real sociedad",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.89,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.89,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T19:29:13Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] panthers nfl standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 20 Dec 2026 13:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.88,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.88,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T21:40:20Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] playoff picture",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 20 Dec 2026 13:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.88,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.88,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T21:40:20Z"
     }
   ]
 }
