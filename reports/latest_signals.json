@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-21T04:53:38Z",
-    "finished_at": "2026-12-21T04:53:43Z",
+    "started_at": "2026-12-21T05:53:52Z",
+    "finished_at": "2026-12-21T05:53:57Z",
     "fetched_count": 171,
-    "new_count": 18,
+    "new_count": 20,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 25,
-      "mean": 38.45,
-      "cycle_mean": 38.08,
+      "samples": 26,
+      "mean": 38.43,
+      "cycle_mean": 37.73,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -475,31 +475,6 @@
     },
     {
       "source": "hackernews",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "HN points=109, comments=56.",
-      "published_at": "2026-12-21T01:58:31Z",
-      "metrics": {
-        "points": 109,
-        "comments": 56
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 64.01,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.01,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T04:53:43Z"
-    },
-    {
-      "source": "hackernews",
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
       "summary": "HN points=110, comments=58.",
@@ -547,6 +522,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T06:39:06Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "HN points=159, comments=75.",
+      "published_at": "2026-12-21T01:58:31Z",
+      "metrics": {
+        "points": 159,
+        "comments": 75
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 63.67,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.67,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T05:53:57Z"
     },
     {
       "source": "rss",

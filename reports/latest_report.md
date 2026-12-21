@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-21T04:53:43Z`
-- **Fetched:** 171 | **New:** 18 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-21T05:53:57Z`
+- **Fetched:** 171 | **New:** 20 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 17 en seguimiento
@@ -25,9 +25,9 @@
 | **64.7** | `rss` | [[Google Trends US] earthquake now](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
 | **64.0** | `hackernews` | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `40/24/0/0/-0` | — |
-| **64.0** | `hackernews` | [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | `40/24/0/0/-0` | — |
 | **63.9** | `hackernews` | [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) | `40/24/0/0/-0` | — |
 | **63.8** | `hackernews` | [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) | `40/24/0/0/-0` | — |
+| **63.7** | `hackernews` | [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) | `40/24/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] nfl standings cowboys](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] josh brolin](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] colts](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
