@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-21T02:48:53Z",
-    "finished_at": "2026-12-21T02:48:58Z",
+    "started_at": "2026-12-21T03:49:34Z",
+    "finished_at": "2026-12-21T03:49:38Z",
     "fetched_count": 171,
-    "new_count": 28,
+    "new_count": 18,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 23,
-      "mean": 38.48,
-      "cycle_mean": 38.01,
+      "samples": 24,
+      "mean": 38.47,
+      "cycle_mean": 38.2,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -188,6 +188,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de deportivo la coruña contra real madrid",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 20 Dec 2026 14:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 66.74,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 23.11,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T03:49:38Z"
     },
     {
       "source": "rss",
@@ -473,6 +499,31 @@
       "last_seen_at": "2026-12-19T06:39:06Z"
     },
     {
+      "source": "hackernews",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "summary": "HN points=78, comments=35.",
+      "published_at": "2026-12-21T01:45:19Z",
+      "metrics": {
+        "points": 78,
+        "comments": 35
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 63.48,
+      "score_breakdown": {
+        "traction": 39.19,
+        "recency": 24.29,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T03:49:38Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends US] nfl standings cowboys",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -626,57 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T01:04:18Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "summary": "HN points=64, comments=9. I offer &quot;services&quot; - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It&#x27;s arbitrary. You can have multiple service offerings. And for each of these, people can &quot;request&quot; serv",
-      "published_at": "2026-12-19T19:18:21Z",
-      "metrics": {
-        "points": 64,
-        "comments": 9
-      },
-      "tags": [
-        "hackernews",
-        "show hn"
-      ],
-      "score": 60.37,
-      "score_breakdown": {
-        "traction": 35.77,
-        "recency": 24.61,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T20:27:04Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] christmas storm forecast",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sat, 19 Dec 2026 16:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 59.91,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.91,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T00:35:59Z"
     }
   ]
 }
