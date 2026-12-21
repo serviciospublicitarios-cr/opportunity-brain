@@ -1,7 +1,7 @@
 {
   "run": {
-    "started_at": "2026-12-21T03:49:34Z",
-    "finished_at": "2026-12-21T03:49:38Z",
+    "started_at": "2026-12-21T04:53:38Z",
+    "finished_at": "2026-12-21T04:53:43Z",
     "fetched_count": 171,
     "new_count": 18,
     "alert_count": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 24,
-      "mean": 38.47,
-      "cycle_mean": 38.2,
+      "samples": 25,
+      "mean": 38.45,
+      "cycle_mean": 38.08,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -191,32 +191,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] posiciones de deportivo la coruña contra real madrid",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 20 Dec 2026 14:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 66.74,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 23.11,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T03:49:38Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] posiciones de fc barcelona contra real sociedad",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 20000+.",
@@ -317,6 +291,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T01:41:45Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de deportivo la coruña contra real madrid",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 20 Dec 2026 14:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 66.4,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 22.77,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T04:53:43Z"
     },
     {
       "source": "rss",
@@ -475,6 +475,56 @@
     },
     {
       "source": "hackernews",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "HN points=109, comments=56.",
+      "published_at": "2026-12-21T01:58:31Z",
+      "metrics": {
+        "points": 109,
+        "comments": 56
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 64.01,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.01,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T04:53:43Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "summary": "HN points=110, comments=58.",
+      "published_at": "2026-12-21T01:45:19Z",
+      "metrics": {
+        "points": 110,
+        "comments": 58
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 63.93,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.93,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T04:53:43Z"
+    },
+    {
+      "source": "hackernews",
       "title": "Ask HN: How can one help improve open models?",
       "url": "https://news.ycombinator.com/item?id=50960937",
       "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
@@ -497,31 +547,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T06:39:06Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "summary": "HN points=78, comments=35.",
-      "published_at": "2026-12-21T01:45:19Z",
-      "metrics": {
-        "points": 78,
-        "comments": 35
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 63.48,
-      "score_breakdown": {
-        "traction": 39.19,
-        "recency": 24.29,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T03:49:38Z"
     },
     {
       "source": "rss",
@@ -651,32 +676,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T15:30:30Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] south carolina vs notre dame",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 20 Dec 2026 16:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 62.44,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.8,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T01:04:18Z"
     }
   ]
 }
