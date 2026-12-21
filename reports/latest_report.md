@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-21T10:45:40Z`
-- **Fetched:** 171 | **New:** 13 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-21T11:40:20Z`
+- **Fetched:** 171 | **New:** 17 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 18 en seguimiento
@@ -19,9 +19,9 @@
 | **66.6** | `hackernews` | [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) | `40/21/6/0/-0` | — |
 | **66.5** | `rss` | [[Google Trends CR] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.4** | `rss` | [[Google Trends CR] posiciones de deportivo la coruña contra real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
-| **65.7** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `38/22/0/6/-0` | — |
 | **65.7** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/22/0/6/-0` | — |
 | **65.0** | `rss` | [[Google Trends CR] posiciones de arsenal contra manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/24/0/6/-0` | — |
+| **64.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] broncos nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] nfl games tonight](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.7** | `rss` | [[Google Trends US] earthquake now](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
