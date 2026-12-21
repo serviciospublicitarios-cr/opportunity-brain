@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-21T13:54:26Z",
-    "finished_at": "2026-12-21T13:54:32Z",
+    "started_at": "2026-12-21T14:46:33Z",
+    "finished_at": "2026-12-21T14:46:38Z",
     "fetched_count": 171,
-    "new_count": 29,
+    "new_count": 33,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 33,
-      "mean": 38.2,
-      "cycle_mean": 37.81,
+      "samples": 34,
+      "mean": 38.19,
+      "cycle_mean": 37.77,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 18,
+      "tracked": 20,
       "promoted": 0,
       "pruned": 11
     },
@@ -424,32 +424,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] loteria nacional",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 20 Dec 2026 17:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 64.72,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 21.09,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T13:54:32Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] earthquake now",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -473,6 +447,58 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] weather winter storm",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 200000+.",
+      "published_at": "Mon, 21 Dec 2026 05:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 200000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 64.62,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.62,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T14:46:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] loteria nacional",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 20 Dec 2026 17:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 64.47,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 20.84,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T14:46:38Z"
     },
     {
       "source": "github",
@@ -558,13 +584,95 @@
       "last_seen_at": "2026-12-20T12:37:02Z"
     },
     {
+      "source": "hackernews",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "summary": "HN points=110, comments=58.",
+      "published_at": "2026-12-21T01:45:19Z",
+      "metrics": {
+        "points": 110,
+        "comments": 58
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 63.93,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.93,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T04:53:43Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
+      "published_at": "2026-12-19T03:07:18Z",
+      "metrics": {
+        "points": 144,
+        "comments": 41
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 63.8,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.8,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-19T06:39:06Z"
+    },
+    {
       "source": "github",
-      "title": "teresamelendez/kling-ai-video-luma-dream-machine-kit (290 stars)",
+      "title": "kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit (317 stars)",
+      "url": "https://github.com/kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit",
+      "summary": "Production Agent Skills for Faceless Video Automation & Ai Music Suno Prompts Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "published_at": "2026-12-21T11:12:30Z",
+      "metrics": {
+        "stars": 317,
+        "forks": 0,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "javascript",
+        "agent-skills",
+        "ai-agents",
+        "ai-music-suno-prompts",
+        "anthropic",
+        "claude-code",
+        "claude-skills"
+      ],
+      "score": 63.79,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.79,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T14:46:38Z"
+    },
+    {
+      "source": "github",
+      "title": "teresamelendez/kling-ai-video-luma-dream-machine-kit (318 stars)",
       "url": "https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit",
       "summary": "Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
       "published_at": "2026-12-21T10:59:27Z",
       "metrics": {
-        "stars": 290,
+        "stars": 318,
         "forks": 0,
         "open_issues": 0
       },
@@ -578,144 +686,16 @@
         "claude-skills",
         "cline"
       ],
-      "score": 64.01,
+      "score": 63.72,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 24.01,
+        "recency": 23.72,
         "commercial": 0.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-21T13:54:32Z"
-    },
-    {
-      "source": "github",
-      "title": "shard518/find-skills-ai-video-generation-kit (289 stars)",
-      "url": "https://github.com/shard518/find-skills-ai-video-generation-kit",
-      "summary": "Production Agent Skills for Find Skills & Ai Video Generation Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "published_at": "2026-12-21T10:58:30Z",
-      "metrics": {
-        "stars": 289,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-skills",
-        "ai-agents",
-        "ai-video-generation",
-        "anthropic",
-        "claude-code",
-        "claude-skills"
-      ],
-      "score": 64.0,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.0,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T13:54:32Z"
-    },
-    {
-      "source": "github",
-      "title": "clickhouseinterrupt/frontend-design-ai-sdk-kit (289 stars)",
-      "url": "https://github.com/clickhouseinterrupt/frontend-design-ai-sdk-kit",
-      "summary": "Production Agent Skills for Frontend Design & Ai Sdk Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "published_at": "2026-12-21T10:56:59Z",
-      "metrics": {
-        "stars": 289,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-skills",
-        "ai-agents",
-        "ai-sdk",
-        "anthropic",
-        "bento-grid-tailwind",
-        "claude-code"
-      ],
-      "score": 63.99,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.99,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T13:54:32Z"
-    },
-    {
-      "source": "github",
-      "title": "embersocket/docs-ai-kit (289 stars)",
-      "url": "https://github.com/embersocket/docs-ai-kit",
-      "summary": "Production Agent Skills for Docs & Ai Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "published_at": "2026-12-21T10:53:45Z",
-      "metrics": {
-        "stars": 289,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "anthropic",
-        "claude-code",
-        "claude-skills"
-      ],
-      "score": 63.98,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.98,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T13:54:32Z"
-    },
-    {
-      "source": "github",
-      "title": "checksumsilverline3788/ai-agent-dart-kit (289 stars)",
-      "url": "https://github.com/checksumsilverline3788/ai-agent-dart-kit",
-      "summary": "Production Agent Skills for Ai Agent & Dart Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "published_at": "2026-12-21T10:45:57Z",
-      "metrics": {
-        "stars": 289,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-skills",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "claude-code",
-        "claude-skills"
-      ],
-      "score": 63.93,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.93,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T13:54:32Z"
+      "last_seen_at": "2026-12-21T14:46:38Z"
     }
   ]
 }
