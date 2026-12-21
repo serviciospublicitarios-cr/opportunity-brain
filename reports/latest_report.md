@@ -1,6 +1,6 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-21T09:51:24Z`
+- **Updated (UTC):** `2026-12-21T10:45:40Z`
 - **Fetched:** 171 | **New:** 13 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
@@ -20,6 +20,7 @@
 | **66.5** | `rss` | [[Google Trends CR] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.4** | `rss` | [[Google Trends CR] posiciones de deportivo la coruña contra real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **65.7** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `38/22/0/6/-0` | — |
+| **65.7** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/22/0/6/-0` | — |
 | **65.0** | `rss` | [[Google Trends CR] posiciones de arsenal contra manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/24/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] broncos nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] nfl games tonight](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
@@ -32,4 +33,3 @@
 | **62.5** | `rss` | [[Google Trends US] nfl standings cowboys](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] josh brolin](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
 | **62.5** | `rss` | [[Google Trends US] colts](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
-| **62.5** | `rss` | [[Google Trends US] bulls vs mavericks](https://trends.google.com/trending/rss?geo=US) | `38/25/0/0/-0` | — |
