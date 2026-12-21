@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-21T21:32:43Z",
-    "finished_at": "2026-12-21T21:32:50Z",
+    "started_at": "2026-12-21T22:32:48Z",
+    "finished_at": "2026-12-21T22:32:53Z",
     "fetched_count": 171,
-    "new_count": 23,
+    "new_count": 30,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 41,
-      "mean": 38.13,
-      "cycle_mean": 37.96,
+      "samples": 42,
+      "mean": 38.12,
+      "cycle_mean": 37.98,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -450,6 +450,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] kevin durant",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Mon, 21 Dec 2026 13:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 64.7,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.7,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T22:32:53Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] earthquake now",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -658,31 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T04:53:43Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "summary": "HN points=144, comments=41. in the wake of anthropic&#x27;s restrictions on pretraining research, i am curious, how can one help improve open models?",
-      "published_at": "2026-12-19T03:07:18Z",
-      "metrics": {
-        "points": 144,
-        "comments": 41
-      },
-      "tags": [
-        "hackernews",
-        "show hn"
-      ],
-      "score": 63.8,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.8,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T06:39:06Z"
     }
   ]
 }
