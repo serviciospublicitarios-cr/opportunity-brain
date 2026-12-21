@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-21T18:38:35Z",
-    "finished_at": "2026-12-21T18:38:40Z",
+    "started_at": "2026-12-21T19:38:38Z",
+    "finished_at": "2026-12-21T19:38:44Z",
     "fetched_count": 171,
-    "new_count": 29,
+    "new_count": 34,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 38,
-      "mean": 38.16,
-      "cycle_mean": 37.59,
+      "samples": 39,
+      "mean": 38.14,
+      "cycle_mean": 37.57,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -424,6 +424,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] winter storm warning",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 200000+.",
+      "published_at": "Mon, 21 Dec 2026 11:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 200000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 64.78,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.78,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T19:38:44Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] earthquake now",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -560,6 +586,31 @@
     },
     {
       "source": "hackernews",
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "summary": "HN points=180, comments=171. Good coding AI has been around for a little more than a year. In my company, we&#x27;ve been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our user",
+      "published_at": "2026-12-21T17:27:26Z",
+      "metrics": {
+        "points": 180,
+        "comments": 171
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 64.25,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.25,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T19:38:44Z"
+    },
+    {
+      "source": "hackernews",
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
       "summary": "HN points=105, comments=59. Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment:  https:&#x2F;&#x2F;canvasbrowser.io",
@@ -632,56 +683,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T06:39:06Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "summary": "HN points=95, comments=25.",
-      "published_at": "2026-12-21T15:50:02Z",
-      "metrics": {
-        "points": 95,
-        "comments": 25
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 63.75,
-      "score_breakdown": {
-        "traction": 39.35,
-        "recency": 24.4,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T17:34:59Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "HN points=159, comments=75.",
-      "published_at": "2026-12-21T01:58:31Z",
-      "metrics": {
-        "points": 159,
-        "comments": 75
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 63.67,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.67,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T05:53:57Z"
     }
   ]
 }
