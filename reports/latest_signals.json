@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-21T16:40:14Z",
-    "finished_at": "2026-12-21T16:40:22Z",
+    "started_at": "2026-12-21T17:34:53Z",
+    "finished_at": "2026-12-21T17:34:59Z",
     "fetched_count": 171,
-    "new_count": 34,
+    "new_count": 26,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 36,
+      "samples": 37,
       "mean": 38.17,
-      "cycle_mean": 38.07,
+      "cycle_mean": 38.28,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -635,6 +635,31 @@
     },
     {
       "source": "hackernews",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "summary": "HN points=95, comments=25.",
+      "published_at": "2026-12-21T15:50:02Z",
+      "metrics": {
+        "points": 95,
+        "comments": 25
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 63.75,
+      "score_breakdown": {
+        "traction": 39.35,
+        "recency": 24.4,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T17:34:59Z"
+    },
+    {
+      "source": "hackernews",
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
       "summary": "HN points=159, comments=75.",
@@ -657,38 +682,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T05:53:57Z"
-    },
-    {
-      "source": "github",
-      "title": "kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit (347 stars)",
-      "url": "https://github.com/kubernetesclojure/faceless-video-automation-ai-music-suno-prompts-kit",
-      "summary": "Production Agent Skills for Faceless Video Automation & Ai Music Suno Prompts Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "published_at": "2026-12-21T11:12:30Z",
-      "metrics": {
-        "stars": 347,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-skills",
-        "ai-agents",
-        "ai-music-suno-prompts",
-        "anthropic",
-        "claude-code",
-        "claude-skills"
-      ],
-      "score": 63.48,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.48,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T15:42:44Z"
     }
   ]
 }
