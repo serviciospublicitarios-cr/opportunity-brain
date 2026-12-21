@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-21T12:48:41Z`
-- **Fetched:** 171 | **New:** 34 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-21T13:54:32Z`
+- **Fetched:** 171 | **New:** 29 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 18 en seguimiento
@@ -19,17 +19,17 @@
 | **66.6** | `hackernews` | [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) | `40/21/6/0/-0` | — |
 | **66.5** | `rss` | [[Google Trends CR] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.4** | `rss` | [[Google Trends CR] posiciones de deportivo la coruña contra real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
-| **65.0** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **65.0** | `rss` | [[Google Trends CR] posiciones de arsenal contra manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/24/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] broncos nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] nfl games tonight](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
+| **64.7** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.7** | `rss` | [[Google Trends US] earthquake now](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
-| **64.4** | `github` | [teresamelendez/kling-ai-video-luma-dream-machine-kit (250 stars)](https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit) | `40/24/0/0/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
-| **64.4** | `github` | [shard518/find-skills-ai-video-generation-kit (249 stars)](https://github.com/shard518/find-skills-ai-video-generation-kit) | `40/24/0/0/-0` | — |
-| **64.4** | `github` | [clickhouseinterrupt/frontend-design-ai-sdk-kit (249 stars)](https://github.com/clickhouseinterrupt/frontend-design-ai-sdk-kit) | `40/24/0/0/-0` | — |
-| **64.3** | `github` | [embersocket/docs-ai-kit (249 stars)](https://github.com/embersocket/docs-ai-kit) | `40/24/0/0/-0` | — |
-| **64.3** | `github` | [checksumsilverline3788/ai-agent-dart-kit (249 stars)](https://github.com/checksumsilverline3788/ai-agent-dart-kit) | `40/24/0/0/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
 | **64.0** | `hackernews` | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `40/24/0/0/-0` | — |
+| **64.0** | `github` | [teresamelendez/kling-ai-video-luma-dream-machine-kit (290 stars)](https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit) | `40/24/0/0/-0` | — |
+| **64.0** | `github` | [shard518/find-skills-ai-video-generation-kit (289 stars)](https://github.com/shard518/find-skills-ai-video-generation-kit) | `40/24/0/0/-0` | — |
+| **64.0** | `github` | [clickhouseinterrupt/frontend-design-ai-sdk-kit (289 stars)](https://github.com/clickhouseinterrupt/frontend-design-ai-sdk-kit) | `40/24/0/0/-0` | — |
+| **64.0** | `github` | [embersocket/docs-ai-kit (289 stars)](https://github.com/embersocket/docs-ai-kit) | `40/24/0/0/-0` | — |
+| **63.9** | `github` | [checksumsilverline3788/ai-agent-dart-kit (289 stars)](https://github.com/checksumsilverline3788/ai-agent-dart-kit) | `40/24/0/0/-0` | — |
