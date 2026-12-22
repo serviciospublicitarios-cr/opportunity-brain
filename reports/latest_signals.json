@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-22T08:52:31Z",
-    "finished_at": "2026-12-22T08:52:35Z",
+    "started_at": "2026-12-22T09:44:40Z",
+    "finished_at": "2026-12-22T09:44:46Z",
     "fetched_count": 171,
-    "new_count": 9,
+    "new_count": 10,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 52,
-      "mean": 38.09,
-      "cycle_mean": 37.43,
+      "samples": 53,
+      "mean": 38.08,
+      "cycle_mean": 37.69,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -502,32 +502,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends US] earthquake now",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 50000+.",
-      "published_at": "Sat, 19 Dec 2026 02:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 50000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 64.68,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.68,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] weather winter storm",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 200000+.",
@@ -551,31 +525,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T14:46:38Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "summary": "HN points=162, comments=75. For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Th",
-      "published_at": "2026-12-22T07:21:28Z",
-      "metrics": {
-        "points": 162,
-        "comments": 75
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 64.48,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.48,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-22T08:52:35Z"
     },
     {
       "source": "rss",
@@ -685,6 +634,56 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T19:38:44Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "summary": "HN points=265, comments=137. For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Th",
+      "published_at": "2026-12-22T07:21:28Z",
+      "metrics": {
+        "points": 265,
+        "comments": 137
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 64.18,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.18,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-22T09:44:46Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "summary": "HN points=105, comments=59. Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment:  https:&#x2F;&#x2F;canvasbrowser.io",
+      "published_at": "2026-12-20T09:50:06Z",
+      "metrics": {
+        "points": 105,
+        "comments": 59
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 64.05,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.05,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T12:37:02Z"
     }
   ]
 }
