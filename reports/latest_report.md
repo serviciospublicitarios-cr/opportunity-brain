@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-22T07:58:54Z`
-- **Fetched:** 171 | **New:** 15 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-22T08:52:35Z`
+- **Fetched:** 171 | **New:** 9 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 0 promovidas · 11 podadas · 22 en seguimiento
+- **Evolución de keywords:** 0 promovidas · 11 podadas · 23 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -28,8 +28,8 @@
 | **64.7** | `rss` | [[Google Trends US] kevin durant](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.7** | `rss` | [[Google Trends US] earthquake now](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.6** | `rss` | [[Google Trends US] weather winter storm](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
+| **64.5** | `hackernews` | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | `40/24/0/0/-0` | — |
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
 | **64.2** | `hackernews` | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) | `40/24/0/0/-0` | — |
-| **64.0** | `hackernews` | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `40/24/0/0/-0` | — |
