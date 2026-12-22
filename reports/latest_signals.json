@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-22T05:43:29Z",
-    "finished_at": "2026-12-22T05:43:34Z",
+    "started_at": "2026-12-22T06:51:43Z",
+    "finished_at": "2026-12-22T06:51:48Z",
     "fetched_count": 171,
-    "new_count": 15,
+    "new_count": 13,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 49,
+      "samples": 50,
       "mean": 38.12,
-      "cycle_mean": 38.04,
+      "cycle_mean": 37.68,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -528,32 +528,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] cartaginés",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 64.63,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 23.63,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-22T05:43:34Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] weather winter storm",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 200000+.",
@@ -661,6 +635,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T20:44:47Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cartaginés",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 64.26,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 23.26,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-22T06:51:48Z"
     },
     {
       "source": "hackernews",
