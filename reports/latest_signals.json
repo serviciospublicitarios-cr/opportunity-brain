@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-22T09:44:40Z",
-    "finished_at": "2026-12-22T09:44:46Z",
+    "started_at": "2026-12-22T10:41:34Z",
+    "finished_at": "2026-12-22T10:41:39Z",
     "fetched_count": 171,
-    "new_count": 10,
+    "new_count": 12,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 53,
+      "samples": 54,
       "mean": 38.08,
-      "cycle_mean": 37.69,
+      "cycle_mean": 37.82,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 23,
+      "tracked": 24,
       "promoted": 0,
       "pruned": 11
     },
@@ -637,31 +637,6 @@
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "summary": "HN points=265, comments=137. For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Th",
-      "published_at": "2026-12-22T07:21:28Z",
-      "metrics": {
-        "points": 265,
-        "comments": 137
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 64.18,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.18,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-22T09:44:46Z"
-    },
-    {
-      "source": "hackernews",
       "title": "Show HN: A web browser for going down rabbit holes",
       "url": "https://news.ycombinator.com/item?id=50975131",
       "summary": "HN points=105, comments=59. Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment:  https:&#x2F;&#x2F;canvasbrowser.io",
@@ -684,6 +659,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T12:37:02Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "summary": "HN points=110, comments=58.",
+      "published_at": "2026-12-21T01:45:19Z",
+      "metrics": {
+        "points": 110,
+        "comments": 58
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 63.93,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.93,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T04:53:43Z"
     }
   ]
 }
