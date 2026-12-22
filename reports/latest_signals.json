@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-22T06:51:43Z",
-    "finished_at": "2026-12-22T06:51:48Z",
+    "started_at": "2026-12-22T07:58:48Z",
+    "finished_at": "2026-12-22T07:58:54Z",
     "fetched_count": 171,
-    "new_count": 13,
+    "new_count": 15,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 50,
-      "mean": 38.12,
-      "cycle_mean": 37.68,
+      "samples": 51,
+      "mean": 38.1,
+      "cycle_mean": 37.55,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -637,32 +637,6 @@
       "last_seen_at": "2026-12-20T20:44:47Z"
     },
     {
-      "source": "rss",
-      "title": "[Google Trends CR] cartaginés",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Mon, 21 Dec 2026 17:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 64.26,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 23.26,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-22T06:51:48Z"
-    },
-    {
       "source": "hackernews",
       "title": "Ask HN: So, where is all the improvement?",
       "url": "https://news.ycombinator.com/item?id=50993690",
@@ -686,6 +660,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T19:38:44Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "summary": "HN points=105, comments=59. Hey HN! I&#x27;m John, the solo dev behind Canvas Browser. I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I&#x27;m sharing my little experiment:  https:&#x2F;&#x2F;canvasbrowser.io",
+      "published_at": "2026-12-20T09:50:06Z",
+      "metrics": {
+        "points": 105,
+        "comments": 59
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 64.05,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.05,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-20T12:37:02Z"
     }
   ]
 }
