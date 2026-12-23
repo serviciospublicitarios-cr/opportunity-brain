@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-23T06:51:56Z`
-- **Fetched:** 171 | **New:** 15 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-23T07:58:22Z`
+- **Fetched:** 171 | **New:** 18 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 24 en seguimiento
@@ -31,5 +31,5 @@
 | **64.5** | `rss` | [[Google Trends US] ky3 weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
-| **64.3** | `rss` | [[Google Trends CR] clint eastwood](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
+| **64.2** | `hackernews` | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) | `40/24/0/0/-0` | — |

@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-23T06:51:52Z",
-    "finished_at": "2026-12-23T06:51:56Z",
+    "started_at": "2026-12-23T07:58:17Z",
+    "finished_at": "2026-12-23T07:58:22Z",
     "fetched_count": 171,
-    "new_count": 15,
+    "new_count": 18,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 74,
+      "samples": 75,
       "mean": 38.03,
-      "cycle_mean": 38.42,
+      "cycle_mean": 38.32,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -638,32 +638,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] clint eastwood",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Tue, 22 Dec 2026 17:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 64.31,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 23.31,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-23T06:51:56Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] arsenal - manchester united",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 10000+.",
@@ -687,6 +661,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T20:44:47Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: So, where is all the improvement?",
+      "url": "https://news.ycombinator.com/item?id=50993690",
+      "summary": "HN points=180, comments=171. Good coding AI has been around for a little more than a year. In my company, we&#x27;ve been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our user",
+      "published_at": "2026-12-21T17:27:26Z",
+      "metrics": {
+        "points": 180,
+        "comments": 171
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 64.25,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.25,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-21T19:38:44Z"
     }
   ]
 }
