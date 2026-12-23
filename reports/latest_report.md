@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-23T13:52:47Z`
-- **Fetched:** 171 | **New:** 35 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-23T14:44:49Z`
+- **Fetched:** 171 | **New:** 32 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 0 promovidas · 12 podadas · 53 en seguimiento
+- **Evolución de keywords:** 0 promovidas · 12 podadas · 54 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
