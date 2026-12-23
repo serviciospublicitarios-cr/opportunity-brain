@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-23T08:52:41Z`
-- **Fetched:** 171 | **New:** 18 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-23T09:44:55Z`
+- **Fetched:** 171 | **New:** 10 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 25 en seguimiento
@@ -32,4 +32,4 @@
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
-| **64.2** | `hackernews` | [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) | `40/24/0/0/-0` | — |
+| **64.2** | `hackernews` | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) | `40/24/0/0/-0` | — |
