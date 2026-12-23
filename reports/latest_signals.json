@@ -1,7 +1,7 @@
 {
   "run": {
-    "started_at": "2026-12-23T07:58:17Z",
-    "finished_at": "2026-12-23T07:58:22Z",
+    "started_at": "2026-12-23T08:52:36Z",
+    "finished_at": "2026-12-23T08:52:41Z",
     "fetched_count": 171,
     "new_count": 18,
     "alert_count": 0,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 75,
-      "mean": 38.03,
-      "cycle_mean": 38.32,
+      "samples": 76,
+      "mean": 38.04,
+      "cycle_mean": 38.61,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 24,
+      "tracked": 25,
       "promoted": 0,
       "pruned": 11
     },
@@ -664,13 +664,13 @@
     },
     {
       "source": "hackernews",
-      "title": "Ask HN: So, where is all the improvement?",
-      "url": "https://news.ycombinator.com/item?id=50993690",
-      "summary": "HN points=180, comments=171. Good coding AI has been around for a little more than a year. In my company, we&#x27;ve been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our user",
-      "published_at": "2026-12-21T17:27:26Z",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "summary": "HN points=105, comments=70.",
+      "published_at": "2026-12-23T06:40:37Z",
       "metrics": {
-        "points": 180,
-        "comments": 171
+        "points": 105,
+        "comments": 70
       },
       "tags": [
         "hackernews",
@@ -685,7 +685,7 @@
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-21T19:38:44Z"
+      "last_seen_at": "2026-12-23T08:52:41Z"
     }
   ]
 }
