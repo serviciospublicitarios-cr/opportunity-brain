@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-23T21:30:44Z",
-    "finished_at": "2026-12-23T21:30:58Z",
+    "started_at": "2026-12-23T22:33:17Z",
+    "finished_at": "2026-12-23T22:33:22Z",
     "fetched_count": 171,
-    "new_count": 27,
+    "new_count": 22,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 89,
-      "mean": 38.02,
-      "cycle_mean": 38.6,
+      "samples": 90,
+      "mean": 38.03,
+      "cycle_mean": 38.58,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -630,6 +630,31 @@
       "last_seen_at": "2026-12-21T14:46:38Z"
     },
     {
+      "source": "hackernews",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "summary": "HN points=75, comments=62. I&#x27;m looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can&#x27;t believe the author fit into it what took you years to figure out. It doesn&#x27;t have to be about tech. I&#x27;d also like to know",
+      "published_at": "2026-12-23T20:49:18Z",
+      "metrics": {
+        "points": 75,
+        "comments": 62
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 64.4,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.4,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-23T22:33:22Z"
+    },
+    {
       "source": "github",
       "title": "jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)",
       "url": "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit",
@@ -660,32 +685,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T12:48:41Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] arsenal - manchester united",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 20 Dec 2026 07:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 64.3,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 23.3,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T20:44:47Z"
     }
   ]
 }
