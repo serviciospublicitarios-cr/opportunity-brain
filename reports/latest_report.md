@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-23T01:54:28Z`
-- **Fetched:** 171 | **New:** 15 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-23T02:43:35Z`
+- **Fetched:** 171 | **New:** 18 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 11 podadas · 24 en seguimiento
@@ -32,4 +32,4 @@
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
 | **64.2** | `hackernews` | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) | `40/24/0/0/-0` | — |
-| **64.2** | `rss` | [[Google Trends CR] 22 de diciembre](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
+| **64.0** | `hackernews` | [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) | `40/24/0/0/-0` | — |
