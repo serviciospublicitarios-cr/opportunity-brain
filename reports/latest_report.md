@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-23T09:44:55Z`
-- **Fetched:** 171 | **New:** 10 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-23T10:43:14Z`
+- **Fetched:** 171 | **New:** 11 | **Alerts:** 1
 - **Errors:** 0
-- **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 0 promovidas · 11 podadas · 25 en seguimiento
+- **Alertas guardián:** enviadas 1 · diferidas 0 (fatiga)
+- **Evolución de keywords:** 0 promovidas · 11 podadas · 53 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -14,6 +14,7 @@
 | **72.8** | `hackernews` | [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) | `38/24/11/0/-0` | — |
 | **72.6** | `rss` | [[Google Trends CR] calendario escolar mep 2027](https://trends.google.com/trending/rss?geo=CR) | `38/25/0/10/-0` | — |
 | **69.4** | `hackernews` | [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) | `38/21/11/0/-0` | — |
+| **69.4** | `hackernews` | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) | `40/24/6/0/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] posiciones de fc barcelona contra real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] deportivo - real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.6** | `hackernews` | [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) | `40/21/6/0/-0` | — |
@@ -32,4 +33,3 @@
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] arsenal - manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/23/0/6/-0` | — |
-| **64.2** | `hackernews` | [Ask HN: So, where is all the improvement?](https://news.ycombinator.com/item?id=50993690) | `40/24/0/0/-0` | — |
