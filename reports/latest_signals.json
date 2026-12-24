@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-24T17:35:46Z",
-    "finished_at": "2026-12-24T17:35:52Z",
+    "started_at": "2026-12-24T18:36:58Z",
+    "finished_at": "2026-12-24T18:37:03Z",
     "fetched_count": 171,
-    "new_count": 24,
+    "new_count": 19,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 109,
-      "mean": 37.96,
-      "cycle_mean": 37.41,
+      "samples": 110,
+      "mean": 37.95,
+      "cycle_mean": 37.47,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -630,31 +630,6 @@
       "last_seen_at": "2026-12-21T14:46:38Z"
     },
     {
-      "source": "hackernews",
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "summary": "HN points=71, comments=73. Forgive my Grug-brained question here but I&#x27;ve been stuck on this the last few days so I&#x27;m hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can b",
-      "published_at": "2026-12-24T15:58:39Z",
-      "metrics": {
-        "points": 71,
-        "comments": 73
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 64.44,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.44,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-24T17:35:52Z"
-    },
-    {
       "source": "github",
       "title": "jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)",
       "url": "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit",
@@ -685,6 +660,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T12:48:41Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] lda - cartaginés",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 23 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 64.34,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 20.71,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-24T14:43:46Z"
     }
   ]
 }
