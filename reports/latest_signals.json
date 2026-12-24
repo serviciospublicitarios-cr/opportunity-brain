@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-24T11:39:58Z",
-    "finished_at": "2026-12-24T11:40:06Z",
+    "started_at": "2026-12-24T12:45:51Z",
+    "finished_at": "2026-12-24T12:45:58Z",
     "fetched_count": 171,
-    "new_count": 18,
+    "new_count": 21,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 103,
-      "mean": 38.0,
-      "cycle_mean": 37.28,
+      "samples": 104,
+      "mean": 37.99,
+      "cycle_mean": 37.22,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -345,32 +345,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] lda - cartaginés",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Wed, 23 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 65.24,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 21.61,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-24T11:40:06Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] posiciones de arsenal contra manchester united",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 10000+.",
@@ -394,6 +368,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-20T21:40:20Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] lda - cartaginés",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 23 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 64.91,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 21.28,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-24T12:45:58Z"
     },
     {
       "source": "rss",
