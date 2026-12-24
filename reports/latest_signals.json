@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-24T13:52:59Z",
-    "finished_at": "2026-12-24T13:53:04Z",
+    "started_at": "2026-12-24T14:43:41Z",
+    "finished_at": "2026-12-24T14:43:46Z",
     "fetched_count": 171,
-    "new_count": 28,
+    "new_count": 22,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 105,
-      "mean": 37.98,
-      "cycle_mean": 37.07,
+      "samples": 106,
+      "mean": 37.97,
+      "cycle_mean": 37.34,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -579,32 +579,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] lda - cartaginés",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Wed, 23 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 64.59,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 20.95,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-24T13:53:04Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] ky3 weather",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 500000+.",
@@ -686,6 +660,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T12:48:41Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] lda - cartaginés",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 23 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 64.34,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 20.71,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-24T14:43:46Z"
     }
   ]
 }
