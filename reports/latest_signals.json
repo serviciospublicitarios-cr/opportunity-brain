@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-24T02:44:46Z",
-    "finished_at": "2026-12-24T02:44:51Z",
+    "started_at": "2026-12-24T03:43:26Z",
+    "finished_at": "2026-12-24T03:43:31Z",
     "fetched_count": 171,
-    "new_count": 20,
+    "new_count": 18,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 94,
+      "samples": 95,
       "mean": 38.04,
-      "cycle_mean": 38.13,
+      "cycle_mean": 38.11,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -216,6 +216,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] lda - cartaginés",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 23 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 67.76,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.13,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-24T03:43:31Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] posiciones de fc barcelona contra real sociedad",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 20000+.",
@@ -342,32 +368,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T04:53:43Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] lda - cartaginés",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Wed, 23 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 65.46,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.46,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-24T02:44:51Z"
     },
     {
       "source": "rss",
@@ -630,6 +630,31 @@
       "last_seen_at": "2026-12-23T06:51:56Z"
     },
     {
+      "source": "hackernews",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "summary": "HN points=104, comments=80.",
+      "published_at": "2026-12-24T02:13:48Z",
+      "metrics": {
+        "points": 104,
+        "comments": 80
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 64.49,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.49,
+        "commercial": 0.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-24T03:43:31Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] loteria nacional",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -654,38 +679,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T14:46:38Z"
-    },
-    {
-      "source": "github",
-      "title": "jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)",
-      "url": "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit",
-      "summary": "Production Agent Skills for Ai Image Generation & Ai Avatar Video Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
-      "published_at": "2026-12-21T10:58:42Z",
-      "metrics": {
-        "stars": 249,
-        "forks": 0,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-skills",
-        "ai-agents",
-        "ai-avatar-video",
-        "ai-image-generation",
-        "anthropic",
-        "claude-code"
-      ],
-      "score": 64.37,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.37,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T12:48:41Z"
     }
   ]
 }
