@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-24T05:44:09Z",
-    "finished_at": "2026-12-24T05:44:14Z",
+    "started_at": "2026-12-24T06:52:01Z",
+    "finished_at": "2026-12-24T06:52:07Z",
     "fetched_count": 171,
-    "new_count": 15,
+    "new_count": 17,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,16 +13,16 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 97,
+      "samples": 98,
       "mean": 38.04,
-      "cycle_mean": 38.16,
+      "cycle_mean": 37.77,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
       "tracked": 57,
       "promoted": 0,
-      "pruned": 12
+      "pruned": 13
     },
     "errors": []
   },
@@ -229,16 +229,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 67.1,
+      "score": 66.73,
       "score_breakdown": {
         "traction": 37.63,
-        "recency": 23.46,
+        "recency": 23.1,
         "commercial": 0.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-24T05:44:14Z"
+      "last_seen_at": "2026-12-24T06:52:06Z"
     },
     {
       "source": "rss",
