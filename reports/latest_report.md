@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-24T16:41:01Z`
-- **Fetched:** 171 | **New:** 33 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-24T17:35:52Z`
+- **Fetched:** 171 | **New:** 24 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 13 podadas · 57 en seguimiento
@@ -31,5 +31,5 @@
 | **64.6** | `rss` | [[Google Trends US] weather winter storm](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.5** | `rss` | [[Google Trends US] ky3 weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
+| **64.4** | `hackernews` | [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208) | `40/24/0/0/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
-| **64.3** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
