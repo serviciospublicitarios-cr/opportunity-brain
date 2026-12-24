@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-24T12:45:58Z`
-- **Fetched:** 171 | **New:** 21 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-24T13:53:04Z`
+- **Fetched:** 171 | **New:** 28 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 13 podadas · 57 en seguimiento
@@ -21,7 +21,6 @@
 | **66.5** | `rss` | [[Google Trends CR] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.4** | `rss` | [[Google Trends CR] posiciones de deportivo la coruña contra real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **65.0** | `rss` | [[Google Trends CR] posiciones de arsenal contra manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/24/0/6/-0` | — |
-| **64.9** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] chiefs](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
@@ -30,6 +29,7 @@
 | **64.8** | `rss` | [[Google Trends US] winter storm warning](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.7** | `rss` | [[Google Trends US] kevin durant](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.6** | `rss` | [[Google Trends US] weather winter storm](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
+| **64.6** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.5** | `rss` | [[Google Trends US] ky3 weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
