@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-24T06:52:07Z`
-- **Fetched:** 171 | **New:** 17 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-24T07:58:57Z`
+- **Fetched:** 171 | **New:** 18 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 13 podadas · 57 en seguimiento
@@ -15,12 +15,12 @@
 | **72.6** | `rss` | [[Google Trends CR] calendario escolar mep 2027](https://trends.google.com/trending/rss?geo=CR) | `38/25/0/10/-0` | — |
 | **69.4** | `hackernews` | [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) | `38/21/11/0/-0` | — |
 | **69.4** | `hackernews` | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) | `40/24/6/0/-0` | — |
-| **66.7** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] posiciones de fc barcelona contra real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] deportivo - real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.6** | `hackernews` | [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) | `40/21/6/0/-0` | — |
 | **66.5** | `rss` | [[Google Trends CR] barcelona - real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.4** | `rss` | [[Google Trends CR] posiciones de deportivo la coruña contra real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
+| **66.4** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **65.0** | `rss` | [[Google Trends CR] posiciones de arsenal contra manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/24/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] chiefs](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
