@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-24T04:46:12Z`
-- **Fetched:** 171 | **New:** 17 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-24T05:44:14Z`
+- **Fetched:** 171 | **New:** 15 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 12 podadas · 57 en seguimiento
@@ -15,7 +15,7 @@
 | **72.6** | `rss` | [[Google Trends CR] calendario escolar mep 2027](https://trends.google.com/trending/rss?geo=CR) | `38/25/0/10/-0` | — |
 | **69.4** | `hackernews` | [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) | `38/21/11/0/-0` | — |
 | **69.4** | `hackernews` | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) | `40/24/6/0/-0` | — |
-| **67.4** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/24/0/6/-0` | — |
+| **67.1** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] posiciones de fc barcelona contra real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] deportivo - real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.6** | `hackernews` | [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) | `40/21/6/0/-0` | — |
