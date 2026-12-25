@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-25T05:47:32Z`
-- **Fetched:** 171 | **New:** 15 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-25T06:54:32Z`
+- **Fetched:** 171 | **New:** 12 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 13 podadas · 57 en seguimiento
