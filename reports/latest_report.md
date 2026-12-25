@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-25T15:36:39Z`
-- **Fetched:** 171 | **New:** 16 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-25T16:37:39Z`
+- **Fetched:** 171 | **New:** 17 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 13 podadas · 59 en seguimiento
@@ -22,6 +22,7 @@
 | **66.4** | `rss` | [[Google Trends CR] posiciones de deportivo la coruña contra real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **65.0** | `rss` | [[Google Trends CR] posiciones de arsenal contra manchester united](https://trends.google.com/trending/rss?geo=CR) | `35/24/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] chiefs](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
+| **64.9** | `rss` | [[Google Trends US] nfl games](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] broncos nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
@@ -32,4 +33,3 @@
 | **64.5** | `rss` | [[Google Trends US] ky3 weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
-| **64.3** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
