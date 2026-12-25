@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-25T08:00:05Z",
-    "finished_at": "2026-12-25T08:01:11Z",
+    "started_at": "2026-12-25T08:52:49Z",
+    "finished_at": "2026-12-25T08:52:54Z",
     "fetched_count": 171,
-    "new_count": 10,
+    "new_count": 11,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 123,
-      "mean": 37.89,
-      "cycle_mean": 37.06,
+      "samples": 124,
+      "mean": 37.88,
+      "cycle_mean": 37.15,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -24,9 +24,7 @@
       "promoted": 0,
       "pruned": 13
     },
-    "errors": [
-      "hackernews[micro-saas]: The read operation timed out"
-    ]
+    "errors": []
   },
   "top_signals": [
     {

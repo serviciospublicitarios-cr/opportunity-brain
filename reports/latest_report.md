@@ -1,8 +1,8 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-25T08:01:11Z`
-- **Fetched:** 171 | **New:** 10 | **Alerts:** 0
-- **Errors:** 1
+- **Updated (UTC):** `2026-12-25T08:52:54Z`
+- **Fetched:** 171 | **New:** 11 | **Alerts:** 0
+- **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 13 podadas · 57 en seguimiento
 
@@ -33,7 +33,3 @@
 | **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
 | **64.4** | `github` | [jarvis2142/ai-image-generation-ai-avatar-video-kit (249 stars)](https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit) | `40/24/0/0/-0` | — |
 | **64.3** | `rss` | [[Google Trends CR] lda - cartaginés](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
-
-## Errors / Rate Limits Encountered
-
-- `hackernews[micro-saas]: The read operation timed out`
