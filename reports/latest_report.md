@@ -1,7 +1,7 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-25T20:30:58Z`
-- **Fetched:** 171 | **New:** 16 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-25T21:29:56Z`
+- **Fetched:** 171 | **New:** 24 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
 - **Evolución de keywords:** 0 promovidas · 13 podadas · 59 en seguimiento
@@ -25,6 +25,7 @@
 | **64.9** | `rss` | [[Google Trends US] nfl games](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
+| **64.9** | `rss` | [[Google Trends US] nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] nfl](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] broncos nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] nfl games tonight](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
@@ -32,4 +33,3 @@
 | **64.7** | `rss` | [[Google Trends US] kevin durant](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.6** | `rss` | [[Google Trends US] weather winter storm](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.5** | `rss` | [[Google Trends US] ky3 weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
-| **64.5** | `rss` | [[Google Trends CR] loteria nacional](https://trends.google.com/trending/rss?geo=CR) | `38/21/0/6/-0` | — |
