@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-25T08:52:49Z",
-    "finished_at": "2026-12-25T08:52:54Z",
+    "started_at": "2026-12-25T09:42:34Z",
+    "finished_at": "2026-12-25T09:42:39Z",
     "fetched_count": 171,
-    "new_count": 11,
+    "new_count": 5,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,9 +13,9 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 124,
+      "samples": 125,
       "mean": 37.88,
-      "cycle_mean": 37.15,
+      "cycle_mean": 37.1,
       "last_drift_at": null
     },
     "keyword_evolution": {
