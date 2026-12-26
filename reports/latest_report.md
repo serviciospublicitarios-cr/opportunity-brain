@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-26T10:27:45Z`
-- **Fetched:** 171 | **New:** 12 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-26T11:25:47Z`
+- **Fetched:** 171 | **New:** 11 | **Alerts:** 0
 - **Errors:** 0
 - **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 0 promovidas · 15 podadas · 60 en seguimiento
+- **Evolución de keywords:** 0 promovidas · 16 podadas · 60 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -31,5 +31,5 @@
 | **64.8** | `rss` | [[Google Trends US] nfl games tonight](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] winter storm warning](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.7** | `rss` | [[Google Trends US] kevin durant](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
+| **64.6** | `rss` | [[Google Trends US] what time does walmart open today](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.6** | `rss` | [[Google Trends US] weather winter storm](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
-| **64.5** | `rss` | [[Google Trends US] ky3 weather](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
