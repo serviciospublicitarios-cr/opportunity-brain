@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-27T18:31:29Z",
-    "finished_at": "2026-12-27T18:31:40Z",
+    "started_at": "2026-12-27T19:31:26Z",
+    "finished_at": "2026-12-27T19:31:33Z",
     "fetched_count": 171,
-    "new_count": 27,
+    "new_count": 23,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 3
+      "deferred": 2
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 182,
+      "samples": 183,
       "mean": 37.63,
-      "cycle_mean": 37.92,
+      "cycle_mean": 38.04,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 116,
-      "promoted": 23,
+      "tracked": 119,
+      "promoted": 24,
       "pruned": 17
     },
     "errors": []
@@ -100,16 +100,42 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 84.45,
+      "score": 87.12,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 24.08,
-        "commercial": 22.0,
+        "recency": 23.75,
+        "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T18:31:40Z"
+      "last_seen_at": "2026-12-27T19:31:33Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] al-nassr - al wasl",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 07:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 86.95,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 23.59,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T19:31:33Z"
     },
     {
       "source": "rss",
@@ -245,32 +271,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] alonso hernández",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 04:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 77.35,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 23.1,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T18:31:40Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] año nuevo",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -294,6 +294,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T17:26:35Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] alonso hernández",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 04:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 77.03,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.78,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T19:31:33Z"
     },
     {
       "source": "rss",
@@ -427,10 +453,10 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] al-nassr - al wasl",
+      "title": "[Google Trends CR] óscar ramírez",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
-      "published_at": "Sun, 27 Dec 2026 07:20:00 -0800",
+      "published_at": "Sun, 27 Dec 2026 06:30:00 -0800",
       "metrics": {
         "approx_traffic": 2000,
         "geo": "CR"
@@ -440,16 +466,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 75.3,
+      "score": 74.7,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.92,
+        "recency": 23.31,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T18:31:40Z"
+      "last_seen_at": "2026-12-27T19:31:33Z"
     },
     {
       "source": "rss",
@@ -531,6 +557,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] bryce young",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 10:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 73.63,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 24.76,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T19:31:33Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] cardinals vs saints",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 5000+.",
@@ -554,6 +606,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T17:26:35Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] crystal palace - arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 73.34,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.59,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T19:31:33Z"
     },
     {
       "source": "rss",
@@ -605,84 +683,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T21:24:54Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] calendario escolar mep 2027",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+. Busquedas sobre regreso a clases y utiles escolares 2027 en Costa Rica.",
-      "published_at": "2026-12-18T20:33:18Z",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.63,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 25.0,
-        "commercial": 0.0,
-        "local_boost": 10.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:18Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] presupuesto",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Sat, 26 Dec 2026 18:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.56,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 20.93,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T15:27:06Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] óscar ramírez",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 06:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.39,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 23.64,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T18:31:40Z"
     }
   ]
 }
