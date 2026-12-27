@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-27T21:27:22Z",
-    "finished_at": "2026-12-27T21:27:33Z",
+    "started_at": "2026-12-27T22:28:23Z",
+    "finished_at": "2026-12-27T22:28:28Z",
     "fetched_count": 171,
-    "new_count": 24,
+    "new_count": 17,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 3
+      "deferred": 4
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 185,
+      "samples": 186,
       "mean": 37.64,
-      "cycle_mean": 38.01,
+      "cycle_mean": 38.2,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 127,
-      "promoted": 30,
+      "tracked": 135,
+      "promoted": 33,
       "pruned": 17
     },
     "errors": []
@@ -100,16 +100,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 86.49,
+      "score": 86.16,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 23.12,
+        "recency": 22.8,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T21:27:33Z"
+      "last_seen_at": "2026-12-27T22:28:28Z"
     },
     {
       "source": "rss",
@@ -126,16 +126,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 86.33,
+      "score": 86.01,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 22.96,
+        "recency": 22.64,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T21:27:33Z"
+      "last_seen_at": "2026-12-27T22:28:28Z"
     },
     {
       "source": "rss",
@@ -152,16 +152,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 83.82,
+      "score": 83.49,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.94,
+        "recency": 23.6,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T21:27:33Z"
+      "last_seen_at": "2026-12-27T22:28:28Z"
     },
     {
       "source": "rss",
@@ -258,16 +258,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 81.3,
+      "score": 80.97,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 24.05,
+        "recency": 23.71,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T21:27:33Z"
+      "last_seen_at": "2026-12-27T22:28:28Z"
     },
     {
       "source": "rss",
@@ -372,6 +372,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T07:47:39Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de coventry city contra chelsea",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Sun, 27 Dec 2026 08:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 77.63,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 23.01,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T22:28:28Z"
     },
     {
       "source": "rss",
@@ -505,6 +531,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] nets vs knicks",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sun, 27 Dec 2026 14:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 76.34,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.84,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T22:28:28Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] musician",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
@@ -570,16 +622,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 74.08,
+      "score": 73.76,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 22.7,
+        "recency": 22.38,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T21:27:33Z"
+      "last_seen_at": "2026-12-27T22:28:28Z"
     },
     {
       "source": "rss",
@@ -632,58 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T13:41:53Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] david bailey",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 27 Dec 2026 10:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 73.68,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 24.82,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T18:31:40Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] bryce young",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 27 Dec 2026 10:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 73.63,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 24.76,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T19:31:33Z"
     }
   ]
 }
