@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-27T17:26:29Z",
-    "finished_at": "2026-12-27T17:26:35Z",
+    "started_at": "2026-12-27T18:31:29Z",
+    "finished_at": "2026-12-27T18:31:40Z",
     "fetched_count": 171,
-    "new_count": 18,
+    "new_count": 27,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 1
+      "deferred": 3
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 181,
+      "samples": 182,
       "mean": 37.63,
-      "cycle_mean": 37.86,
+      "cycle_mean": 37.92,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 105,
-      "promoted": 18,
+      "tracked": 116,
+      "promoted": 23,
       "pruned": 17
     },
     "errors": []
@@ -84,6 +84,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - nottingham forest",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 07:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 84.45,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 24.08,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T18:31:40Z"
     },
     {
       "source": "rss",
@@ -232,16 +258,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 77.7,
+      "score": 77.35,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 23.45,
+        "recency": 23.1,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T17:26:35Z"
+      "last_seen_at": "2026-12-27T18:31:40Z"
     },
     {
       "source": "rss",
@@ -375,58 +401,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] manchester united - nottingham forest",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sun, 27 Dec 2026 07:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 75.83,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.45,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T17:26:35Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] al-nassr - al wasl",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sun, 27 Dec 2026 07:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 75.66,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.28,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T17:26:35Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] yurguin román",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
@@ -453,6 +427,58 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] al-nassr - al wasl",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sun, 27 Dec 2026 07:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 75.3,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.92,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T18:31:40Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] palace vs arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 10:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 73.74,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 24.87,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T18:31:40Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] ind vs sl",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 5000+.",
@@ -476,6 +502,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T13:41:53Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] david bailey",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 10:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 73.68,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 24.82,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T18:31:40Z"
     },
     {
       "source": "rss",
@@ -608,62 +660,10 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] ciclismo",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Sat, 26 Dec 2026 17:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.27,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 20.64,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T15:27:06Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] unafut",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.03,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 20.41,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T17:26:35Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] liga",
+      "title": "[Google Trends CR] óscar ramírez",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
-      "published_at": "Wed, 23 Dec 2026 19:20:00 -0800",
+      "published_at": "Sun, 27 Dec 2026 06:30:00 -0800",
       "metrics": {
         "approx_traffic": 1000,
         "geo": "CR"
@@ -673,16 +673,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 70.51,
+      "score": 72.39,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 21.76,
+        "recency": 23.64,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T12:39:22Z"
+      "last_seen_at": "2026-12-27T18:31:40Z"
     }
   ]
 }
