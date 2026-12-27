@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-27T07:47:33Z",
-    "finished_at": "2026-12-27T07:47:39Z",
+    "started_at": "2026-12-27T08:37:43Z",
+    "finished_at": "2026-12-27T08:37:49Z",
     "fetched_count": 171,
-    "new_count": 13,
+    "new_count": 10,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 6
+      "deferred": 4
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 171,
+      "samples": 172,
       "mean": 37.62,
-      "cycle_mean": 37.85,
+      "cycle_mean": 37.78,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 78,
+      "tracked": 79,
       "promoted": 4,
       "pruned": 17
     },
@@ -100,16 +100,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 85.3,
+      "score": 85.04,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 22.8,
+        "recency": 22.54,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
+      "last_seen_at": "2026-12-27T08:37:49Z"
     },
     {
       "source": "hf_model",
@@ -231,16 +231,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 72.09,
+      "score": 71.82,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 23.34,
+        "recency": 23.07,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
+      "last_seen_at": "2026-12-27T08:37:49Z"
     },
     {
       "source": "rss",
@@ -257,16 +257,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 71.29,
+      "score": 71.03,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.54,
+        "recency": 22.28,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
+      "last_seen_at": "2026-12-27T08:37:49Z"
     },
     {
       "source": "rss",
@@ -283,16 +283,42 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 70.83,
+      "score": 70.57,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.07,
+        "recency": 21.82,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
+      "last_seen_at": "2026-12-27T08:37:49Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] the rookie",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Fri, 25 Dec 2026 23:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 70.28,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 24.9,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T08:37:49Z"
     },
     {
       "source": "rss",
@@ -309,42 +335,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 69.73,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 23.61,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] unafut",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
       "score": 69.46,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 23.34,
+        "recency": 23.33,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
+      "last_seen_at": "2026-12-27T08:37:49Z"
     },
     {
       "source": "hackernews",
@@ -370,32 +370,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] presupuesto",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Sat, 26 Dec 2026 18:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 69.4,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 23.28,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
     },
     {
       "source": "hackernews",
@@ -424,6 +398,58 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] unafut",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Wed, 23 Dec 2026 19:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 69.19,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 23.07,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T08:37:49Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] presupuesto",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Sat, 26 Dec 2026 18:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 69.14,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 23.01,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T08:37:49Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] ciclismo",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 500+.",
@@ -437,16 +463,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 69.08,
+      "score": 68.82,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 22.96,
+        "recency": 22.7,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
+      "last_seen_at": "2026-12-27T08:37:49Z"
     },
     {
       "source": "rss",
@@ -463,16 +489,42 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 68.66,
+      "score": 68.4,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 22.54,
+        "recency": 22.28,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
+      "last_seen_at": "2026-12-27T08:37:49Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] snl tonight",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 67.54,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.78,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T08:37:49Z"
     },
     {
       "source": "rss",
@@ -628,58 +680,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T04:53:43Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] ryan bolaños",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 200+.",
-      "published_at": "Sat, 26 Dec 2026 16:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 200,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 65.35,
-      "score_breakdown": {
-        "traction": 20.15,
-        "recency": 22.7,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] posiciones de arsenal contra manchester united",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 20 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 64.98,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 23.98,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T21:40:20Z"
     }
   ]
 }
