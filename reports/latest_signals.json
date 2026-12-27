@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-27T05:37:52Z",
-    "finished_at": "2026-12-27T05:37:57Z",
+    "started_at": "2026-12-27T06:42:57Z",
+    "finished_at": "2026-12-27T06:43:01Z",
     "fetched_count": 171,
-    "new_count": 9,
+    "new_count": 14,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,15 +13,15 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 169,
-      "mean": 37.63,
-      "cycle_mean": 36.22,
+      "samples": 170,
+      "mean": 37.62,
+      "cycle_mean": 35.88,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
       "tracked": 64,
-      "promoted": 0,
+      "promoted": 4,
       "pruned": 17
     },
     "errors": []
@@ -165,32 +165,6 @@
       "last_seen_at": "2026-12-18T20:33:18Z"
     },
     {
-      "source": "rss",
-      "title": "[Google Trends CR] cartaginés - lda",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 50000+.",
-      "published_at": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 50000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 69.5,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.5,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T05:37:57Z"
-    },
-    {
       "source": "hackernews",
       "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
       "url": "https://arxiv.org/abs/2612.28930",
@@ -239,6 +213,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-23T10:43:14Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cartaginés - lda",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 69.15,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.15,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T06:43:01Z"
     },
     {
       "source": "rss",
