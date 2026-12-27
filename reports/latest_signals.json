@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-27T10:28:10Z",
-    "finished_at": "2026-12-27T10:28:16Z",
+    "started_at": "2026-12-27T11:33:00Z",
+    "finished_at": "2026-12-27T11:33:17Z",
     "fetched_count": 171,
-    "new_count": 10,
+    "new_count": 12,
     "alert_count": 2,
     "alerts_detail": {
       "sent": 2,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 174,
+      "samples": 175,
       "mean": 37.62,
-      "cycle_mean": 37.85,
+      "cycle_mean": 37.82,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 81,
+      "tracked": 83,
       "promoted": 15,
       "pruned": 17
     },
@@ -100,16 +100,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 84.47,
+      "score": 84.14,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 21.97,
+        "recency": 21.64,
         "commercial": 16.5,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T10:28:16Z"
+      "last_seen_at": "2026-12-27T11:33:17Z"
     },
     {
       "source": "hf_model",
@@ -193,6 +193,58 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] joaquin alonso hernandez",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Sat, 26 Dec 2026 19:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 77.03,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 22.41,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T11:33:17Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] wnba",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Mon, 21 Dec 2026 03:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 76.42,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.92,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T11:33:17Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] año nuevo",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
@@ -206,16 +258,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 76.74,
+      "score": 76.4,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.48,
+        "recency": 22.15,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T10:28:16Z"
+      "last_seen_at": "2026-12-27T11:33:17Z"
     },
     {
       "source": "rss",
@@ -258,16 +310,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 74.11,
+      "score": 73.77,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 22.48,
+        "recency": 22.15,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T10:28:16Z"
+      "last_seen_at": "2026-12-27T11:33:17Z"
     },
     {
       "source": "rss",
@@ -284,42 +336,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 74.05,
+      "score": 73.72,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 22.43,
+        "recency": 22.1,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T10:28:16Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] joaquin alonso hernandez",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 200+.",
-      "published_at": "Sat, 26 Dec 2026 19:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 200,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 73.9,
-      "score_breakdown": {
-        "traction": 20.15,
-        "recency": 22.75,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T10:28:16Z"
+      "last_seen_at": "2026-12-27T11:33:17Z"
     },
     {
       "source": "rss",
@@ -336,16 +362,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 73.75,
+      "score": 73.42,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 22.12,
+        "recency": 21.79,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T10:28:16Z"
+      "last_seen_at": "2026-12-27T11:33:17Z"
     },
     {
       "source": "rss",
@@ -423,6 +449,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] liga",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Wed, 23 Dec 2026 19:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 70.85,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.1,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T11:33:17Z"
     },
     {
       "source": "rss",
@@ -528,6 +580,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] elizabeth hurley christmas photo",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 02:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 67.5,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.75,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T11:33:17Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] seahawks no 6 seed chances",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 1000+.",
@@ -554,132 +632,55 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] posiciones de fc barcelona contra real sociedad",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sat, 19 Dec 2026 14:20:00 -0800",
+      "title": "[Google Trends US] frank ocean",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 02:10:00 -0800",
       "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
+        "approx_traffic": 1000,
+        "geo": "US"
       },
       "tags": [
         "rss",
-        "google_trends_cr",
-        "cr"
+        "google_trends_us",
+        "us"
       ],
-      "score": 66.69,
+      "score": 67.28,
       "score_breakdown": {
-        "traction": 37.63,
-        "recency": 23.06,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-20T04:09:47Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] deportivo - real madrid",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 66.66,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 23.03,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T01:04:18Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
-      "url": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
-      "summary": "HN points=147, comments=32.",
-      "published_at": "2026-12-19T19:26:41Z",
-      "metrics": {
-        "points": 147,
-        "comments": 32
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 66.57,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 21.07,
-        "commercial": 5.5,
+        "traction": 26.25,
+        "recency": 24.52,
+        "commercial": 16.5,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T07:45:10Z"
+      "last_seen_at": "2026-12-27T11:33:17Z"
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] barcelona - real sociedad",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sat, 19 Dec 2026 11:10:00 -0800",
+      "title": "[Google Trends US] nvidia stocks",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 01:50:00 -0800",
       "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
+        "approx_traffic": 1000,
+        "geo": "US"
       },
       "tags": [
         "rss",
-        "google_trends_cr",
-        "cr"
+        "google_trends_us",
+        "us"
       ],
-      "score": 66.47,
+      "score": 67.16,
       "score_breakdown": {
-        "traction": 37.63,
-        "recency": 22.83,
-        "commercial": 0.0,
-        "local_boost": 6.0,
+        "traction": 26.25,
+        "recency": 24.41,
+        "commercial": 16.5,
+        "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-20T01:41:45Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] posiciones de deportivo la coruña contra real madrid",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 20 Dec 2026 14:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 66.4,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 22.77,
-        "commercial": 0.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-21T04:53:43Z"
+      "last_seen_at": "2026-12-27T11:33:17Z"
     }
   ]
 }
