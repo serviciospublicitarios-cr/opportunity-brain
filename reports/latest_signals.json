@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-27T16:29:03Z",
-    "finished_at": "2026-12-27T16:29:08Z",
+    "started_at": "2026-12-27T17:26:29Z",
+    "finished_at": "2026-12-27T17:26:35Z",
     "fetched_count": 171,
-    "new_count": 22,
+    "new_count": 18,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 0
+      "deferred": 1
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 180,
+      "samples": 181,
       "mean": 37.63,
-      "cycle_mean": 37.87,
+      "cycle_mean": 37.86,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 97,
-      "promoted": 17,
+      "tracked": 105,
+      "promoted": 18,
       "pruned": 17
     },
     "errors": []
@@ -232,16 +232,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 78.02,
+      "score": 77.7,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 23.76,
+        "recency": 23.45,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T16:29:08Z"
+      "last_seen_at": "2026-12-27T17:26:35Z"
     },
     {
       "source": "rss",
@@ -258,16 +258,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 77.57,
+      "score": 77.29,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 20.68,
+        "recency": 20.41,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T16:29:08Z"
+      "last_seen_at": "2026-12-27T17:26:35Z"
     },
     {
       "source": "rss",
@@ -323,6 +323,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] buccaneers vs falcons",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sun, 27 Dec 2026 09:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 76.4,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.9,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T17:26:35Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] musician",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 10000+.",
@@ -346,6 +372,58 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T13:41:53Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - nottingham forest",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sun, 27 Dec 2026 07:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 75.83,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 24.45,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T17:26:35Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] al-nassr - al wasl",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sun, 27 Dec 2026 07:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 75.66,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 24.28,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T17:26:35Z"
     },
     {
       "source": "rss",
@@ -401,55 +479,29 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] manchester united - nottingham forest",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 07:50:00 -0800",
+      "title": "[Google Trends US] cardinals vs saints",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 08:40:00 -0800",
       "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
+        "approx_traffic": 5000,
+        "geo": "US"
       },
       "tags": [
         "rss",
-        "google_trends_cr",
-        "cr"
+        "google_trends_us",
+        "us"
       ],
-      "score": 73.53,
+      "score": 73.6,
       "score_breakdown": {
-        "traction": 26.25,
-        "recency": 24.77,
+        "traction": 32.37,
+        "recency": 24.73,
         "commercial": 16.5,
-        "local_boost": 6.0,
+        "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T16:29:08Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] al-nassr - al wasl",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 07:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 73.36,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 24.6,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T16:29:08Z"
+      "last_seen_at": "2026-12-27T17:26:35Z"
     },
     {
       "source": "rss",
@@ -556,32 +608,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] unafut",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.31,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 20.68,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T16:29:08Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] ciclismo",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 500+.",
@@ -608,6 +634,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] unafut",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Wed, 23 Dec 2026 19:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 72.03,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 20.41,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T17:26:35Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] liga",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
@@ -631,58 +683,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T12:39:22Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] stabbing",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sun, 27 Dec 2026 04:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 70.22,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.83,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T12:39:22Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] coventry vs chelsea",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sun, 27 Dec 2026 05:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 70.2,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.82,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T13:41:53Z"
     }
   ]
 }

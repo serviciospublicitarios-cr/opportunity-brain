@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-27T16:29:08Z`
-- **Fetched:** 171 | **New:** 22 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-27T17:26:35Z`
+- **Fetched:** 171 | **New:** 18 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 17 promovidas · 17 podadas · 97 en seguimiento
+- **Alertas guardián:** enviadas 3 · diferidas 1 (fatiga)
+- **Evolución de keywords:** 18 promovidas · 17 podadas · 105 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -15,21 +15,21 @@
 | **79.0** | `rss` | [[Google Trends CR] huelga de hambre](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] man utd vs nottm forest](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] nfl football playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
-| **78.0** | `rss` | [[Google Trends CR] alonso hernández](https://trends.google.com/trending/rss?geo=CR) | `26/24/22/6/-0` | — |
-| **77.6** | `rss` | [[Google Trends CR] año nuevo](https://trends.google.com/trending/rss?geo=CR) | `29/21/22/6/-0` | — |
+| **77.7** | `rss` | [[Google Trends CR] alonso hernández](https://trends.google.com/trending/rss?geo=CR) | `26/23/22/6/-0` | — |
+| **77.3** | `rss` | [[Google Trends CR] año nuevo](https://trends.google.com/trending/rss?geo=CR) | `29/20/22/6/-0` | — |
 | **76.7** | `rss` | [[Google Trends CR] joaquin alonso hernandez](https://trends.google.com/trending/rss?geo=CR) | `24/22/25/6/-0` | — |
 | **76.4** | `rss` | [[Google Trends US] wnba](https://trends.google.com/trending/rss?geo=US) | `35/25/16/0/-0` | — |
+| **76.4** | `rss` | [[Google Trends US] buccaneers vs falcons](https://trends.google.com/trending/rss?geo=US) | `35/25/16/0/-0` | — |
 | **76.2** | `rss` | [[Google Trends US] musician](https://trends.google.com/trending/rss?geo=US) | `35/25/16/0/-0` | — |
+| **75.8** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `29/24/16/6/-0` | — |
+| **75.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `29/24/16/6/-0` | — |
 | **75.5** | `rss` | [[Google Trends CR] yurguin román](https://trends.google.com/trending/rss?geo=CR) | `26/21/22/6/-0` | — |
 | **73.7** | `rss` | [[Google Trends US] ind vs sl](https://trends.google.com/trending/rss?geo=US) | `32/25/16/0/-0` | — |
-| **73.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `26/25/16/6/-0` | — |
-| **73.4** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `26/25/16/6/-0` | — |
+| **73.6** | `rss` | [[Google Trends US] cardinals vs saints](https://trends.google.com/trending/rss?geo=US) | `32/25/16/0/-0` | — |
 | **73.3** | `rss` | [[Google Trends CR] juez](https://trends.google.com/trending/rss?geo=CR) | `24/22/22/6/-0` | — |
 | **72.8** | `hackernews` | [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) | `38/24/11/0/-0` | — |
 | **72.6** | `rss` | [[Google Trends CR] calendario escolar mep 2027](https://trends.google.com/trending/rss?geo=CR) | `38/25/0/10/-0` | — |
 | **72.6** | `rss` | [[Google Trends CR] presupuesto](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
-| **72.3** | `rss` | [[Google Trends CR] unafut](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
 | **72.3** | `rss` | [[Google Trends CR] ciclismo](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
+| **72.0** | `rss` | [[Google Trends CR] unafut](https://trends.google.com/trending/rss?geo=CR) | `24/20/22/6/-0` | — |
 | **70.5** | `rss` | [[Google Trends CR] liga](https://trends.google.com/trending/rss?geo=CR) | `26/22/16/6/-0` | — |
-| **70.2** | `rss` | [[Google Trends US] stabbing](https://trends.google.com/trending/rss?geo=US) | `29/25/16/0/-0` | — |
-| **70.2** | `rss` | [[Google Trends US] coventry vs chelsea](https://trends.google.com/trending/rss?geo=US) | `29/25/16/0/-0` | — |
