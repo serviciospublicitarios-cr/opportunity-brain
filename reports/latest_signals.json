@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-27T22:28:23Z",
-    "finished_at": "2026-12-27T22:28:28Z",
+    "started_at": "2026-12-27T23:26:23Z",
+    "finished_at": "2026-12-27T23:26:27Z",
     "fetched_count": 171,
-    "new_count": 17,
+    "new_count": 15,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 186,
+      "samples": 187,
       "mean": 37.64,
-      "cycle_mean": 38.2,
+      "cycle_mean": 38.12,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 135,
+      "tracked": 143,
       "promoted": 33,
       "pruned": 17
     },
@@ -100,16 +100,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 86.16,
+      "score": 85.86,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 22.8,
+        "recency": 22.49,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T22:28:28Z"
+      "last_seen_at": "2026-12-27T23:26:27Z"
     },
     {
       "source": "rss",
@@ -126,42 +126,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 86.01,
+      "score": 85.7,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 22.64,
+        "recency": 22.34,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T22:28:28Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] crystal palace - arsenal",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.49,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.6,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T22:28:28Z"
+      "last_seen_at": "2026-12-27T23:26:27Z"
     },
     {
       "source": "rss",
@@ -188,6 +162,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] crystal palace - arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.17,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.29,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T23:26:27Z"
     },
     {
       "source": "hf_model",
@@ -258,16 +258,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 80.97,
+      "score": 80.65,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 23.71,
+        "recency": 23.4,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T22:28:28Z"
+      "last_seen_at": "2026-12-27T23:26:27Z"
     },
     {
       "source": "rss",
@@ -388,16 +388,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 77.63,
+      "score": 77.33,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 23.01,
+        "recency": 22.7,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T22:28:28Z"
+      "last_seen_at": "2026-12-27T23:26:27Z"
     },
     {
       "source": "rss",
@@ -609,6 +609,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] hawks vs spurs",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 15:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 73.77,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 24.9,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T23:26:27Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] óscar ramírez",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -658,32 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T18:31:40Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] ind vs sl",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sat, 19 Dec 2026 00:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 73.74,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 24.87,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T13:41:53Z"
     }
   ]
 }
