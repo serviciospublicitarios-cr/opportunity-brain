@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-27T14:28:05Z",
-    "finished_at": "2026-12-27T14:28:10Z",
+    "started_at": "2026-12-27T15:27:02Z",
+    "finished_at": "2026-12-27T15:27:06Z",
     "fetched_count": 171,
-    "new_count": 23,
+    "new_count": 26,
     "alert_count": 1,
     "alerts_detail": {
       "sent": 1,
@@ -13,15 +13,15 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 178,
+      "samples": 179,
       "mean": 37.63,
-      "cycle_mean": 37.72,
+      "cycle_mean": 37.82,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 89,
-      "promoted": 15,
+      "tracked": 90,
+      "promoted": 17,
       "pruned": 17
     },
     "errors": []
@@ -193,6 +193,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] alonso hernández",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 04:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 78.36,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.11,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T15:27:06Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] año nuevo",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -206,16 +232,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 78.15,
+      "score": 77.87,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 21.27,
+        "recency": 20.98,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T14:28:10Z"
+      "last_seen_at": "2026-12-27T15:27:06Z"
     },
     {
       "source": "rss",
@@ -297,32 +323,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] alonso hernández",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Sun, 27 Dec 2026 04:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 76.06,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 24.44,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T14:28:10Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] yurguin román",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
@@ -375,6 +375,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] óscar ramírez",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 06:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 73.42,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.67,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T15:27:06Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] juez",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 500+.",
@@ -398,58 +424,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T10:28:16Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] unafut",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Wed, 23 Dec 2026 19:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.89,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 21.27,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T14:28:10Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] presupuesto",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Sat, 26 Dec 2026 18:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 72.84,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 21.22,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T14:28:10Z"
     },
     {
       "source": "hackernews",
@@ -504,6 +478,58 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] unafut",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Wed, 23 Dec 2026 19:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 72.6,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 20.98,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T15:27:06Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] presupuesto",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Sat, 26 Dec 2026 18:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 72.56,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 20.93,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T15:27:06Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] ciclismo",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 500+.",
@@ -517,16 +543,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 72.55,
+      "score": 72.27,
       "score_breakdown": {
         "traction": 23.62,
-        "recency": 20.93,
+        "recency": 20.64,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-27T14:28:10Z"
+      "last_seen_at": "2026-12-27T15:27:06Z"
     },
     {
       "source": "rss",
@@ -656,31 +682,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-19T11:25:18Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "summary": "HN points=70, comments=45. I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machin",
-      "published_at": "2026-12-23T08:57:45Z",
-      "metrics": {
-        "points": 70,
-        "comments": 45
-      },
-      "tags": [
-        "hackernews",
-        "show hn"
-      ],
-      "score": 69.4,
-      "score_breakdown": {
-        "traction": 39.51,
-        "recency": 24.4,
-        "commercial": 5.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-23T10:43:14Z"
     }
   ]
 }

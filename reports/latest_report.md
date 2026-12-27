@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-27T14:28:10Z`
-- **Fetched:** 171 | **New:** 23 | **Alerts:** 1
+- **Updated (UTC):** `2026-12-27T15:27:06Z`
+- **Fetched:** 171 | **New:** 26 | **Alerts:** 1
 - **Errors:** 0
 - **Alertas guardián:** enviadas 1 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 15 promovidas · 17 podadas · 89 en seguimiento
+- **Evolución de keywords:** 17 promovidas · 17 podadas · 90 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -14,22 +14,22 @@
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
 | **79.0** | `rss` | [[Google Trends CR] huelga de hambre](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] nfl football playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
-| **78.2** | `rss` | [[Google Trends CR] año nuevo](https://trends.google.com/trending/rss?geo=CR) | `29/21/22/6/-0` | — |
+| **78.4** | `rss` | [[Google Trends CR] alonso hernández](https://trends.google.com/trending/rss?geo=CR) | `26/24/22/6/-0` | — |
+| **77.9** | `rss` | [[Google Trends CR] año nuevo](https://trends.google.com/trending/rss?geo=CR) | `29/21/22/6/-0` | — |
 | **76.7** | `rss` | [[Google Trends CR] joaquin alonso hernandez](https://trends.google.com/trending/rss?geo=CR) | `24/22/25/6/-0` | — |
 | **76.4** | `rss` | [[Google Trends US] wnba](https://trends.google.com/trending/rss?geo=US) | `35/25/16/0/-0` | — |
 | **76.2** | `rss` | [[Google Trends US] musician](https://trends.google.com/trending/rss?geo=US) | `35/25/16/0/-0` | — |
-| **76.1** | `rss` | [[Google Trends CR] alonso hernández](https://trends.google.com/trending/rss?geo=CR) | `24/24/22/6/-0` | — |
 | **75.5** | `rss` | [[Google Trends CR] yurguin román](https://trends.google.com/trending/rss?geo=CR) | `26/21/22/6/-0` | — |
 | **73.7** | `rss` | [[Google Trends US] ind vs sl](https://trends.google.com/trending/rss?geo=US) | `32/25/16/0/-0` | — |
+| **73.4** | `rss` | [[Google Trends CR] óscar ramírez](https://trends.google.com/trending/rss?geo=CR) | `26/25/16/6/-0` | — |
 | **73.3** | `rss` | [[Google Trends CR] juez](https://trends.google.com/trending/rss?geo=CR) | `24/22/22/6/-0` | — |
-| **72.9** | `rss` | [[Google Trends CR] unafut](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
-| **72.8** | `rss` | [[Google Trends CR] presupuesto](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
 | **72.8** | `hackernews` | [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) | `38/24/11/0/-0` | — |
 | **72.6** | `rss` | [[Google Trends CR] calendario escolar mep 2027](https://trends.google.com/trending/rss?geo=CR) | `38/25/0/10/-0` | — |
-| **72.5** | `rss` | [[Google Trends CR] ciclismo](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
+| **72.6** | `rss` | [[Google Trends CR] unafut](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
+| **72.6** | `rss` | [[Google Trends CR] presupuesto](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
+| **72.3** | `rss` | [[Google Trends CR] ciclismo](https://trends.google.com/trending/rss?geo=CR) | `24/21/22/6/-0` | — |
 | **70.5** | `rss` | [[Google Trends CR] liga](https://trends.google.com/trending/rss?geo=CR) | `26/22/16/6/-0` | — |
 | **70.2** | `rss` | [[Google Trends US] stabbing](https://trends.google.com/trending/rss?geo=US) | `29/25/16/0/-0` | — |
 | **70.2** | `rss` | [[Google Trends US] coventry vs chelsea](https://trends.google.com/trending/rss?geo=US) | `29/25/16/0/-0` | — |
 | **70.2** | `rss` | [[Google Trends US] halle berry](https://trends.google.com/trending/rss?geo=US) | `29/25/16/0/-0` | — |
 | **69.4** | `hackernews` | [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) | `38/21/11/0/-0` | — |
-| **69.4** | `hackernews` | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) | `40/24/6/0/-0` | — |
