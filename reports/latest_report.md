@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-27T03:43:06Z`
-- **Fetched:** 171 | **New:** 16 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-27T04:43:14Z`
+- **Fetched:** 171 | **New:** 15 | **Alerts:** 1
 - **Errors:** 0
-- **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 0 promovidas · 17 podadas · 60 en seguimiento
+- **Alertas guardián:** enviadas 1 · diferidas 0 (fatiga)
+- **Evolución de keywords:** 0 promovidas · 17 podadas · 64 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -13,9 +13,9 @@
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
 | **72.8** | `hackernews` | [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) | `38/24/11/0/-0` | — |
 | **72.6** | `rss` | [[Google Trends CR] calendario escolar mep 2027](https://trends.google.com/trending/rss?geo=CR) | `38/25/0/10/-0` | — |
+| **69.8** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/24/0/6/-0` | — |
 | **69.4** | `hackernews` | [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930) | `38/21/11/0/-0` | — |
 | **69.4** | `hackernews` | [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) | `40/24/6/0/-0` | — |
-| **67.8** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `38/24/0/6/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] posiciones de fc barcelona contra real sociedad](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.7** | `rss` | [[Google Trends CR] deportivo - real madrid](https://trends.google.com/trending/rss?geo=CR) | `38/23/0/6/-0` | — |
 | **66.6** | `hackernews` | [License plate cameras appear to violate Pennsylvania law against surveillance](https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/) | `40/21/6/0/-0` | — |
@@ -30,6 +30,6 @@
 | **64.9** | `rss` | [[Google Trends US] nfl](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.9** | `rss` | [[Google Trends US] broncos nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] nick benedetto](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
+| **64.8** | `rss` | [[Google Trends US] washington nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] nfl games tonight](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
 | **64.8** | `rss` | [[Google Trends US] winter storm warning](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
-| **64.7** | `rss` | [[Google Trends US] kevin durant](https://trends.google.com/trending/rss?geo=US) | `40/25/0/0/-0` | — |
