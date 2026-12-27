@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-27T01:50:19Z",
-    "finished_at": "2026-12-27T01:50:24Z",
+    "started_at": "2026-12-27T02:41:45Z",
+    "finished_at": "2026-12-27T02:41:50Z",
     "fetched_count": 171,
-    "new_count": 15,
+    "new_count": 16,
     "alert_count": 0,
     "alerts_detail": {
       "sent": 0,
@@ -13,16 +13,16 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 165,
-      "mean": 37.66,
-      "cycle_mean": 36.64,
+      "samples": 166,
+      "mean": 37.65,
+      "cycle_mean": 36.14,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
       "tracked": 60,
       "promoted": 0,
-      "pruned": 16
+      "pruned": 17
     },
     "errors": []
   },
@@ -345,6 +345,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] cartaginés - lda",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Sat, 26 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 65.47,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.47,
+        "commercial": 0.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T02:41:50Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] posiciones de arsenal contra manchester united",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 10000+.",
@@ -654,32 +680,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-21T22:32:53Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] what time does walmart open today",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 200000+.",
-      "published_at": "Sat, 26 Dec 2026 02:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 200000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 64.62,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.62,
-        "commercial": 0.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-26T11:25:47Z"
     }
   ]
 }
