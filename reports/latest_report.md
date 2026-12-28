@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-28T21:31:58Z`
-- **Fetched:** 171 | **New:** 20 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-28T22:33:33Z`
+- **Fetched:** 171 | **New:** 23 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 4 (fatiga)
-- **Evolución de keywords:** 52 promovidas · 18 podadas · 236 en seguimiento
+- **Alertas guardián:** enviadas 3 · diferidas 7 (fatiga)
+- **Evolución de keywords:** 54 promovidas · 18 podadas · 250 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -29,7 +29,7 @@
 | **79.0** | `rss` | [[Google Trends CR] huelga de hambre](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] jakobi meyers](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] man utd vs nottm forest](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
+| **78.8** | `rss` | [[Google Trends US] julian quiñones](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] nfl football playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.3** | `rss` | [[Google Trends CR] ataque a cuba](https://trends.google.com/trending/rss?geo=CR) | `24/24/25/6/-0` | — |
-| **78.1** | `rss` | [[Google Trends CR] juan gabriel calderón](https://trends.google.com/trending/rss?geo=CR) | `26/21/25/6/-0` | — |
-| **77.3** | `rss` | [[Google Trends CR] año nuevo](https://trends.google.com/trending/rss?geo=CR) | `29/20/22/6/-0` | — |
+| **78.2** | `rss` | [[Google Trends CR] presidente de cuba](https://trends.google.com/trending/rss?geo=CR) | `24/24/25/6/-0` | — |
