@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-28T04:59:16Z",
-    "finished_at": "2026-12-28T04:59:21Z",
+    "started_at": "2026-12-28T05:58:53Z",
+    "finished_at": "2026-12-28T05:58:58Z",
     "fetched_count": 171,
-    "new_count": 16,
+    "new_count": 12,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 7
+      "deferred": 6
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 192,
+      "samples": 193,
       "mean": 37.64,
-      "cycle_mean": 37.8,
+      "cycle_mean": 37.84,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 178,
-      "promoted": 38,
+      "tracked": 180,
+      "promoted": 39,
       "pruned": 18
     },
     "errors": []
@@ -297,6 +297,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] nfl standings cowboys",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Sun, 20 Dec 2026 16:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 81.1,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.6,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T05:58:58Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] juan gabriel calderón",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
@@ -310,16 +336,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 79.84,
+      "score": 79.53,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.58,
+        "recency": 22.27,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T04:59:21Z"
+      "last_seen_at": "2026-12-28T05:58:58Z"
     },
     {
       "source": "rss",
@@ -427,32 +453,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] posiciones de manchester united contra nottingham forest",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 78.91,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 21.66,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T04:59:21Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] gordo navideño",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -528,6 +528,58 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T07:47:39Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de manchester united contra nottingham forest",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 78.62,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 21.36,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T05:58:58Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] premio de consolación",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 18:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 78.58,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 23.71,
+        "commercial": 16.5,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T05:58:58Z"
     },
     {
       "source": "rss",
@@ -632,58 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T21:27:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] wnba",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Mon, 21 Dec 2026 03:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 76.42,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.92,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T11:33:17Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] buccaneers vs falcons",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 27 Dec 2026 09:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 76.4,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.9,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T17:26:35Z"
     }
   ]
 }
