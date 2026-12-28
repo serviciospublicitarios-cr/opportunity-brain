@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-28T18:40:43Z`
-- **Fetched:** 171 | **New:** 23 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-28T19:42:09Z`
+- **Fetched:** 171 | **New:** 19 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 1 (fatiga)
-- **Evolución de keywords:** 44 promovidas · 18 podadas · 217 en seguimiento
+- **Alertas guardián:** enviadas 3 · diferidas 4 (fatiga)
+- **Evolución de keywords:** 47 promovidas · 18 podadas · 224 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -17,8 +17,8 @@
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
 | **81.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `32/22/22/6/-0` | — |
-| **81.8** | `rss` | [[Google Trends CR] cuba](https://trends.google.com/trending/rss?geo=CR) | `32/21/22/6/-0` | — |
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
+| **81.5** | `rss` | [[Google Trends CR] cuba](https://trends.google.com/trending/rss?geo=CR) | `32/21/22/6/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] patriots playoff chances](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.3** | `rss` | [[Google Trends US] raiders nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.1** | `rss` | [[Google Trends US] nfl standings cowboys](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |

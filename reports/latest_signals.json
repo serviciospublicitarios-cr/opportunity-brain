@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-28T18:40:38Z",
-    "finished_at": "2026-12-28T18:40:43Z",
+    "started_at": "2026-12-28T19:42:04Z",
+    "finished_at": "2026-12-28T19:42:09Z",
     "fetched_count": 171,
-    "new_count": 23,
+    "new_count": 19,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 1
+      "deferred": 4
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 205,
+      "samples": 206,
       "mean": 37.61,
       "cycle_mean": 37.06,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 217,
-      "promoted": 44,
+      "tracked": 224,
+      "promoted": 47,
       "pruned": 18
     },
     "errors": []
@@ -268,32 +268,6 @@
       "last_seen_at": "2026-12-28T12:48:57Z"
     },
     {
-      "source": "rss",
-      "title": "[Google Trends CR] cuba",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sat, 26 Dec 2026 02:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 81.77,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 21.4,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T18:40:43Z"
-    },
-    {
       "source": "hf_model",
       "title": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
@@ -320,6 +294,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cuba",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sat, 26 Dec 2026 02:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 81.47,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 21.1,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T19:42:09Z"
     },
     {
       "source": "rss",
