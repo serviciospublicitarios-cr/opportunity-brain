@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-28T08:55:36Z`
-- **Fetched:** 171 | **New:** 24 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-28T09:52:48Z`
+- **Fetched:** 171 | **New:** 7 | **Alerts:** 1
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 39 promovidas · 18 podadas · 180 en seguimiento
+- **Alertas guardián:** enviadas 1 · diferidas 0 (fatiga)
+- **Evolución de keywords:** 39 promovidas · 18 podadas · 181 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -26,9 +26,9 @@
 | **79.0** | `rss` | [[Google Trends US] jakobi meyers](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] man utd vs nottm forest](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] nfl football playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
-| **78.6** | `rss` | [[Google Trends CR] juan gabriel calderón](https://trends.google.com/trending/rss?geo=CR) | `26/21/25/6/-0` | — |
-| **78.6** | `rss` | [[Google Trends CR] premio de consolación](https://trends.google.com/trending/rss?geo=CR) | `32/24/16/6/-0` | — |
+| **78.3** | `rss` | [[Google Trends CR] juan gabriel calderón](https://trends.google.com/trending/rss?geo=CR) | `26/21/25/6/-0` | — |
 | **78.2** | `rss` | [[Google Trends CR] posiciones de manchester united contra nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `26/21/25/6/-0` | — |
+| **77.3** | `rss` | [[Google Trends CR] premio de consolación](https://trends.google.com/trending/rss?geo=CR) | `32/22/16/6/-0` | — |
 | **77.3** | `rss` | [[Google Trends CR] año nuevo](https://trends.google.com/trending/rss?geo=CR) | `29/20/22/6/-0` | — |
 | **76.7** | `rss` | [[Google Trends CR] joaquin alonso hernandez](https://trends.google.com/trending/rss?geo=CR) | `24/22/25/6/-0` | — |
 | **76.5** | `rss` | [[Google Trends CR] posiciones de coventry city contra chelsea](https://trends.google.com/trending/rss?geo=CR) | `24/22/25/6/-0` | — |
