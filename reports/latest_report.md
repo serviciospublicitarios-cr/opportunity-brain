@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-28T11:42:03Z`
-- **Fetched:** 171 | **New:** 18 | **Alerts:** 0
+- **Updated (UTC):** `2026-12-28T12:48:57Z`
+- **Fetched:** 171 | **New:** 26 | **Alerts:** 2
 - **Errors:** 0
-- **Alertas guardián:** enviadas 0 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 40 promovidas · 18 podadas · 181 en seguimiento
+- **Alertas guardián:** enviadas 2 · diferidas 0 (fatiga)
+- **Evolución de keywords:** 40 promovidas · 18 podadas · 186 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -15,7 +15,7 @@
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
-| **82.2** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `32/22/22/6/-0` | — |
+| **81.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `32/22/22/6/-0` | — |
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] patriots playoff chances](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.3** | `rss` | [[Google Trends US] raiders nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
@@ -27,9 +27,9 @@
 | **78.8** | `rss` | [[Google Trends US] man utd vs nottm forest](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.8** | `rss` | [[Google Trends US] nfl football playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.1** | `rss` | [[Google Trends CR] juan gabriel calderón](https://trends.google.com/trending/rss?geo=CR) | `26/21/25/6/-0` | — |
+| **77.5** | `rss` | [[Google Trends CR] cuba](https://trends.google.com/trending/rss?geo=CR) | `26/23/22/6/-0` | — |
 | **77.3** | `rss` | [[Google Trends CR] premio de consolación](https://trends.google.com/trending/rss?geo=CR) | `32/22/16/6/-0` | — |
 | **77.3** | `rss` | [[Google Trends CR] año nuevo](https://trends.google.com/trending/rss?geo=CR) | `29/20/22/6/-0` | — |
 | **77.0** | `rss` | [[Google Trends CR] posiciones de manchester united contra nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `26/20/25/6/-0` | — |
 | **76.7** | `rss` | [[Google Trends CR] joaquin alonso hernandez](https://trends.google.com/trending/rss?geo=CR) | `24/22/25/6/-0` | — |
 | **76.5** | `rss` | [[Google Trends CR] posiciones de coventry city contra chelsea](https://trends.google.com/trending/rss?geo=CR) | `24/22/25/6/-0` | — |
-| **76.4** | `rss` | [[Google Trends CR] alonso hernández](https://trends.google.com/trending/rss?geo=CR) | `26/22/22/6/-0` | — |
