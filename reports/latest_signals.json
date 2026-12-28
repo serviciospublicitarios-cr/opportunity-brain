@@ -1,21 +1,21 @@
 {
   "run": {
-    "started_at": "2026-12-28T09:52:43Z",
-    "finished_at": "2026-12-28T09:52:48Z",
+    "started_at": "2026-12-28T10:46:56Z",
+    "finished_at": "2026-12-28T10:47:01Z",
     "fetched_count": 171,
-    "new_count": 7,
-    "alert_count": 1,
+    "new_count": 13,
+    "alert_count": 0,
     "alerts_detail": {
-      "sent": 1,
+      "sent": 0,
       "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 196,
-      "mean": 37.64,
-      "cycle_mean": 36.85,
+      "samples": 197,
+      "mean": 37.63,
+      "cycle_mean": 36.61,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -230,16 +230,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 83.07,
+      "score": 82.49,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 22.71,
+        "recency": 22.13,
         "commercial": 22.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T08:55:36Z"
+      "last_seen_at": "2026-12-28T10:47:01Z"
     },
     {
       "source": "hf_model",
@@ -505,32 +505,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] juan gabriel calderón",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 13:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 78.35,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 21.1,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T09:52:48Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] posiciones de manchester united contra nottingham forest",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
@@ -554,6 +528,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T07:21:29Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] juan gabriel calderón",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 13:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 78.09,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 20.84,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T10:47:01Z"
     },
     {
       "source": "rss",
