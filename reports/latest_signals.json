@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-28T20:32:58Z",
-    "finished_at": "2026-12-28T20:33:04Z",
+    "started_at": "2026-12-28T21:31:45Z",
+    "finished_at": "2026-12-28T21:31:58Z",
     "fetched_count": 171,
-    "new_count": 24,
+    "new_count": 20,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
@@ -13,15 +13,15 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 207,
+      "samples": 208,
       "mean": 37.6,
-      "cycle_mean": 37.13,
+      "cycle_mean": 37.75,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 231,
-      "promoted": 48,
+      "tracked": 236,
+      "promoted": 52,
       "pruned": 18
     },
     "errors": []
@@ -256,16 +256,16 @@
         "google_trends_us",
         "us"
       ],
-      "score": 82.29,
+      "score": 81.95,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 24.92,
+        "recency": 24.59,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T20:33:04Z"
+      "last_seen_at": "2026-12-28T21:31:58Z"
     },
     {
       "source": "rss",
@@ -375,32 +375,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] cuba",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sat, 26 Dec 2026 02:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 81.22,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 20.86,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T20:33:04Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] nfl standings cowboys",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -424,6 +398,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T05:58:58Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cuba",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sat, 26 Dec 2026 02:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 80.94,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 20.57,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T21:31:58Z"
     },
     {
       "source": "rss",
