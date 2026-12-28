@@ -1,21 +1,21 @@
 {
   "run": {
-    "started_at": "2026-12-28T05:58:53Z",
-    "finished_at": "2026-12-28T05:58:58Z",
+    "started_at": "2026-12-28T07:21:24Z",
+    "finished_at": "2026-12-28T07:21:29Z",
     "fetched_count": 171,
-    "new_count": 12,
+    "new_count": 14,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 6
+      "deferred": 3
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 193,
+      "samples": 194,
       "mean": 37.64,
-      "cycle_mean": 37.84,
+      "cycle_mean": 37.52,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -191,6 +191,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] gordo navideño",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 20 Dec 2026 16:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.57,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 23.21,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T07:21:29Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] cartaginés - lda",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 50000+.",
@@ -336,16 +362,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 79.53,
+      "score": 79.1,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.27,
+        "recency": 21.85,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T05:58:58Z"
+      "last_seen_at": "2026-12-28T07:21:29Z"
     },
     {
       "source": "rss",
@@ -453,32 +479,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] gordo navideño",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 20 Dec 2026 16:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 78.85,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 23.98,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T04:59:21Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] man utd vs nottm forest",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -531,32 +531,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] posiciones de manchester united contra nottingham forest",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 78.62,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 21.36,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T05:58:58Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] premio de consolación",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -580,6 +554,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T05:58:58Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de manchester united contra nottingham forest",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 78.21,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 20.96,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T07:21:29Z"
     },
     {
       "source": "rss",
