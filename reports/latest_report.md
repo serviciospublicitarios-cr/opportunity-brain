@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-28T02:51:14Z`
-- **Fetched:** 171 | **New:** 12 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-28T03:51:29Z`
+- **Fetched:** 171 | **New:** 19 | **Alerts:** 3
 - **Errors:** 0
 - **Alertas guardián:** enviadas 3 · diferidas 8 (fatiga)
-- **Evolución de keywords:** 36 promovidas · 18 podadas · 168 en seguimiento
+- **Evolución de keywords:** 36 promovidas · 18 podadas · 174 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -12,14 +12,14 @@
 | **90.0** | `hackernews` | [Show HN: Local-first privacy firewall for AI agents reading email and calendar](https://news.ycombinator.com/item?id=999999) | `40/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
-| **85.6** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
+| **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] patriots playoff chances](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.3** | `rss` | [[Google Trends US] raiders nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
-| **80.5** | `rss` | [[Google Trends CR] juan gabriel calderón](https://trends.google.com/trending/rss?geo=CR) | `26/23/25/6/-0` | — |
-| **79.6** | `rss` | [[Google Trends CR] posiciones de manchester united contra nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
+| **80.2** | `rss` | [[Google Trends CR] juan gabriel calderón](https://trends.google.com/trending/rss?geo=CR) | `26/23/25/6/-0` | — |
+| **79.3** | `rss` | [[Google Trends CR] posiciones de manchester united contra nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] afc playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] titans nfl standings](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **79.0** | `rss` | [[Google Trends CR] huelga de hambre](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |

@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-28T02:51:08Z",
-    "finished_at": "2026-12-28T02:51:14Z",
+    "started_at": "2026-12-28T03:51:24Z",
+    "finished_at": "2026-12-28T03:51:29Z",
     "fetched_count": 171,
-    "new_count": 12,
+    "new_count": 19,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
@@ -13,14 +13,14 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 190,
+      "samples": 191,
       "mean": 37.64,
-      "cycle_mean": 37.56,
+      "cycle_mean": 37.33,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 168,
+      "tracked": 174,
       "promoted": 36,
       "pruned": 18
     },
@@ -139,32 +139,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] crystal palace - arsenal",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 85.58,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 22.21,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T02:51:14Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] manchester united - nottingham forest",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -188,6 +162,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] crystal palace - arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 85.27,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 21.9,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T03:51:29Z"
     },
     {
       "source": "rss",
@@ -310,16 +310,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 80.52,
+      "score": 80.19,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 23.26,
+        "recency": 22.94,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T02:51:14Z"
+      "last_seen_at": "2026-12-28T03:51:29Z"
     },
     {
       "source": "rss",
@@ -336,16 +336,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 79.57,
+      "score": 79.26,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.31,
+        "recency": 22.0,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T02:51:14Z"
+      "last_seen_at": "2026-12-28T03:51:29Z"
     },
     {
       "source": "rss",
