@@ -1,21 +1,21 @@
 {
   "run": {
-    "started_at": "2026-12-28T07:21:24Z",
-    "finished_at": "2026-12-28T07:21:29Z",
+    "started_at": "2026-12-28T08:55:31Z",
+    "finished_at": "2026-12-28T08:55:36Z",
     "fetched_count": 171,
-    "new_count": 14,
+    "new_count": 24,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 3
+      "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 194,
+      "samples": 195,
       "mean": 37.64,
-      "cycle_mean": 37.52,
+      "cycle_mean": 36.92,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -191,32 +191,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] gordo navideño",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 20 Dec 2026 16:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.57,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 23.21,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T07:21:29Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] cartaginés - lda",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 50000+.",
@@ -240,6 +214,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] gordo navideño",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 20 Dec 2026 16:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.07,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 22.71,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T08:55:36Z"
     },
     {
       "source": "hf_model",
@@ -346,32 +346,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T05:58:58Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] juan gabriel calderón",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sun, 27 Dec 2026 13:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 79.1,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 21.85,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T07:21:29Z"
     },
     {
       "source": "rss",
@@ -528,6 +502,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T07:47:39Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] juan gabriel calderón",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 13:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 78.63,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 21.38,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T08:55:36Z"
     },
     {
       "source": "rss",
