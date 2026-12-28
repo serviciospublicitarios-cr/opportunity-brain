@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-28T12:48:50Z",
-    "finished_at": "2026-12-28T12:48:57Z",
+    "started_at": "2026-12-28T13:57:22Z",
+    "finished_at": "2026-12-28T13:57:28Z",
     "fetched_count": 171,
-    "new_count": 26,
-    "alert_count": 2,
+    "new_count": 28,
+    "alert_count": 1,
     "alerts_detail": {
-      "sent": 2,
+      "sent": 1,
       "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 199,
+      "samples": 200,
       "mean": 37.62,
-      "cycle_mean": 37.11,
+      "cycle_mean": 36.89,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 186,
-      "promoted": 40,
+      "tracked": 188,
+      "promoted": 42,
       "pruned": 18
     },
     "errors": []
@@ -349,6 +349,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] cuba",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Sat, 26 Dec 2026 02:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 79.74,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 22.86,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T13:57:28Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] afc playoff picture",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -531,58 +557,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] cuba",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sat, 26 Dec 2026 02:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 77.47,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 23.22,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T12:48:57Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] premio de consolación",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 27 Dec 2026 18:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 77.33,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 22.46,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T09:52:48Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] año nuevo",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -684,6 +658,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T01:59:21Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] alonso hernández",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 04:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 76.43,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.18,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T21:27:33Z"
     }
   ]
 }
