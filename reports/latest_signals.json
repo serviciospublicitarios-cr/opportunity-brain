@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-28T00:45:25Z",
-    "finished_at": "2026-12-28T00:45:38Z",
+    "started_at": "2026-12-28T01:59:16Z",
+    "finished_at": "2026-12-28T01:59:21Z",
     "fetched_count": 171,
-    "new_count": 20,
+    "new_count": 19,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
@@ -13,15 +13,15 @@
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 188,
-      "mean": 37.65,
-      "cycle_mean": 38.11,
+      "samples": 189,
+      "mean": 37.64,
+      "cycle_mean": 37.42,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 156,
-      "promoted": 33,
+      "tracked": 161,
+      "promoted": 36,
       "pruned": 18
     },
     "errors": []
@@ -113,6 +113,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] crystal palace - arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 85.84,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 22.48,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T01:59:21Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -188,32 +214,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] crystal palace - arsenal",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.17,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.29,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T23:26:27Z"
     },
     {
       "source": "hf_model",
@@ -310,16 +310,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 80.22,
+      "score": 79.84,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.97,
+        "recency": 22.58,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T00:45:38Z"
+      "last_seen_at": "2026-12-28T01:59:21Z"
     },
     {
       "source": "rss",
@@ -401,6 +401,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] jakobi meyers",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Sun, 27 Dec 2026 17:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 78.96,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.83,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T01:59:21Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] man utd vs nottm forest",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -479,32 +505,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] posiciones de coventry city contra chelsea",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Sun, 27 Dec 2026 08:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 76.91,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 22.29,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T00:45:38Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] joaquin alonso hernandez",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 500+.",
@@ -528,6 +528,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T12:39:22Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de coventry city contra chelsea",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 500+.",
+      "published_at": "Sun, 27 Dec 2026 08:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 500,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 76.54,
+      "score_breakdown": {
+        "traction": 23.62,
+        "recency": 21.91,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T01:59:21Z"
     },
     {
       "source": "rss",
@@ -658,32 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T22:28:28Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] musician",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Thu, 24 Dec 2026 07:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 76.2,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.7,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T13:41:53Z"
     }
   ]
 }
