@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-28T01:59:16Z",
-    "finished_at": "2026-12-28T01:59:21Z",
+    "started_at": "2026-12-28T02:51:08Z",
+    "finished_at": "2026-12-28T02:51:14Z",
     "fetched_count": 171,
-    "new_count": 19,
+    "new_count": 12,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 7
+      "deferred": 8
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 189,
+      "samples": 190,
       "mean": 37.64,
-      "cycle_mean": 37.42,
+      "cycle_mean": 37.56,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 161,
+      "tracked": 168,
       "promoted": 36,
       "pruned": 18
     },
@@ -113,32 +113,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] crystal palace - arsenal",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 85.84,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 22.48,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T01:59:21Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -162,6 +136,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T23:26:27Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] crystal palace - arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Sun, 27 Dec 2026 10:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 85.58,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 22.21,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T02:51:14Z"
     },
     {
       "source": "rss",
@@ -297,6 +297,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] juan gabriel calderón",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Sun, 27 Dec 2026 13:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 80.52,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 23.26,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-28T02:51:14Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] posiciones de manchester united contra nottingham forest",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 1000+.",
@@ -310,16 +336,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 79.84,
+      "score": 79.57,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.58,
+        "recency": 22.31,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-28T01:59:21Z"
+      "last_seen_at": "2026-12-28T02:51:14Z"
     },
     {
       "source": "rss",
@@ -658,32 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] nets vs knicks",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Sun, 27 Dec 2026 14:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 76.34,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.84,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T22:28:28Z"
     }
   ]
 }
