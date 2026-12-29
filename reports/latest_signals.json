@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T19:44:17Z",
-    "finished_at": "2026-12-29T19:44:23Z",
+    "started_at": "2026-12-29T20:37:14Z",
+    "finished_at": "2026-12-29T20:37:21Z",
     "fetched_count": 171,
-    "new_count": 32,
-    "alert_count": 3,
+    "new_count": 20,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 2
+      "sent": 4,
+      "deferred": 3
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 4,
-      "mean": 48.16,
-      "cycle_mean": 50.5,
+      "samples": 5,
+      "mean": 48.68,
+      "cycle_mean": 50.74,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 454,
-      "promoted": 199,
+      "tracked": 465,
+      "promoted": 218,
       "pruned": 19
     },
     "errors": []
@@ -183,27 +183,27 @@
         "desktop-app",
         "electron"
       ],
-      "score": 86.77,
+      "score": 86.51,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 21.77,
+        "recency": 21.51,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T19:44:23Z"
+      "last_seen_at": "2026-12-29T20:37:21Z"
     },
     {
       "source": "github",
-      "title": "R44VC0RP/bleed (159 stars)",
+      "title": "R44VC0RP/bleed (169 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 159,
+        "stars": 169,
         "forks": 8,
-        "open_issues": 0
+        "open_issues": 7
       },
       "tags": [
         "github",
@@ -215,16 +215,16 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 86.29,
+      "score": 86.37,
       "score_breakdown": {
-        "traction": 37.95,
-        "recency": 23.34,
+        "traction": 38.31,
+        "recency": 23.06,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T19:44:23Z"
+      "last_seen_at": "2026-12-29T20:37:21Z"
     },
     {
       "source": "rss",
@@ -433,6 +433,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T12:48:57Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] everton - manchester city",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Tue, 29 Dec 2026 11:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 81.87,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.61,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T20:37:21Z"
     },
     {
       "source": "hf_model",
@@ -669,32 +695,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T11:40:26Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] asociación deportiva san carlos",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Mon, 28 Dec 2026 16:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 79.3,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 19.41,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T18:43:23Z"
     }
   ]
 }
