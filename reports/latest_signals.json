@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T05:46:11Z",
-    "finished_at": "2026-12-29T05:46:16Z",
+    "started_at": "2026-12-29T07:07:54Z",
+    "finished_at": "2026-12-29T07:08:03Z",
     "fetched_count": 171,
-    "new_count": 36,
+    "new_count": 21,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 9
+      "deferred": 7
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 213,
-      "mean": 37.61,
-      "cycle_mean": 38.9,
+      "samples": 214,
+      "mean": 37.62,
+      "cycle_mean": 38.67,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 275,
-      "promoted": 59,
+      "tracked": 276,
+      "promoted": 69,
       "pruned": 18
     },
     "errors": []
@@ -346,32 +346,6 @@
       "last_seen_at": "2026-12-28T12:48:57Z"
     },
     {
-      "source": "rss",
-      "title": "[Google Trends CR] rolando fonseca",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 81.76,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 21.88,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T05:46:16Z"
-    },
-    {
       "source": "hf_model",
       "title": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
@@ -424,6 +398,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T20:26:52Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] rolando fonseca",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 81.35,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 21.47,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T07:08:03Z"
     },
     {
       "source": "rss",
