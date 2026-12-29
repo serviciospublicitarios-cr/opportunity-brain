@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T17:38:32Z",
-    "finished_at": "2026-12-29T17:38:38Z",
+    "started_at": "2026-12-29T18:43:00Z",
+    "finished_at": "2026-12-29T18:43:23Z",
     "fetched_count": 171,
-    "new_count": 21,
-    "alert_count": 2,
+    "new_count": 25,
+    "alert_count": 5,
     "alerts_detail": {
-      "sent": 2,
-      "deferred": 0
+      "sent": 5,
+      "deferred": 3
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 2,
-      "mean": 45.74,
-      "cycle_mean": 45.48,
+      "samples": 3,
+      "mean": 47.38,
+      "cycle_mean": 50.65,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 418,
-      "promoted": 175,
+      "tracked": 453,
+      "promoted": 197,
       "pruned": 19
     },
     "errors": []
@@ -86,36 +86,29 @@
       "last_seen_at": "2026-12-18T20:33:18Z"
     },
     {
-      "source": "github",
-      "title": "andrew-babo/gflow4ai (2057 stars)",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "published_at": "2026-12-29T09:47:29Z",
+      "source": "hackernews",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "summary": "HN points=151, comments=62. Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in",
+      "published_at": "2026-12-29T14:34:56Z",
       "metrics": {
-        "stars": 2057,
-        "forks": 39,
-        "open_issues": 0
+        "points": 151,
+        "comments": 62
       },
       "tags": [
-        "github",
-        "typescript",
-        "ai-agents",
-        "chatgpt",
-        "claude",
-        "cursor",
-        "desktop-app",
-        "electron"
+        "hackernews",
+        "mcp"
       ],
-      "score": 87.42,
+      "score": 88.6,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 22.42,
+        "recency": 23.6,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T17:38:38Z"
+      "last_seen_at": "2026-12-29T18:43:23Z"
     },
     {
       "source": "rss",
@@ -168,6 +161,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
+    },
+    {
+      "source": "github",
+      "title": "andrew-babo/gflow4ai (2061 stars)",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "published_at": "2026-12-29T09:47:29Z",
+      "metrics": {
+        "stars": 2061,
+        "forks": 40,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "typescript",
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron"
+      ],
+      "score": 87.08,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 22.08,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T18:43:23Z"
     },
     {
       "source": "rss",
@@ -248,6 +273,38 @@
       "last_seen_at": "2026-12-29T03:56:16Z"
     },
     {
+      "source": "github",
+      "title": "R44VC0RP/bleed (135 stars)",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "published_at": "2026-12-29T14:47:44Z",
+      "metrics": {
+        "stars": 135,
+        "forks": 4,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "javascript",
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor"
+      ],
+      "score": 85.37,
+      "score_breakdown": {
+        "traction": 36.7,
+        "recency": 23.67,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] crystal palace - arsenal",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -272,38 +329,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T03:51:29Z"
-    },
-    {
-      "source": "github",
-      "title": "R44VC0RP/bleed (113 stars)",
-      "url": "https://github.com/R44VC0RP/bleed",
-      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "published_at": "2026-12-29T14:47:44Z",
-      "metrics": {
-        "stars": 113,
-        "forks": 3,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor"
-      ],
-      "score": 84.55,
-      "score_breakdown": {
-        "traction": 35.51,
-        "recency": 24.03,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T17:38:38Z"
     },
     {
       "source": "rss",
@@ -465,6 +490,58 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] anthony davis",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 81.37,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.87,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] draymond green",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Tue, 29 Dec 2026 10:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 81.37,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.87,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] raiders nfl standings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -608,94 +685,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 79.59,
+      "score": 79.3,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 19.7,
+        "recency": 19.41,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T17:38:38Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] afc playoff picture",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Mon, 21 Dec 2026 20:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 79.03,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.9,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T21:27:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] titans nfl standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 27 Dec 2026 16:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.99,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.85,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T00:45:38Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] huelga de hambre",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Sat, 26 Dec 2026 16:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 78.97,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 21.72,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T10:28:16Z"
+      "last_seen_at": "2026-12-29T18:43:23Z"
     }
   ]
 }
