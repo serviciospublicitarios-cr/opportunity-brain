@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T01:11:18Z",
-    "finished_at": "2026-12-29T01:11:36Z",
+    "started_at": "2026-12-29T03:56:12Z",
+    "finished_at": "2026-12-29T03:56:16Z",
     "fetched_count": 171,
-    "new_count": 31,
+    "new_count": 33,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 5
+      "deferred": 8
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 211,
+      "samples": 212,
       "mean": 37.61,
-      "cycle_mean": 37.83,
+      "cycle_mean": 38.11,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 256,
-      "promoted": 58,
+      "tracked": 273,
+      "promoted": 59,
       "pruned": 18
     },
     "errors": []
@@ -113,32 +113,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] washington ortega",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Tue, 22 Dec 2026 19:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 86.25,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 22.89,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T01:11:36Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -188,6 +162,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] washington ortega",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Tue, 22 Dec 2026 19:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 85.4,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 22.03,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T03:56:16Z"
     },
     {
       "source": "rss",
@@ -479,6 +479,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] rolando fonseca",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 79.7,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.44,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T03:56:16Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] afc playoff picture",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -583,6 +609,58 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] cedrick wilson jr.",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 78.87,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.73,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T03:56:16Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] why is teslaa inactive",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 78.87,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.73,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T03:56:16Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends US] man utd vs nottm forest",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -606,84 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T16:29:08Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] julian quiñones",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Mon, 28 Dec 2026 13:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.83,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.69,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T22:33:33Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] nfl football playoff picture",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sat, 26 Dec 2026 22:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.8,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.67,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T07:47:39Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] ataque a cuba",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 500+.",
-      "published_at": "Mon, 28 Dec 2026 05:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 500,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 78.32,
-      "score_breakdown": {
-        "traction": 23.62,
-        "recency": 23.7,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T17:40:37Z"
     }
   ]
 }
