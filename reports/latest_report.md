@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-29T07:08:03Z`
-- **Fetched:** 171 | **New:** 21 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-29T08:49:24Z`
+- **Fetched:** 171 | **New:** 20 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 7 (fatiga)
-- **Evolución de keywords:** 69 promovidas · 18 podadas · 276 en seguimiento
+- **Alertas guardián:** enviadas 3 · diferidas 4 (fatiga)
+- **Evolución de keywords:** 70 promovidas · 18 podadas · 276 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -22,14 +22,14 @@
 | **81.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `32/22/22/6/-0` | — |
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] patriots playoff chances](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
-| **81.3** | `rss` | [[Google Trends CR] rolando fonseca](https://trends.google.com/trending/rss?geo=CR) | `29/21/25/6/-0` | — |
 | **81.3** | `rss` | [[Google Trends US] raiders nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.1** | `rss` | [[Google Trends US] nfl standings cowboys](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **80.9** | `rss` | [[Google Trends CR] cuba](https://trends.google.com/trending/rss?geo=CR) | `32/21/22/6/-0` | — |
+| **80.9** | `rss` | [[Google Trends CR] rolando fonseca](https://trends.google.com/trending/rss?geo=CR) | `29/21/25/6/-0` | — |
 | **80.2** | `rss` | [[Google Trends CR] premio de consolación](https://trends.google.com/trending/rss?geo=CR) | `32/20/22/6/-0` | — |
+| **79.5** | `rss` | [[Google Trends CR] asociación deportiva san carlos](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] afc playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] titans nfl standings](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **79.0** | `rss` | [[Google Trends CR] huelga de hambre](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] jakobi meyers](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **78.9** | `rss` | [[Google Trends US] cedrick wilson jr.](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
-| **78.9** | `rss` | [[Google Trends US] why is teslaa inactive](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |

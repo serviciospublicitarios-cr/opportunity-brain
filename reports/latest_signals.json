@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T07:07:54Z",
-    "finished_at": "2026-12-29T07:08:03Z",
+    "started_at": "2026-12-29T08:49:20Z",
+    "finished_at": "2026-12-29T08:49:24Z",
     "fetched_count": 171,
-    "new_count": 21,
+    "new_count": 20,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 7
+      "deferred": 4
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 214,
+      "samples": 215,
       "mean": 37.62,
-      "cycle_mean": 38.67,
+      "cycle_mean": 38.68,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
       "tracked": 276,
-      "promoted": 69,
+      "promoted": 70,
       "pruned": 18
     },
     "errors": []
@@ -401,32 +401,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] rolando fonseca",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 81.35,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 21.47,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T07:08:03Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] raiders nfl standings",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -505,6 +479,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] rolando fonseca",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 80.86,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 20.97,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T08:49:24Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] premio de consolación",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -528,6 +528,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T18:40:43Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] asociación deportiva san carlos",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 79.52,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 22.27,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T08:49:24Z"
     },
     {
       "source": "rss",
@@ -636,32 +662,6 @@
     {
       "source": "rss",
       "title": "[Google Trends US] cedrick wilson jr.",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.87,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.73,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T03:56:16Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] why is teslaa inactive",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
       "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
