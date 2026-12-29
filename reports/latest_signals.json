@@ -1,21 +1,21 @@
 {
   "run": {
-    "started_at": "2026-12-29T08:49:20Z",
-    "finished_at": "2026-12-29T08:49:24Z",
+    "started_at": "2026-12-29T09:46:34Z",
+    "finished_at": "2026-12-29T09:46:40Z",
     "fetched_count": 171,
-    "new_count": 20,
+    "new_count": 7,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 4
+      "deferred": 1
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 215,
-      "mean": 37.62,
-      "cycle_mean": 38.68,
+      "samples": 216,
+      "mean": 37.63,
+      "cycle_mean": 38.82,
       "last_drift_at": null
     },
     "keyword_evolution": {
@@ -492,16 +492,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 80.86,
+      "score": 80.58,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 20.97,
+        "recency": 20.69,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T08:49:24Z"
+      "last_seen_at": "2026-12-29T09:46:40Z"
     },
     {
       "source": "rss",
@@ -544,16 +544,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 79.52,
+      "score": 79.23,
       "score_breakdown": {
         "traction": 26.25,
-        "recency": 22.27,
+        "recency": 21.98,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T08:49:24Z"
+      "last_seen_at": "2026-12-29T09:46:40Z"
     },
     {
       "source": "rss",

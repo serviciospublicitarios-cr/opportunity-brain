@@ -1,9 +1,9 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-29T08:49:24Z`
-- **Fetched:** 171 | **New:** 20 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-29T09:46:40Z`
+- **Fetched:** 171 | **New:** 7 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 4 (fatiga)
+- **Alertas guardián:** enviadas 3 · diferidas 1 (fatiga)
 - **Evolución de keywords:** 70 promovidas · 18 podadas · 276 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
@@ -25,9 +25,9 @@
 | **81.3** | `rss` | [[Google Trends US] raiders nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.1** | `rss` | [[Google Trends US] nfl standings cowboys](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **80.9** | `rss` | [[Google Trends CR] cuba](https://trends.google.com/trending/rss?geo=CR) | `32/21/22/6/-0` | — |
-| **80.9** | `rss` | [[Google Trends CR] rolando fonseca](https://trends.google.com/trending/rss?geo=CR) | `29/21/25/6/-0` | — |
+| **80.6** | `rss` | [[Google Trends CR] rolando fonseca](https://trends.google.com/trending/rss?geo=CR) | `29/21/25/6/-0` | — |
 | **80.2** | `rss` | [[Google Trends CR] premio de consolación](https://trends.google.com/trending/rss?geo=CR) | `32/20/22/6/-0` | — |
-| **79.5** | `rss` | [[Google Trends CR] asociación deportiva san carlos](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
+| **79.2** | `rss` | [[Google Trends CR] asociación deportiva san carlos](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] afc playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] titans nfl standings](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
 | **79.0** | `rss` | [[Google Trends CR] huelga de hambre](https://trends.google.com/trending/rss?geo=CR) | `26/22/25/6/-0` | — |
