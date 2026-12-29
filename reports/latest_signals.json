@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-29T12:47:30Z",
-    "finished_at": "2026-12-29T12:47:38Z",
+    "started_at": "2026-12-29T13:54:01Z",
+    "finished_at": "2026-12-29T13:54:06Z",
     "fetched_count": 171,
-    "new_count": 29,
-    "alert_count": 1,
+    "new_count": 30,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 1,
-      "deferred": 0
+      "sent": 4,
+      "deferred": 1
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 219,
-      "mean": 37.64,
-      "cycle_mean": 38.29,
+      "samples": 220,
+      "mean": 37.67,
+      "cycle_mean": 43.96,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 307,
+      "tracked": 371,
       "promoted": 93,
       "pruned": 18
     },
@@ -84,6 +84,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
+    },
+    {
+      "source": "github",
+      "title": "andrew-babo/gflow4ai (1538 stars)",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "published_at": "2026-12-29T09:47:29Z",
+      "metrics": {
+        "stars": 1538,
+        "forks": 36,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "typescript",
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron"
+      ],
+      "score": 88.61,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.61,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T13:54:06Z"
     },
     {
       "source": "rss",
@@ -479,6 +511,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] asociación deportiva san carlos",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 80.64,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 20.75,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T13:54:06Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] premio de consolación",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -632,58 +690,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T01:59:21Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] cedrick wilson jr.",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.87,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.73,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T03:56:16Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] why is teslaa inactive",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.87,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.73,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T03:56:16Z"
     }
   ]
 }
