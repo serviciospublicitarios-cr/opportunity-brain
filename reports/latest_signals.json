@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T21:34:09Z",
-    "finished_at": "2026-12-29T21:34:14Z",
-    "fetched_count": 171,
-    "new_count": 26,
-    "alert_count": 5,
+    "started_at": "2026-12-29T22:28:54Z",
+    "finished_at": "2026-12-29T22:28:59Z",
+    "fetched_count": 170,
+    "new_count": 22,
+    "alert_count": 3,
     "alerts_detail": {
-      "sent": 5,
-      "deferred": 2
+      "sent": 3,
+      "deferred": 1
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 6,
-      "mean": 49.03,
-      "cycle_mean": 50.79,
+      "samples": 7,
+      "mean": 49.26,
+      "cycle_mean": 50.64,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 507,
-      "promoted": 218,
+      "tracked": 511,
+      "promoted": 222,
       "pruned": 19
     },
     "errors": []
@@ -84,6 +84,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "HN points=98, comments=66. For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but sho",
+      "published_at": "2026-12-29T20:50:58Z",
+      "metrics": {
+        "points": 98,
+        "comments": 66
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 89.44,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.44,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T22:28:59Z"
     },
     {
       "source": "hackernews",
@@ -164,14 +189,14 @@
     },
     {
       "source": "github",
-      "title": "R44VC0RP/bleed (184 stars)",
+      "title": "R44VC0RP/bleed (190 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 184,
-        "forks": 9,
-        "open_issues": 1
+        "stars": 190,
+        "forks": 10,
+        "open_issues": 5
       },
       "tags": [
         "github",
@@ -183,25 +208,25 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 86.63,
+      "score": 86.59,
       "score_breakdown": {
-        "traction": 38.88,
-        "recency": 22.75,
+        "traction": 39.12,
+        "recency": 22.47,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T21:34:14Z"
+      "last_seen_at": "2026-12-29T22:28:59Z"
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (2063 stars)",
+      "title": "andrew-babo/gflow4ai (2062 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 2063,
+        "stars": 2062,
         "forks": 40,
         "open_issues": 0
       },
@@ -215,16 +240,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 86.23,
+      "score": 85.96,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 21.23,
+        "recency": 20.96,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T21:34:14Z"
+      "last_seen_at": "2026-12-29T22:28:59Z"
     },
     {
       "source": "rss",
@@ -371,16 +396,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 84.18,
+      "score": 83.87,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 24.29,
+        "recency": 23.99,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T21:34:14Z"
+      "last_seen_at": "2026-12-29T22:28:59Z"
     },
     {
       "source": "rss",
@@ -669,32 +694,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T18:40:43Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] rolando fonseca",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 80.04,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 20.16,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T11:40:26Z"
     }
   ]
 }
