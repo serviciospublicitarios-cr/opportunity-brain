@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-29T03:56:12Z",
-    "finished_at": "2026-12-29T03:56:16Z",
+    "started_at": "2026-12-29T05:46:11Z",
+    "finished_at": "2026-12-29T05:46:16Z",
     "fetched_count": 171,
-    "new_count": 33,
+    "new_count": 36,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 8
+      "deferred": 9
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 212,
+      "samples": 213,
       "mean": 37.61,
-      "cycle_mean": 38.11,
+      "cycle_mean": 38.9,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 273,
+      "tracked": 275,
       "promoted": 59,
       "pruned": 18
     },
@@ -84,6 +84,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] nfl standings lions",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Mon, 28 Dec 2026 20:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 87.25,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.62,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T05:46:16Z"
     },
     {
       "source": "rss",
@@ -320,6 +346,32 @@
       "last_seen_at": "2026-12-28T12:48:57Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends CR] rolando fonseca",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 81.76,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 21.88,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T05:46:16Z"
+    },
+    {
       "source": "hf_model",
       "title": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
@@ -479,32 +531,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] rolando fonseca",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 79.7,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 22.44,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T03:56:16Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] afc playoff picture",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -658,32 +684,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T03:56:16Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] man utd vs nottm forest",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 27 Dec 2026 07:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.85,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.72,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T16:29:08Z"
     }
   ]
 }
