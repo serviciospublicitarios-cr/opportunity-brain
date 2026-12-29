@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-29T18:43:23Z`
-- **Fetched:** 171 | **New:** 25 | **Alerts:** 5
+- **Updated (UTC):** `2026-12-29T19:44:23Z`
+- **Fetched:** 171 | **New:** 32 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 5 · diferidas 3 (fatiga)
-- **Evolución de keywords:** 197 promovidas · 19 podadas · 453 en seguimiento
+- **Alertas guardián:** enviadas 3 · diferidas 2 (fatiga)
+- **Evolución de keywords:** 199 promovidas · 19 podadas · 454 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -13,11 +13,11 @@
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
-| **87.1** | `github` | [andrew-babo/gflow4ai (2061 stars)](https://github.com/andrew-babo/gflow4ai) | `40/22/25/0/-0` | — |
+| **86.8** | `github` | [andrew-babo/gflow4ai (2062 stars)](https://github.com/andrew-babo/gflow4ai) | `40/22/25/0/-0` | — |
+| **86.3** | `github` | [R44VC0RP/bleed (159 stars)](https://github.com/R44VC0RP/bleed) | `38/23/25/0/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
-| **85.4** | `github` | [R44VC0RP/bleed (135 stars)](https://github.com/R44VC0RP/bleed) | `37/24/25/0/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
