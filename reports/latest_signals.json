@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-29T20:37:14Z",
-    "finished_at": "2026-12-29T20:37:21Z",
+    "started_at": "2026-12-29T21:34:09Z",
+    "finished_at": "2026-12-29T21:34:14Z",
     "fetched_count": 171,
-    "new_count": 20,
-    "alert_count": 4,
+    "new_count": 26,
+    "alert_count": 5,
     "alerts_detail": {
-      "sent": 4,
-      "deferred": 3
+      "sent": 5,
+      "deferred": 2
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 5,
-      "mean": 48.68,
-      "cycle_mean": 50.74,
+      "samples": 6,
+      "mean": 49.03,
+      "cycle_mean": 50.79,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 465,
+      "tracked": 507,
       "promoted": 218,
       "pruned": 19
     },
@@ -164,12 +164,44 @@
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (2062 stars)",
+      "title": "R44VC0RP/bleed (184 stars)",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "published_at": "2026-12-29T14:47:44Z",
+      "metrics": {
+        "stars": 184,
+        "forks": 9,
+        "open_issues": 1
+      },
+      "tags": [
+        "github",
+        "unknown",
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor"
+      ],
+      "score": 86.63,
+      "score_breakdown": {
+        "traction": 38.88,
+        "recency": 22.75,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T21:34:14Z"
+    },
+    {
+      "source": "github",
+      "title": "andrew-babo/gflow4ai (2063 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 2062,
+        "stars": 2063,
         "forks": 40,
         "open_issues": 0
       },
@@ -183,48 +215,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 86.51,
+      "score": 86.23,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 21.51,
+        "recency": 21.23,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T20:37:21Z"
-    },
-    {
-      "source": "github",
-      "title": "R44VC0RP/bleed (169 stars)",
-      "url": "https://github.com/R44VC0RP/bleed",
-      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "published_at": "2026-12-29T14:47:44Z",
-      "metrics": {
-        "stars": 169,
-        "forks": 8,
-        "open_issues": 7
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor"
-      ],
-      "score": 86.37,
-      "score_breakdown": {
-        "traction": 38.31,
-        "recency": 23.06,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T20:37:21Z"
+      "last_seen_at": "2026-12-29T21:34:14Z"
     },
     {
       "source": "rss",
@@ -358,6 +358,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] everton - manchester city",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Tue, 29 Dec 2026 11:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 84.18,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 24.29,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T21:34:14Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] cartaginés - lda",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 50000+.",
@@ -433,32 +459,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T12:48:57Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] everton - manchester city",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Tue, 29 Dec 2026 11:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 81.87,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 24.61,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T20:37:21Z"
     },
     {
       "source": "hf_model",
