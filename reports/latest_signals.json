@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T15:42:22Z",
-    "finished_at": "2026-12-29T15:42:27Z",
+    "started_at": "2026-12-29T16:42:34Z",
+    "finished_at": "2026-12-29T16:42:40Z",
     "fetched_count": 171,
-    "new_count": 24,
-    "alert_count": 2,
+    "new_count": 28,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 2,
-      "deferred": 0
+      "sent": 4,
+      "deferred": 1
     },
     "concept_drift": {
       "enabled": true,
-      "detected": true,
+      "detected": false,
       "drift_count": 1,
-      "samples": 0,
-      "mean": 0.0,
-      "cycle_mean": 44.98,
+      "samples": 1,
+      "mean": 46.01,
+      "cycle_mean": 46.01,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 387,
-      "promoted": 155,
+      "tracked": 416,
+      "promoted": 156,
       "pruned": 19
     },
     "errors": []
@@ -87,13 +87,13 @@
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (1869 stars)",
+      "title": "andrew-babo/gflow4ai (2055 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 1869,
-        "forks": 36,
+        "stars": 2055,
+        "forks": 38,
         "open_issues": 0
       },
       "tags": [
@@ -106,16 +106,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 88.03,
+      "score": 87.71,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 23.03,
+        "recency": 22.71,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T15:42:27Z"
+      "last_seen_at": "2026-12-29T16:42:40Z"
     },
     {
       "source": "rss",
@@ -324,6 +324,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
+    },
+    {
+      "source": "github",
+      "title": "R44VC0RP/bleed (85 stars)",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "published_at": "2026-12-29T14:47:44Z",
+      "metrics": {
+        "stars": 85,
+        "forks": 3,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "javascript",
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor"
+      ],
+      "score": 83.1,
+      "score_breakdown": {
+        "traction": 33.75,
+        "recency": 24.34,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T16:42:40Z"
     },
     {
       "source": "rss",
@@ -537,32 +569,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] asociación deportiva san carlos",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Mon, 28 Dec 2026 16:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 80.13,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 20.24,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T15:42:27Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] rolando fonseca",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -586,6 +592,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T11:40:26Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] asociación deportiva san carlos",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 79.85,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 19.96,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T16:42:40Z"
     },
     {
       "source": "rss",
@@ -664,32 +696,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T10:28:16Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] jakobi meyers",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Sun, 27 Dec 2026 17:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 78.96,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.83,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T01:59:21Z"
     }
   ]
 }
