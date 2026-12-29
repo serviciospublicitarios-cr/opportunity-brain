@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-29T13:54:01Z",
-    "finished_at": "2026-12-29T13:54:06Z",
+    "started_at": "2026-12-29T14:43:25Z",
+    "finished_at": "2026-12-29T14:43:32Z",
     "fetched_count": 171,
-    "new_count": 30,
-    "alert_count": 4,
+    "new_count": 23,
+    "alert_count": 2,
     "alerts_detail": {
-      "sent": 4,
-      "deferred": 1
+      "sent": 2,
+      "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 220,
-      "mean": 37.67,
-      "cycle_mean": 43.96,
+      "samples": 221,
+      "mean": 37.7,
+      "cycle_mean": 44.63,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 371,
-      "promoted": 93,
+      "tracked": 372,
+      "promoted": 95,
       "pruned": 18
     },
     "errors": []
@@ -87,12 +87,12 @@
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (1538 stars)",
+      "title": "andrew-babo/gflow4ai (1695 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 1538,
+        "stars": 1695,
         "forks": 36,
         "open_issues": 0
       },
@@ -106,16 +106,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 88.61,
+      "score": 88.34,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 23.61,
+        "recency": 23.34,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T13:54:06Z"
+      "last_seen_at": "2026-12-29T14:43:32Z"
     },
     {
       "source": "rss",
@@ -524,16 +524,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 80.64,
+      "score": 80.4,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 20.75,
+        "recency": 20.52,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T13:54:06Z"
+      "last_seen_at": "2026-12-29T14:43:32Z"
     },
     {
       "source": "rss",

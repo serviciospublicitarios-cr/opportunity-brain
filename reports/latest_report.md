@@ -1,16 +1,16 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-29T13:54:06Z`
-- **Fetched:** 171 | **New:** 30 | **Alerts:** 4
+- **Updated (UTC):** `2026-12-29T14:43:32Z`
+- **Fetched:** 171 | **New:** 23 | **Alerts:** 2
 - **Errors:** 0
-- **Alertas guardián:** enviadas 4 · diferidas 1 (fatiga)
-- **Evolución de keywords:** 93 promovidas · 18 podadas · 371 en seguimiento
+- **Alertas guardián:** enviadas 2 · diferidas 0 (fatiga)
+- **Evolución de keywords:** 95 promovidas · 18 podadas · 372 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
 | **98.4** | `github` | [example/sinpe-invoice-ocr-mcp (142 stars)](https://github.com/example/sinpe-invoice-ocr-mcp) | `38/25/25/10/-0` | — |
 | **90.0** | `hackernews` | [Show HN: Local-first privacy firewall for AI agents reading email and calendar](https://news.ycombinator.com/item?id=999999) | `40/25/25/0/-0` | — |
-| **88.6** | `github` | [andrew-babo/gflow4ai (1538 stars)](https://github.com/andrew-babo/gflow4ai) | `40/24/25/0/-0` | — |
+| **88.3** | `github` | [andrew-babo/gflow4ai (1695 stars)](https://github.com/andrew-babo/gflow4ai) | `40/23/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
@@ -26,7 +26,7 @@
 | **81.3** | `rss` | [[Google Trends US] raiders nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.1** | `rss` | [[Google Trends US] nfl standings cowboys](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **80.9** | `rss` | [[Google Trends CR] cuba](https://trends.google.com/trending/rss?geo=CR) | `32/21/22/6/-0` | — |
-| **80.6** | `rss` | [[Google Trends CR] asociación deportiva san carlos](https://trends.google.com/trending/rss?geo=CR) | `29/21/25/6/-0` | — |
+| **80.4** | `rss` | [[Google Trends CR] asociación deportiva san carlos](https://trends.google.com/trending/rss?geo=CR) | `29/21/25/6/-0` | — |
 | **80.2** | `rss` | [[Google Trends CR] premio de consolación](https://trends.google.com/trending/rss?geo=CR) | `32/20/22/6/-0` | — |
 | **80.0** | `rss` | [[Google Trends CR] rolando fonseca](https://trends.google.com/trending/rss?geo=CR) | `29/20/25/6/-0` | — |
 | **79.0** | `rss` | [[Google Trends US] afc playoff picture](https://trends.google.com/trending/rss?geo=US) | `38/25/16/0/-0` | — |
