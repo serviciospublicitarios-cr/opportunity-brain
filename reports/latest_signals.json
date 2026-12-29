@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-29T10:45:01Z",
-    "finished_at": "2026-12-29T10:45:15Z",
+    "started_at": "2026-12-29T11:40:20Z",
+    "finished_at": "2026-12-29T11:40:26Z",
     "fetched_count": 171,
-    "new_count": 13,
-    "alert_count": 3,
+    "new_count": 25,
+    "alert_count": 1,
     "alerts_detail": {
-      "sent": 3,
+      "sent": 1,
       "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 0,
-      "samples": 217,
+      "samples": 218,
       "mean": 37.64,
-      "cycle_mean": 38.94,
+      "cycle_mean": 38.59,
       "last_drift_at": null
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 304,
+      "tracked": 306,
       "promoted": 70,
       "pruned": 18
     },
@@ -479,32 +479,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] rolando fonseca",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 80.3,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 20.41,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T10:45:15Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] premio de consolación",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -528,6 +502,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T18:40:43Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] rolando fonseca",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Mon, 28 Dec 2026 12:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 80.04,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 20.16,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-29T11:40:26Z"
     },
     {
       "source": "rss",
@@ -635,33 +635,33 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] asociación deportiva san carlos",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Mon, 28 Dec 2026 16:30:00 -0800",
+      "title": "[Google Trends US] cedrick wilson jr.",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
       "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
+        "approx_traffic": 20000,
+        "geo": "US"
       },
       "tags": [
         "rss",
-        "google_trends_cr",
-        "cr"
+        "google_trends_us",
+        "us"
       ],
-      "score": 78.93,
+      "score": 78.87,
       "score_breakdown": {
-        "traction": 26.25,
-        "recency": 21.68,
-        "commercial": 25.0,
-        "local_boost": 6.0,
+        "traction": 37.63,
+        "recency": 24.73,
+        "commercial": 16.5,
+        "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-29T10:45:15Z"
+      "last_seen_at": "2026-12-29T03:56:16Z"
     },
     {
       "source": "rss",
-      "title": "[Google Trends US] cedrick wilson jr.",
+      "title": "[Google Trends US] why is teslaa inactive",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
       "published_at": "Mon, 28 Dec 2026 19:10:00 -0800",
