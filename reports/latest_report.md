@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-30T07:59:37Z`
-- **Fetched:** 171 | **New:** 14 | **Alerts:** 1
+- **Updated (UTC):** `2026-12-30T08:53:55Z`
+- **Fetched:** 171 | **New:** 8 | **Alerts:** 1
 - **Errors:** 0
 - **Alertas guardián:** enviadas 1 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 349 promovidas · 19 podadas · 651 en seguimiento
+- **Evolución de keywords:** 354 promovidas · 19 podadas · 659 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -16,20 +16,20 @@
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
-| **85.8** | `rss` | [[Google Trends CR] instituto meteorológico nacional](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
+| **85.5** | `rss` | [[Google Trends CR] instituto meteorológico nacional](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
-| **84.7** | `github` | [R44VC0RP/bleed (296 stars)](https://github.com/R44VC0RP/bleed) | `40/20/25/0/-0` | — |
+| **84.4** | `github` | [R44VC0RP/bleed (304 stars)](https://github.com/R44VC0RP/bleed) | `40/19/25/0/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
-| **83.4** | `github` | [andrew-babo/gflow4ai (2101 stars)](https://github.com/andrew-babo/gflow4ai) | `40/18/25/0/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
+| **83.1** | `github` | [andrew-babo/gflow4ai (2111 stars)](https://github.com/andrew-babo/gflow4ai) | `40/18/25/0/-0` | — |
 | **82.0** | `rss` | [[Google Trends US] is amon ra st brown playing tonight](https://trends.google.com/trending/rss?geo=US) | `32/25/25/0/-0` | — |
 | **81.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `32/22/22/6/-0` | — |
 | **81.9** | `rss` | [[Google Trends US] lakers standings](https://trends.google.com/trending/rss?geo=US) | `35/25/22/0/-0` | — |
+| **81.5** | `github` | [Keven-Crick/hardwire (189 stars)](https://github.com/Keven-Crick/hardwire) | `39/17/25/0/-0` | — |
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
-| **81.4** | `github` | [Keven-Crick/hardwire (179 stars)](https://github.com/Keven-Crick/hardwire) | `39/17/25/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] patriots playoff chances](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] anthony davis](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] draymond green](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
