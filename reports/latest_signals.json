@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-30T14:45:28Z",
-    "finished_at": "2026-12-30T14:45:37Z",
+    "started_at": "2026-12-30T15:42:49Z",
+    "finished_at": "2026-12-30T15:42:55Z",
     "fetched_count": 171,
-    "new_count": 28,
+    "new_count": 29,
     "alert_count": 4,
     "alerts_detail": {
       "sent": 4,
@@ -13,15 +13,15 @@
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 23,
-      "mean": 50.58,
-      "cycle_mean": 50.83,
+      "samples": 24,
+      "mean": 50.62,
+      "cycle_mean": 51.41,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 692,
-      "promoted": 367,
+      "tracked": 715,
+      "promoted": 369,
       "pruned": 19
     },
     "errors": []
@@ -409,16 +409,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 83.78,
+      "score": 83.51,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 20.41,
+        "recency": 20.14,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T14:45:37Z"
+      "last_seen_at": "2026-12-30T15:42:55Z"
     },
     {
       "source": "rss",
@@ -448,14 +448,14 @@
     },
     {
       "source": "github",
-      "title": "R44VC0RP/bleed (335 stars)",
+      "title": "R44VC0RP/bleed (344 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 335,
-        "forks": 23,
-        "open_issues": 5
+        "stars": 344,
+        "forks": 27,
+        "open_issues": 6
       },
       "tags": [
         "github",
@@ -467,16 +467,16 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 82.92,
+      "score": 82.69,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 17.92,
+        "recency": 17.69,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T14:45:37Z"
+      "last_seen_at": "2026-12-30T15:42:55Z"
     },
     {
       "source": "rss",
@@ -564,7 +564,7 @@
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
         "stars": 2118,
-        "forks": 57,
+        "forks": 58,
         "open_issues": 0
       },
       "tags": [
@@ -577,16 +577,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 81.72,
+      "score": 81.5,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 16.72,
+        "recency": 16.5,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T14:45:37Z"
+      "last_seen_at": "2026-12-30T15:42:55Z"
     },
     {
       "source": "hf_model",
