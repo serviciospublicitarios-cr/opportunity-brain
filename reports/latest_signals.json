@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T19:44:17Z",
-    "finished_at": "2026-12-30T19:44:22Z",
+    "started_at": "2026-12-30T20:37:33Z",
+    "finished_at": "2026-12-30T20:37:40Z",
     "fetched_count": 171,
     "new_count": 30,
     "alert_count": 5,
     "alerts_detail": {
       "sent": 5,
-      "deferred": 6
+      "deferred": 8
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 28,
-      "mean": 50.73,
-      "cycle_mean": 51.66,
+      "samples": 29,
+      "mean": 50.78,
+      "cycle_mean": 52.15,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 840,
-      "promoted": 381,
+      "tracked": 889,
+      "promoted": 409,
       "pruned": 19
     },
     "errors": []
@@ -87,6 +87,31 @@
     },
     {
       "source": "hackernews",
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "summary": "HN points=99, comments=77. One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I&#x27;ve been playing around with these to investigate my ancestors and learn more about my heritage. To no one&#x27;s surprise, the new &quot;safeguards&quot; have",
+      "published_at": "2026-12-30T19:13:52Z",
+      "metrics": {
+        "points": 99,
+        "comments": 77
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 89.52,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.52,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T20:37:40Z"
+    },
+    {
+      "source": "hackernews",
       "title": "Ask HN: Best short but information dense books?",
       "url": "https://news.ycombinator.com/item?id=51109767",
       "summary": "HN points=98, comments=66. For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but sho",
@@ -134,31 +159,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T18:43:23Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Claude 5.6 now bans genealogical research",
-      "url": "https://imgur.com/a/3YQon9a",
-      "summary": "HN points=70, comments=27. One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I&#x27;ve been playing around with these to investigate my ancestors and learn more about my heritage. To no one&#x27;s surprise, the new &quot;safeguards&quot; have",
-      "published_at": "2026-12-30T19:13:52Z",
-      "metrics": {
-        "points": 70,
-        "comments": 27
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 87.91,
-      "score_breakdown": {
-        "traction": 38.08,
-        "recency": 24.82,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T19:44:22Z"
     },
     {
       "source": "rss",
@@ -421,6 +421,32 @@
       "last_seen_at": "2026-12-28T16:43:46Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - sunderland afc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 84.21,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 24.33,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T20:37:40Z"
+    },
+    {
       "source": "hackernews",
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
@@ -470,6 +496,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "AI is going to kill us all",
+      "url": "https://news.ycombinator.com/item?id=51123267",
+      "summary": "HN points=12, comments=30. I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging from Anthropic, Meta and others gets amplified by the media, w",
+      "published_at": "2026-12-30T19:44:03Z",
+      "metrics": {
+        "points": 12,
+        "comments": 30
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 83.1,
+      "score_breakdown": {
+        "traction": 33.41,
+        "recency": 24.69,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T20:37:40Z"
     },
     {
       "source": "rss",
@@ -525,32 +576,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] manchester united - sunderland afc",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 1000+.",
-      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 1000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 81.88,
-      "score_breakdown": {
-        "traction": 26.25,
-        "recency": 24.63,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T19:44:22Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] gordo navideño",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -603,12 +628,12 @@
     },
     {
       "source": "github",
-      "title": "anomalyco/bleed (390 stars)",
+      "title": "anomalyco/bleed (397 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 390,
+        "stars": 397,
         "forks": 29,
         "open_issues": 7
       },
@@ -622,16 +647,16 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 81.72,
+      "score": 81.52,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 16.72,
+        "recency": 16.52,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T19:44:22Z"
+      "last_seen_at": "2026-12-30T20:37:40Z"
     },
     {
       "source": "hf_model",
@@ -660,32 +685,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] patriots playoff chances",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 100000+.",
-      "published_at": "Sun, 27 Dec 2026 12:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 100000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.4,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.9,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T20:26:52Z"
     }
   ]
 }
