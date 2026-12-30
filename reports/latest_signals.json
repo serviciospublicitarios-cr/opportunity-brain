@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T18:25:14Z",
-    "finished_at": "2026-12-30T18:25:20Z",
+    "started_at": "2026-12-30T18:41:09Z",
+    "finished_at": "2026-12-30T18:41:15Z",
     "fetched_count": 171,
-    "new_count": 36,
+    "new_count": 4,
     "alert_count": 4,
     "alerts_detail": {
       "sent": 4,
-      "deferred": 3
+      "deferred": 1
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 26,
-      "mean": 50.67,
-      "cycle_mean": 51.31,
+      "samples": 27,
+      "mean": 50.7,
+      "cycle_mean": 51.45,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 757,
-      "promoted": 373,
+      "tracked": 802,
+      "promoted": 376,
       "pruned": 19
     },
     "errors": []
@@ -435,26 +435,26 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 82.77,
+      "score": 82.7,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 19.4,
+        "recency": 19.33,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T18:25:20Z"
+      "last_seen_at": "2026-12-30T18:41:15Z"
     },
     {
       "source": "github",
-      "title": "anomalyco/bleed (375 stars)",
+      "title": "anomalyco/bleed (376 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 375,
-        "forks": 27,
+        "stars": 376,
+        "forks": 29,
         "open_issues": 7
       },
       "tags": [
@@ -467,16 +467,16 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 82.03,
+      "score": 81.97,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 17.03,
+        "recency": 16.97,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T18:25:20Z"
+      "last_seen_at": "2026-12-30T18:41:15Z"
     },
     {
       "source": "rss",
