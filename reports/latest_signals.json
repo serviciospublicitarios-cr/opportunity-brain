@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-30T20:37:33Z",
-    "finished_at": "2026-12-30T20:37:40Z",
+    "started_at": "2026-12-30T21:33:17Z",
+    "finished_at": "2026-12-30T21:33:22Z",
     "fetched_count": 171,
-    "new_count": 30,
+    "new_count": 26,
     "alert_count": 5,
     "alerts_detail": {
       "sent": 5,
@@ -13,15 +13,15 @@
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 29,
-      "mean": 50.78,
-      "cycle_mean": 52.15,
+      "samples": 30,
+      "mean": 50.85,
+      "cycle_mean": 52.69,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 889,
-      "promoted": 409,
+      "tracked": 890,
+      "promoted": 420,
       "pruned": 19
     },
     "errors": []
@@ -159,6 +159,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - sunderland afc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 87.38,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 24.02,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T21:33:22Z"
     },
     {
       "source": "rss",
@@ -421,30 +447,29 @@
       "last_seen_at": "2026-12-28T16:43:46Z"
     },
     {
-      "source": "rss",
-      "title": "[Google Trends CR] manchester united - sunderland afc",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "source": "hackernews",
+      "title": "AI is going to kill us all",
+      "url": "https://news.ycombinator.com/item?id=51123267",
+      "summary": "HN points=15, comments=36. I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging from Anthropic, Meta and others gets amplified by the media, w",
+      "published_at": "2026-12-30T19:44:03Z",
       "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
+        "points": 15,
+        "comments": 36
       },
       "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
+        "hackernews",
+        "agent"
       ],
-      "score": 84.21,
+      "score": 84.08,
       "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.33,
+        "traction": 34.7,
+        "recency": 24.38,
         "commercial": 25.0,
-        "local_boost": 6.0,
+        "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T20:37:40Z"
+      "last_seen_at": "2026-12-30T21:33:22Z"
     },
     {
       "source": "hackernews",
@@ -496,31 +521,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "AI is going to kill us all",
-      "url": "https://news.ycombinator.com/item?id=51123267",
-      "summary": "HN points=12, comments=30. I am having trouble understanding the constant fear mongering coming out of the top companies in the segment. During the last several months it has felt almost like a concerted effort to destroy the industry. The doom-and-gloom messaging from Anthropic, Meta and others gets amplified by the media, w",
-      "published_at": "2026-12-30T19:44:03Z",
-      "metrics": {
-        "points": 12,
-        "comments": 30
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 83.1,
-      "score_breakdown": {
-        "traction": 33.41,
-        "recency": 24.69,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T20:37:40Z"
     },
     {
       "source": "rss",
@@ -627,38 +627,6 @@
       "last_seen_at": "2026-12-30T06:54:32Z"
     },
     {
-      "source": "github",
-      "title": "anomalyco/bleed (397 stars)",
-      "url": "https://github.com/R44VC0RP/bleed",
-      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "published_at": "2026-12-29T14:47:44Z",
-      "metrics": {
-        "stars": 397,
-        "forks": 29,
-        "open_issues": 7
-      },
-      "tags": [
-        "github",
-        "unknown",
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor"
-      ],
-      "score": 81.52,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 16.52,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T20:37:40Z"
-    },
-    {
       "source": "hf_model",
       "title": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
@@ -685,6 +653,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] patriots playoff chances",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 100000+.",
+      "published_at": "Sun, 27 Dec 2026 12:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 100000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 81.4,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.9,
+        "commercial": 16.5,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-27T20:26:52Z"
     }
   ]
 }
