@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T04:50:00Z",
-    "finished_at": "2026-12-30T04:50:06Z",
+    "started_at": "2026-12-30T05:46:42Z",
+    "finished_at": "2026-12-30T05:46:47Z",
     "fetched_count": 171,
-    "new_count": 22,
+    "new_count": 19,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 1
+      "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 13,
-      "mean": 50.13,
-      "cycle_mean": 51.29,
+      "samples": 14,
+      "mean": 50.24,
+      "cycle_mean": 51.57,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 620,
-      "promoted": 326,
+      "tracked": 638,
+      "promoted": 329,
       "pruned": 19
     },
     "errors": []
@@ -266,38 +266,6 @@
       "last_seen_at": "2026-12-27T23:26:27Z"
     },
     {
-      "source": "github",
-      "title": "R44VC0RP/bleed (261 stars)",
-      "url": "https://github.com/R44VC0RP/bleed",
-      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "published_at": "2026-12-29T14:47:44Z",
-      "metrics": {
-        "stars": 261,
-        "forks": 19,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "unknown",
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor"
-      ],
-      "score": 85.57,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 20.57,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T04:50:06Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends CR] manchester united - nottingham forest",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -348,6 +316,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T03:56:16Z"
+    },
+    {
+      "source": "github",
+      "title": "R44VC0RP/bleed (273 stars)",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "published_at": "2026-12-29T14:47:44Z",
+      "metrics": {
+        "stars": 273,
+        "forks": 20,
+        "open_issues": 1
+      },
+      "tags": [
+        "github",
+        "unknown",
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor"
+      ],
+      "score": 85.3,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 20.3,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T05:46:47Z"
     },
     {
       "source": "rss",
@@ -403,13 +403,13 @@
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (2073 stars)",
+      "title": "andrew-babo/gflow4ai (2082 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 2073,
-        "forks": 48,
+        "stars": 2082,
+        "forks": 49,
         "open_issues": 0
       },
       "tags": [
@@ -422,42 +422,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 84.19,
+      "score": 83.94,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 19.19,
+        "recency": 18.94,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T04:50:06Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] instituto meteorológico nacional",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Tue, 29 Dec 2026 16:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.32,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.43,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T04:50:06Z"
+      "last_seen_at": "2026-12-30T05:46:47Z"
     },
     {
       "source": "rss",
@@ -484,6 +458,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] instituto meteorológico nacional",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.01,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.13,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T05:46:47Z"
     },
     {
       "source": "rss",
@@ -671,12 +671,12 @@
     },
     {
       "source": "github",
-      "title": "Keven-Crick/hardwire (152 stars)",
+      "title": "Keven-Crick/hardwire (160 stars)",
       "url": "https://github.com/Keven-Crick/hardwire",
       "summary": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
       "published_at": "2026-12-29T05:40:04Z",
       "metrics": {
-        "stars": 152,
+        "stars": 160,
         "forks": 15,
         "open_issues": 0
       },
@@ -690,16 +690,16 @@
         "electronics",
         "embedded"
       ],
-      "score": 81.2,
+      "score": 81.25,
       "score_breakdown": {
-        "traction": 38.08,
-        "recency": 18.12,
+        "traction": 38.37,
+        "recency": 17.89,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T04:50:06Z"
+      "last_seen_at": "2026-12-30T05:46:47Z"
     }
   ]
 }
