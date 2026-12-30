@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T18:41:09Z",
-    "finished_at": "2026-12-30T18:41:15Z",
+    "started_at": "2026-12-30T19:44:17Z",
+    "finished_at": "2026-12-30T19:44:22Z",
     "fetched_count": 171,
-    "new_count": 4,
-    "alert_count": 4,
+    "new_count": 30,
+    "alert_count": 5,
     "alerts_detail": {
-      "sent": 4,
-      "deferred": 1
+      "sent": 5,
+      "deferred": 6
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 27,
-      "mean": 50.7,
-      "cycle_mean": 51.45,
+      "samples": 28,
+      "mean": 50.73,
+      "cycle_mean": 51.66,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 802,
-      "promoted": 376,
+      "tracked": 840,
+      "promoted": 381,
       "pruned": 19
     },
     "errors": []
@@ -136,6 +136,31 @@
       "last_seen_at": "2026-12-29T18:43:23Z"
     },
     {
+      "source": "hackernews",
+      "title": "Claude 5.6 now bans genealogical research",
+      "url": "https://imgur.com/a/3YQon9a",
+      "summary": "HN points=70, comments=27. One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits. I&#x27;ve been playing around with these to investigate my ancestors and learn more about my heritage. To no one&#x27;s surprise, the new &quot;safeguards&quot; have",
+      "published_at": "2026-12-30T19:13:52Z",
+      "metrics": {
+        "points": 70,
+        "comments": 27
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 87.91,
+      "score_breakdown": {
+        "traction": 38.08,
+        "recency": 24.82,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T19:44:22Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends US] nfl standings lions",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -212,6 +237,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] ipswich town vs chelsea",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 50000+.",
+      "published_at": "Wed, 30 Dec 2026 11:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 50000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 86.86,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.86,
+        "commercial": 22.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T19:44:22Z"
     },
     {
       "source": "rss",
@@ -447,38 +498,6 @@
       "last_seen_at": "2026-12-30T18:41:15Z"
     },
     {
-      "source": "github",
-      "title": "anomalyco/bleed (376 stars)",
-      "url": "https://github.com/R44VC0RP/bleed",
-      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "published_at": "2026-12-29T14:47:44Z",
-      "metrics": {
-        "stars": 376,
-        "forks": 29,
-        "open_issues": 7
-      },
-      "tags": [
-        "github",
-        "unknown",
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor"
-      ],
-      "score": 81.97,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 16.97,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T18:41:15Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends US] is amon ra st brown playing tonight",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -503,6 +522,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T21:31:58Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - sunderland afc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 1000+.",
+      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 1000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 81.88,
+      "score_breakdown": {
+        "traction": 26.25,
+        "recency": 24.63,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T19:44:22Z"
     },
     {
       "source": "rss",
@@ -557,6 +602,38 @@
       "last_seen_at": "2026-12-30T06:54:32Z"
     },
     {
+      "source": "github",
+      "title": "anomalyco/bleed (390 stars)",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "published_at": "2026-12-29T14:47:44Z",
+      "metrics": {
+        "stars": 390,
+        "forks": 29,
+        "open_issues": 7
+      },
+      "tags": [
+        "github",
+        "unknown",
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor"
+      ],
+      "score": 81.72,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 16.72,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T19:44:22Z"
+    },
+    {
       "source": "hf_model",
       "title": "ibm-granite/granite-docling-v2-2b",
       "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
@@ -609,84 +686,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T20:26:52Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] anthony davis",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 50000+.",
-      "published_at": "Tue, 22 Dec 2026 18:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 50000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.37,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.87,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T18:43:23Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] draymond green",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 50000+.",
-      "published_at": "Tue, 29 Dec 2026 10:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 50000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.37,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.87,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-29T18:43:23Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] raiders nfl standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 50000+.",
-      "published_at": "Sun, 27 Dec 2026 16:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 50000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.35,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.85,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T00:45:38Z"
     }
   ]
 }
