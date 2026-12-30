@@ -1,9 +1,9 @@
 {
   "run": {
-    "started_at": "2026-12-30T13:52:55Z",
-    "finished_at": "2026-12-30T13:53:08Z",
+    "started_at": "2026-12-30T14:45:28Z",
+    "finished_at": "2026-12-30T14:45:37Z",
     "fetched_count": 171,
-    "new_count": 31,
+    "new_count": 28,
     "alert_count": 4,
     "alerts_detail": {
       "sent": 4,
@@ -13,15 +13,15 @@
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 22,
-      "mean": 50.57,
-      "cycle_mean": 50.98,
+      "samples": 23,
+      "mean": 50.58,
+      "cycle_mean": 50.83,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 686,
-      "promoted": 365,
+      "tracked": 692,
+      "promoted": 367,
       "pruned": 19
     },
     "errors": []
@@ -370,32 +370,6 @@
       "last_seen_at": "2026-12-28T16:43:46Z"
     },
     {
-      "source": "rss",
-      "title": "[Google Trends CR] instituto meteorológico nacional",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Tue, 29 Dec 2026 16:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 84.03,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 20.66,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T13:53:08Z"
-    },
-    {
       "source": "hackernews",
       "title": "Show HN: Websites that closed for the holidays for security reasons",
       "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
@@ -419,6 +393,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T11:37:25Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] instituto meteorológico nacional",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.78,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 20.41,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T14:45:37Z"
     },
     {
       "source": "rss",
@@ -448,12 +448,12 @@
     },
     {
       "source": "github",
-      "title": "R44VC0RP/bleed (334 stars)",
+      "title": "R44VC0RP/bleed (335 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 334,
+        "stars": 335,
         "forks": 23,
         "open_issues": 5
       },
@@ -467,16 +467,16 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 83.14,
+      "score": 82.92,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.14,
+        "recency": 17.92,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T13:53:08Z"
+      "last_seen_at": "2026-12-30T14:45:37Z"
     },
     {
       "source": "rss",
@@ -503,38 +503,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T21:31:58Z"
-    },
-    {
-      "source": "github",
-      "title": "andrew-babo/gflow4ai (2134 stars)",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "published_at": "2026-12-29T09:47:29Z",
-      "metrics": {
-        "stars": 2134,
-        "forks": 57,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "typescript",
-        "ai-agents",
-        "chatgpt",
-        "claude",
-        "cursor",
-        "desktop-app",
-        "electron"
-      ],
-      "score": 81.92,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 16.92,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T13:53:08Z"
     },
     {
       "source": "rss",
@@ -587,6 +555,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T06:54:32Z"
+    },
+    {
+      "source": "github",
+      "title": "andrew-babo/gflow4ai (2118 stars)",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "published_at": "2026-12-29T09:47:29Z",
+      "metrics": {
+        "stars": 2118,
+        "forks": 57,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "typescript",
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron"
+      ],
+      "score": 81.72,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 16.72,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T14:45:37Z"
     },
     {
       "source": "hf_model",
