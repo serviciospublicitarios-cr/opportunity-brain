@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T05:46:42Z",
-    "finished_at": "2026-12-30T05:46:47Z",
+    "started_at": "2026-12-30T06:54:27Z",
+    "finished_at": "2026-12-30T06:54:32Z",
     "fetched_count": 171,
-    "new_count": 19,
-    "alert_count": 3,
+    "new_count": 14,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
+      "sent": 4,
       "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 14,
-      "mean": 50.24,
-      "cycle_mean": 51.57,
+      "samples": 15,
+      "mean": 50.32,
+      "cycle_mean": 51.54,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 638,
-      "promoted": 329,
+      "tracked": 650,
+      "promoted": 332,
       "pruned": 19
     },
     "errors": []
@@ -241,6 +241,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] instituto meteorológico nacional",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Tue, 29 Dec 2026 16:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 86.13,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 22.77,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T06:54:32Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -318,38 +344,6 @@
       "last_seen_at": "2026-12-29T03:56:16Z"
     },
     {
-      "source": "github",
-      "title": "R44VC0RP/bleed (273 stars)",
-      "url": "https://github.com/R44VC0RP/bleed",
-      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "published_at": "2026-12-29T14:47:44Z",
-      "metrics": {
-        "stars": 273,
-        "forks": 20,
-        "open_issues": 1
-      },
-      "tags": [
-        "github",
-        "unknown",
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor"
-      ],
-      "score": 85.3,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 20.3,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T05:46:47Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends CR] crystal palace - arsenal",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -374,6 +368,38 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T03:51:29Z"
+    },
+    {
+      "source": "github",
+      "title": "R44VC0RP/bleed (283 stars)",
+      "url": "https://github.com/R44VC0RP/bleed",
+      "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "published_at": "2026-12-29T14:47:44Z",
+      "metrics": {
+        "stars": 283,
+        "forks": 20,
+        "open_issues": 1
+      },
+      "tags": [
+        "github",
+        "unknown",
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor"
+      ],
+      "score": 84.99,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 19.99,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T06:54:32Z"
     },
     {
       "source": "rss",
@@ -403,13 +429,13 @@
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (2082 stars)",
+      "title": "andrew-babo/gflow4ai (2092 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 2082,
-        "forks": 49,
+        "stars": 2092,
+        "forks": 52,
         "open_issues": 0
       },
       "tags": [
@@ -422,16 +448,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 83.94,
+      "score": 83.64,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.94,
+        "recency": 18.64,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T05:46:47Z"
+      "last_seen_at": "2026-12-30T06:54:32Z"
     },
     {
       "source": "rss",
@@ -458,32 +484,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] instituto meteorológico nacional",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Tue, 29 Dec 2026 16:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.01,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.13,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T05:46:47Z"
     },
     {
       "source": "rss",
@@ -536,6 +536,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T12:48:57Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends US] lakers standings",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Mon, 21 Dec 2026 21:30:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 81.86,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.86,
+        "commercial": 22.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T06:54:32Z"
     },
     {
       "source": "hf_model",
@@ -668,38 +694,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
-    },
-    {
-      "source": "github",
-      "title": "Keven-Crick/hardwire (160 stars)",
-      "url": "https://github.com/Keven-Crick/hardwire",
-      "summary": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
-      "published_at": "2026-12-29T05:40:04Z",
-      "metrics": {
-        "stars": 160,
-        "forks": 15,
-        "open_issues": 0
-      },
-      "tags": [
-        "github",
-        "javascript",
-        "agent-client-protocol",
-        "ai-agent",
-        "arduino",
-        "breadboard",
-        "electronics",
-        "embedded"
-      ],
-      "score": 81.25,
-      "score_breakdown": {
-        "traction": 38.37,
-        "recency": 17.89,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T05:46:47Z"
     }
   ]
 }
