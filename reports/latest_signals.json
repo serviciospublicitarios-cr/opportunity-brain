@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T21:33:17Z",
-    "finished_at": "2026-12-30T21:33:22Z",
+    "started_at": "2026-12-30T22:33:58Z",
+    "finished_at": "2026-12-30T22:34:03Z",
     "fetched_count": 171,
-    "new_count": 26,
-    "alert_count": 5,
+    "new_count": 20,
+    "alert_count": 3,
     "alerts_detail": {
-      "sent": 5,
-      "deferred": 8
+      "sent": 3,
+      "deferred": 7
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 30,
-      "mean": 50.85,
-      "cycle_mean": 52.69,
+      "samples": 31,
+      "mean": 50.91,
+      "cycle_mean": 52.76,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 890,
-      "promoted": 420,
+      "tracked": 894,
+      "promoted": 427,
       "pruned": 19
     },
     "errors": []
@@ -162,32 +162,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] manchester united - sunderland afc",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 87.38,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 24.02,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T21:33:22Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] nfl standings lions",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -263,6 +237,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - sunderland afc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 87.05,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 23.68,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T22:34:03Z"
     },
     {
       "source": "rss",
@@ -498,6 +498,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] fulham - arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.62,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.74,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T22:34:03Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] cartaginés - lda",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 50000+.",
@@ -653,32 +679,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-18T20:33:18Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] patriots playoff chances",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 100000+.",
-      "published_at": "Sun, 27 Dec 2026 12:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 100000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.4,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.9,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T20:26:52Z"
     }
   ]
 }
