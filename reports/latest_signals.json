@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-30T22:33:58Z",
-    "finished_at": "2026-12-30T22:34:03Z",
+    "started_at": "2026-12-30T23:29:26Z",
+    "finished_at": "2026-12-30T23:29:32Z",
     "fetched_count": 171,
-    "new_count": 20,
+    "new_count": 17,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 7
+      "deferred": 9
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 31,
-      "mean": 50.91,
-      "cycle_mean": 52.76,
+      "samples": 32,
+      "mean": 50.97,
+      "cycle_mean": 52.77,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 894,
+      "tracked": 900,
       "promoted": 427,
       "pruned": 19
     },
@@ -240,32 +240,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] manchester united - sunderland afc",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 87.05,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 23.68,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T22:34:03Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] ipswich town vs chelsea",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 50000+.",
@@ -289,6 +263,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T19:44:22Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - sunderland afc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 86.75,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 23.38,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T23:29:32Z"
     },
     {
       "source": "rss",
@@ -498,6 +498,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] aston villa - liverpool",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 11:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.65,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.76,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T23:29:32Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] fulham - arsenal",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -511,16 +537,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 83.62,
+      "score": 83.32,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.74,
+        "recency": 23.43,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T22:34:03Z"
+      "last_seen_at": "2026-12-30T23:29:32Z"
     },
     {
       "source": "rss",
@@ -651,34 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T06:54:32Z"
-    },
-    {
-      "source": "hf_model",
-      "title": "ibm-granite/granite-docling-v2-2b",
-      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-      "summary": "Pipeline: image-text-to-text | Downloads: 45,000 | Likes: 890 | Trending: 92.4",
-      "published_at": "2026-12-18T20:33:18Z",
-      "metrics": {
-        "likes": 890,
-        "downloads": 45000,
-        "trending_score": 92.4
-      },
-      "tags": [
-        "hf_model",
-        "ocr",
-        "pdf",
-        "docling"
-      ],
-      "score": 81.5,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 25.0,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-18T20:33:18Z"
     }
   ]
 }
