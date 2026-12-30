@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T06:54:27Z",
-    "finished_at": "2026-12-30T06:54:32Z",
+    "started_at": "2026-12-30T07:59:30Z",
+    "finished_at": "2026-12-30T07:59:37Z",
     "fetched_count": 171,
     "new_count": 14,
-    "alert_count": 4,
+    "alert_count": 1,
     "alerts_detail": {
-      "sent": 4,
+      "sent": 1,
       "deferred": 0
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 15,
-      "mean": 50.32,
-      "cycle_mean": 51.54,
+      "samples": 16,
+      "mean": 50.37,
+      "cycle_mean": 51.11,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 650,
-      "promoted": 332,
+      "tracked": 651,
+      "promoted": 349,
       "pruned": 19
     },
     "errors": []
@@ -254,16 +254,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 86.13,
+      "score": 85.79,
       "score_breakdown": {
         "traction": 32.37,
-        "recency": 22.77,
+        "recency": 22.42,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T06:54:32Z"
+      "last_seen_at": "2026-12-30T07:59:37Z"
     },
     {
       "source": "rss",
@@ -371,14 +371,14 @@
     },
     {
       "source": "github",
-      "title": "R44VC0RP/bleed (283 stars)",
+      "title": "R44VC0RP/bleed (296 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 283,
+        "stars": 296,
         "forks": 20,
-        "open_issues": 1
+        "open_issues": 3
       },
       "tags": [
         "github",
@@ -390,16 +390,16 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 84.99,
+      "score": 84.69,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 19.99,
+        "recency": 19.69,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T06:54:32Z"
+      "last_seen_at": "2026-12-30T07:59:37Z"
     },
     {
       "source": "rss",
@@ -429,13 +429,13 @@
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (2092 stars)",
+      "title": "andrew-babo/gflow4ai (2101 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 2092,
-        "forks": 52,
+        "stars": 2101,
+        "forks": 53,
         "open_issues": 0
       },
       "tags": [
@@ -448,16 +448,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 83.64,
+      "score": 83.37,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 18.64,
+        "recency": 18.37,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T06:54:32Z"
+      "last_seen_at": "2026-12-30T07:59:37Z"
     },
     {
       "source": "rss",
@@ -592,6 +592,38 @@
       "last_seen_at": "2026-12-18T20:33:18Z"
     },
     {
+      "source": "github",
+      "title": "Keven-Crick/hardwire (179 stars)",
+      "url": "https://github.com/Keven-Crick/hardwire",
+      "summary": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+      "published_at": "2026-12-29T05:40:04Z",
+      "metrics": {
+        "stars": 179,
+        "forks": 16,
+        "open_issues": 0
+      },
+      "tags": [
+        "github",
+        "javascript",
+        "agent-client-protocol",
+        "ai-agent",
+        "arduino",
+        "breadboard",
+        "electronics",
+        "embedded"
+      ],
+      "score": 81.4,
+      "score_breakdown": {
+        "traction": 39.06,
+        "recency": 17.34,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-30T07:59:37Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends US] patriots playoff chances",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -668,32 +700,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T18:43:23Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] raiders nfl standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 50000+.",
-      "published_at": "Sun, 27 Dec 2026 16:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 50000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.35,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.85,
-        "commercial": 16.5,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T00:45:38Z"
     }
   ]
 }
