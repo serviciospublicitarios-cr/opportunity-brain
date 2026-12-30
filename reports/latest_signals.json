@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T01:54:18Z",
-    "finished_at": "2026-12-30T01:54:24Z",
+    "started_at": "2026-12-30T02:44:35Z",
+    "finished_at": "2026-12-30T02:44:44Z",
     "fetched_count": 171,
-    "new_count": 13,
-    "alert_count": 3,
+    "new_count": 12,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 8
+      "sent": 4,
+      "deferred": 6
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 10,
-      "mean": 49.83,
-      "cycle_mean": 51.25,
+      "samples": 11,
+      "mean": 49.94,
+      "cycle_mean": 50.95,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 600,
-      "promoted": 261,
+      "tracked": 617,
+      "promoted": 301,
       "pruned": 19
     },
     "errors": []
@@ -241,14 +241,14 @@
     },
     {
       "source": "github",
-      "title": "R44VC0RP/bleed (233 stars)",
+      "title": "R44VC0RP/bleed (241 stars)",
       "url": "https://github.com/R44VC0RP/bleed",
       "summary": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
       "metrics": {
-        "stars": 233,
+        "stars": 241,
         "forks": 16,
-        "open_issues": 1
+        "open_issues": 0
       },
       "tags": [
         "github",
@@ -260,16 +260,16 @@
         "mcp",
         "photo-editor"
       ],
-      "score": 86.42,
+      "score": 86.18,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 21.42,
+        "recency": 21.18,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T01:54:24Z"
+      "last_seen_at": "2026-12-30T02:44:44Z"
     },
     {
       "source": "rss",
@@ -377,13 +377,13 @@
     },
     {
       "source": "github",
-      "title": "andrew-babo/gflow4ai (2072 stars)",
+      "title": "andrew-babo/gflow4ai (2085 stars)",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
       "metrics": {
-        "stars": 2072,
-        "forks": 44,
+        "stars": 2085,
+        "forks": 46,
         "open_issues": 0
       },
       "tags": [
@@ -396,16 +396,16 @@
         "desktop-app",
         "electron"
       ],
-      "score": 84.99,
+      "score": 84.75,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 19.99,
+        "recency": 19.75,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T01:54:24Z"
+      "last_seen_at": "2026-12-30T02:44:44Z"
     },
     {
       "source": "rss",
