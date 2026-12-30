@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-30T15:42:55Z`
-- **Fetched:** 171 | **New:** 29 | **Alerts:** 4
+- **Updated (UTC):** `2026-12-30T16:39:51Z`
+- **Fetched:** 171 | **New:** 23 | **Alerts:** 4
 - **Errors:** 0
 - **Alertas guardián:** enviadas 4 · diferidas 0 (fatiga)
-- **Evolución de keywords:** 369 promovidas · 19 podadas · 715 en seguimiento
+- **Evolución de keywords:** 371 promovidas · 19 podadas · 740 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -22,14 +22,14 @@
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
 | **83.9** | `hackernews` | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | `34/25/25/0/-0` | — |
-| **83.5** | `rss` | [[Google Trends CR] instituto meteorológico nacional](https://trends.google.com/trending/rss?geo=CR) | `32/20/25/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
-| **82.7** | `github` | [R44VC0RP/bleed (344 stars)](https://github.com/R44VC0RP/bleed) | `40/18/25/0/-0` | — |
+| **83.2** | `rss` | [[Google Trends CR] instituto meteorológico nacional](https://trends.google.com/trending/rss?geo=CR) | `32/20/25/6/-0` | — |
+| **82.5** | `github` | [anomalyco/bleed (353 stars)](https://github.com/R44VC0RP/bleed) | `40/17/25/0/-0` | — |
 | **82.0** | `rss` | [[Google Trends US] is amon ra st brown playing tonight](https://trends.google.com/trending/rss?geo=US) | `32/25/25/0/-0` | — |
 | **81.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `32/22/22/6/-0` | — |
 | **81.9** | `rss` | [[Google Trends US] lakers standings](https://trends.google.com/trending/rss?geo=US) | `35/25/22/0/-0` | — |
-| **81.5** | `github` | [andrew-babo/gflow4ai (2118 stars)](https://github.com/andrew-babo/gflow4ai) | `40/16/25/0/-0` | — |
 | **81.5** | `hf_model` | [ibm-granite/granite-docling-v2-2b](https://huggingface.co/ibm-granite/granite-docling-v2-2b) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] patriots playoff chances](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] anthony davis](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
 | **81.4** | `rss` | [[Google Trends US] draymond green](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
+| **81.3** | `rss` | [[Google Trends US] raiders nfl standings](https://trends.google.com/trending/rss?geo=US) | `40/25/16/0/-0` | — |
