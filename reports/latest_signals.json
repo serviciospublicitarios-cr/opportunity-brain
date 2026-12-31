@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-31T01:52:37Z",
-    "finished_at": "2026-12-31T01:52:42Z",
+    "started_at": "2026-12-31T02:44:18Z",
+    "finished_at": "2026-12-31T02:44:24Z",
     "fetched_count": 171,
-    "new_count": 24,
-    "alert_count": 5,
+    "new_count": 22,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 5,
-      "deferred": 16
+      "sent": 4,
+      "deferred": 18
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 34,
-      "mean": 51.07,
-      "cycle_mean": 52.73,
+      "samples": 35,
+      "mean": 51.11,
+      "cycle_mean": 52.55,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 948,
-      "promoted": 431,
+      "tracked": 958,
+      "promoted": 435,
       "pruned": 19
     },
     "errors": []
@@ -136,6 +136,32 @@
       "last_seen_at": "2026-12-29T22:28:59Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends CR] cartago vs saprissa",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Wed, 30 Dec 2026 12:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 88.82,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 22.82,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T02:44:24Z"
+    },
+    {
       "source": "hackernews",
       "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
       "url": "https://kantiai.com/",
@@ -159,6 +185,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cartaginés - saprissa",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 10000+.",
+      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 10000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 87.46,
+      "score_breakdown": {
+        "traction": 35.0,
+        "recency": 24.46,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T02:44:24Z"
     },
     {
       "source": "rss",
@@ -434,16 +486,16 @@
         "hackernews",
         "mcp"
       ],
-      "score": 84.95,
+      "score": 84.68,
       "score_breakdown": {
         "traction": 37.14,
-        "recency": 22.81,
+        "recency": 22.54,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-31T01:52:42Z"
+      "last_seen_at": "2026-12-31T02:44:24Z"
     },
     {
       "source": "rss",
@@ -523,32 +575,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] posiciones de aston villa contra liverpool fc",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.79,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.91,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T01:52:42Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] aston villa - liverpool",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -572,6 +598,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T23:29:32Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de aston villa contra liverpool fc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.51,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.62,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T02:44:24Z"
     },
     {
       "source": "rss",
@@ -624,58 +676,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-31T01:52:42Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] fulham - arsenal",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 82.93,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.05,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T00:41:43Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] saprissa vs cartago",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 82.93,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.05,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T00:41:43Z"
     }
   ]
 }
