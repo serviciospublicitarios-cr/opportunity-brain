@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-31T05:47:18Z`
-- **Fetched:** 171 | **New:** 13 | **Alerts:** 5
+- **Updated (UTC):** `2026-12-31T06:56:29Z`
+- **Fetched:** 171 | **New:** 14 | **Alerts:** 4
 - **Errors:** 0
-- **Alertas guardián:** enviadas 5 · diferidas 18 (fatiga)
-- **Evolución de keywords:** 459 promovidas · 19 podadas · 1003 en seguimiento
+- **Alertas guardián:** enviadas 4 · diferidas 16 (fatiga)
+- **Evolución de keywords:** 492 promovidas · 19 podadas · 1022 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -12,8 +12,8 @@
 | **90.0** | `hackernews` | [Show HN: Local-first privacy firewall for AI agents reading email and calendar](https://news.ycombinator.com/item?id=999999) | `40/25/25/0/-0` | — |
 | **89.5** | `hackernews` | [Claude 5.6 now bans genealogical research?](https://imgur.com/a/3YQon9a) | `40/25/25/0/-0` | — |
 | **89.4** | `hackernews` | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | `40/24/25/0/-0` | — |
-| **89.1** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/23/22/6/-0` | — |
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
+| **88.7** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/23/22/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
@@ -27,9 +27,9 @@
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
 | **84.3** | `hackernews` | [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing) | `37/22/25/0/-0` | — |
+| **84.3** | `rss` | [[Google Trends US] houston rockets vs golden state warriors](https://trends.google.com/trending/rss?geo=US) | `38/25/22/0/-0` | — |
 | **84.1** | `hackernews` | [AI is going to kill us all](https://news.ycombinator.com/item?id=51123267) | `35/24/25/0/-0` | — |
 | **83.9** | `hackernews` | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | `34/25/25/0/-0` | — |
 | **83.7** | `rss` | [[Google Trends CR] aston villa - liverpool](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
 | **82.9** | `rss` | [[Google Trends CR] fulham - arsenal](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |
-| **82.9** | `rss` | [[Google Trends CR] saprissa vs cartago](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |

@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-31T05:47:12Z",
-    "finished_at": "2026-12-31T05:47:18Z",
+    "started_at": "2026-12-31T06:56:23Z",
+    "finished_at": "2026-12-31T06:56:29Z",
     "fetched_count": 171,
-    "new_count": 13,
-    "alert_count": 5,
+    "new_count": 14,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 5,
-      "deferred": 18
+      "sent": 4,
+      "deferred": 16
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 38,
-      "mean": 51.22,
-      "cycle_mean": 52.29,
+      "samples": 39,
+      "mean": 51.25,
+      "cycle_mean": 52.33,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1003,
-      "promoted": 459,
+      "tracked": 1022,
+      "promoted": 492,
       "pruned": 19
     },
     "errors": []
@@ -137,32 +137,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] cartaginés - saprissa",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 89.08,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 23.45,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T05:47:18Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] cartago vs saprissa",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 10000+.",
@@ -186,6 +160,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-31T02:44:24Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cartaginés - saprissa",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 88.71,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 23.07,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T06:56:29Z"
     },
     {
       "source": "hackernews",
@@ -524,6 +524,32 @@
       "last_seen_at": "2026-12-31T04:49:52Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends US] houston rockets vs golden state warriors",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 30 Dec 2026 22:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 84.31,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.68,
+        "commercial": 22.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T06:56:29Z"
+    },
+    {
       "source": "hackernews",
       "title": "AI is going to kill us all",
       "url": "https://news.ycombinator.com/item?id=51123267",
@@ -628,32 +654,6 @@
     {
       "source": "rss",
       "title": "[Google Trends CR] fulham - arsenal",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 82.93,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.05,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T00:41:43Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] saprissa vs cartago",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
       "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
