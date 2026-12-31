@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-31T00:41:38Z",
-    "finished_at": "2026-12-31T00:41:43Z",
+    "started_at": "2026-12-31T01:52:37Z",
+    "finished_at": "2026-12-31T01:52:42Z",
     "fetched_count": 171,
-    "new_count": 26,
-    "alert_count": 4,
+    "new_count": 24,
+    "alert_count": 5,
     "alerts_detail": {
-      "sent": 4,
-      "deferred": 13
+      "sent": 5,
+      "deferred": 16
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 33,
-      "mean": 51.02,
-      "cycle_mean": 52.72,
+      "samples": 34,
+      "mean": 51.07,
+      "cycle_mean": 52.73,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 923,
-      "promoted": 429,
+      "tracked": 948,
+      "promoted": 431,
       "pruned": 19
     },
     "errors": []
@@ -421,6 +421,31 @@
       "last_seen_at": "2026-12-28T03:51:29Z"
     },
     {
+      "source": "hackernews",
+      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "summary": "HN points=56, comments=27. got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismis",
+      "published_at": "2026-12-30T19:16:35Z",
+      "metrics": {
+        "points": 56,
+        "comments": 27
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 84.95,
+      "score_breakdown": {
+        "traction": 37.14,
+        "recency": 22.81,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T01:52:42Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] premio consolacion 2026",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -445,32 +470,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T16:43:46Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] posiciones de aston villa contra liverpool fc",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 84.19,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 24.31,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T00:41:43Z"
     },
     {
       "source": "hackernews",
@@ -524,6 +523,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] posiciones de aston villa contra liverpool fc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.79,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.91,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T01:52:42Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] aston villa - liverpool",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
@@ -550,32 +575,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] ipswich - chelsea",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 12:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.42,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.53,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T00:41:43Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] cartaginés - lda",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 50000+.",
@@ -599,6 +598,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] ipswich - chelsea",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 12:20:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 83.03,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.15,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T01:52:42Z"
     },
     {
       "source": "rss",
@@ -651,32 +676,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-31T00:41:43Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] instituto meteorológico nacional",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Tue, 29 Dec 2026 16:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 82.7,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 19.33,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T18:41:15Z"
     }
   ]
 }

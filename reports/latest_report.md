@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-31T00:41:43Z`
-- **Fetched:** 171 | **New:** 26 | **Alerts:** 4
+- **Updated (UTC):** `2026-12-31T01:52:42Z`
+- **Fetched:** 171 | **New:** 24 | **Alerts:** 5
 - **Errors:** 0
-- **Alertas guardián:** enviadas 4 · diferidas 13 (fatiga)
-- **Evolución de keywords:** 429 promovidas · 19 podadas · 923 en seguimiento
+- **Alertas guardián:** enviadas 5 · diferidas 16 (fatiga)
+- **Evolución de keywords:** 431 promovidas · 19 podadas · 948 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -23,13 +23,13 @@
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
+| **85.0** | `hackernews` | [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing) | `37/23/25/0/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
-| **84.2** | `rss` | [[Google Trends CR] posiciones de aston villa contra liverpool fc](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
 | **84.1** | `hackernews` | [AI is going to kill us all](https://news.ycombinator.com/item?id=51123267) | `35/24/25/0/-0` | — |
 | **83.9** | `hackernews` | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | `34/25/25/0/-0` | — |
+| **83.8** | `rss` | [[Google Trends CR] posiciones de aston villa contra liverpool fc](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
 | **83.7** | `rss` | [[Google Trends CR] aston villa - liverpool](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
-| **83.4** | `rss` | [[Google Trends CR] ipswich - chelsea](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
+| **83.0** | `rss` | [[Google Trends CR] ipswich - chelsea](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |
 | **82.9** | `rss` | [[Google Trends CR] fulham - arsenal](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |
 | **82.9** | `rss` | [[Google Trends CR] saprissa vs cartago](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |
-| **82.7** | `rss` | [[Google Trends CR] instituto meteorológico nacional](https://trends.google.com/trending/rss?geo=CR) | `32/19/25/6/-0` | — |
