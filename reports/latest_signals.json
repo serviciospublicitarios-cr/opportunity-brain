@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-31T06:56:23Z",
-    "finished_at": "2026-12-31T06:56:29Z",
+    "started_at": "2026-12-31T08:05:13Z",
+    "finished_at": "2026-12-31T08:05:20Z",
     "fetched_count": 171,
-    "new_count": 14,
+    "new_count": 22,
     "alert_count": 4,
     "alerts_detail": {
       "sent": 4,
-      "deferred": 16
+      "deferred": 17
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 39,
-      "mean": 51.25,
-      "cycle_mean": 52.33,
+      "samples": 40,
+      "mean": 51.27,
+      "cycle_mean": 52.2,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1022,
-      "promoted": 492,
+      "tracked": 1025,
+      "promoted": 516,
       "pruned": 19
     },
     "errors": []
@@ -162,32 +162,6 @@
       "last_seen_at": "2026-12-31T02:44:24Z"
     },
     {
-      "source": "rss",
-      "title": "[Google Trends CR] cartaginés - saprissa",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 88.71,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 23.07,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T06:56:29Z"
-    },
-    {
       "source": "hackernews",
       "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
       "url": "https://kantiai.com/",
@@ -211,6 +185,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cartaginés - saprissa",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 88.34,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 22.71,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T08:05:20Z"
     },
     {
       "source": "rss",

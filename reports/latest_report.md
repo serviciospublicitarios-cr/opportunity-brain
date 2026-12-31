@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-31T06:56:29Z`
-- **Fetched:** 171 | **New:** 14 | **Alerts:** 4
+- **Updated (UTC):** `2026-12-31T08:05:20Z`
+- **Fetched:** 171 | **New:** 22 | **Alerts:** 4
 - **Errors:** 0
-- **Alertas guardián:** enviadas 4 · diferidas 16 (fatiga)
-- **Evolución de keywords:** 492 promovidas · 19 podadas · 1022 en seguimiento
+- **Alertas guardián:** enviadas 4 · diferidas 17 (fatiga)
+- **Evolución de keywords:** 516 promovidas · 19 podadas · 1025 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -13,8 +13,8 @@
 | **89.5** | `hackernews` | [Claude 5.6 now bans genealogical research?](https://imgur.com/a/3YQon9a) | `40/25/25/0/-0` | — |
 | **89.4** | `hackernews` | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | `40/24/25/0/-0` | — |
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
-| **88.7** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/23/22/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
+| **88.3** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/23/22/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
