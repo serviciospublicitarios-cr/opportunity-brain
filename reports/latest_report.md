@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-31T04:49:52Z`
-- **Fetched:** 171 | **New:** 16 | **Alerts:** 4
+- **Updated (UTC):** `2026-12-31T05:47:18Z`
+- **Fetched:** 171 | **New:** 13 | **Alerts:** 5
 - **Errors:** 0
-- **Alertas guardián:** enviadas 4 · diferidas 19 (fatiga)
-- **Evolución de keywords:** 455 promovidas · 19 podadas · 996 en seguimiento
+- **Alertas guardián:** enviadas 5 · diferidas 18 (fatiga)
+- **Evolución de keywords:** 459 promovidas · 19 podadas · 1003 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -12,7 +12,7 @@
 | **90.0** | `hackernews` | [Show HN: Local-first privacy firewall for AI agents reading email and calendar](https://news.ycombinator.com/item?id=999999) | `40/25/25/0/-0` | — |
 | **89.5** | `hackernews` | [Claude 5.6 now bans genealogical research?](https://imgur.com/a/3YQon9a) | `40/25/25/0/-0` | — |
 | **89.4** | `hackernews` | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | `40/24/25/0/-0` | — |
-| **89.4** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/24/22/6/-0` | — |
+| **89.1** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/23/22/6/-0` | — |
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
