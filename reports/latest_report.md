@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-30T23:29:32Z`
-- **Fetched:** 171 | **New:** 17 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-31T00:41:43Z`
+- **Fetched:** 171 | **New:** 26 | **Alerts:** 4
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 9 (fatiga)
-- **Evolución de keywords:** 427 promovidas · 19 podadas · 900 en seguimiento
+- **Alertas guardián:** enviadas 4 · diferidas 13 (fatiga)
+- **Evolución de keywords:** 429 promovidas · 19 podadas · 923 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -17,19 +17,19 @@
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **86.9** | `rss` | [[Google Trends US] ipswich town vs chelsea](https://trends.google.com/trending/rss?geo=US) | `40/25/22/0/-0` | — |
-| **86.8** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
+| **86.4** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
+| **84.2** | `rss` | [[Google Trends CR] posiciones de aston villa contra liverpool fc](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
 | **84.1** | `hackernews` | [AI is going to kill us all](https://news.ycombinator.com/item?id=51123267) | `35/24/25/0/-0` | — |
 | **83.9** | `hackernews` | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | `34/25/25/0/-0` | — |
 | **83.7** | `rss` | [[Google Trends CR] aston villa - liverpool](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
-| **83.3** | `rss` | [[Google Trends CR] fulham - arsenal](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |
+| **83.4** | `rss` | [[Google Trends CR] ipswich - chelsea](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
+| **82.9** | `rss` | [[Google Trends CR] fulham - arsenal](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |
+| **82.9** | `rss` | [[Google Trends CR] saprissa vs cartago](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |
 | **82.7** | `rss` | [[Google Trends CR] instituto meteorológico nacional](https://trends.google.com/trending/rss?geo=CR) | `32/19/25/6/-0` | — |
-| **82.0** | `rss` | [[Google Trends US] is amon ra st brown playing tonight](https://trends.google.com/trending/rss?geo=US) | `32/25/25/0/-0` | — |
-| **81.9** | `rss` | [[Google Trends CR] gordo navideño](https://trends.google.com/trending/rss?geo=CR) | `32/22/22/6/-0` | — |
-| **81.9** | `rss` | [[Google Trends US] lakers standings](https://trends.google.com/trending/rss?geo=US) | `35/25/22/0/-0` | — |

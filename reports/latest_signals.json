@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-30T23:29:26Z",
-    "finished_at": "2026-12-30T23:29:32Z",
+    "started_at": "2026-12-31T00:41:38Z",
+    "finished_at": "2026-12-31T00:41:43Z",
     "fetched_count": 171,
-    "new_count": 17,
-    "alert_count": 3,
+    "new_count": 26,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 9
+      "sent": 4,
+      "deferred": 13
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 32,
-      "mean": 50.97,
-      "cycle_mean": 52.77,
+      "samples": 33,
+      "mean": 51.02,
+      "cycle_mean": 52.72,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 900,
-      "promoted": 427,
+      "tracked": 923,
+      "promoted": 429,
       "pruned": 19
     },
     "errors": []
@@ -266,32 +266,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] manchester united - sunderland afc",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 86.75,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 23.38,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T23:29:32Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] everton - manchester city",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -315,6 +289,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T00:42:59Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] manchester united - sunderland afc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 5000+.",
+      "published_at": "Wed, 30 Dec 2026 10:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 5000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 86.36,
+      "score_breakdown": {
+        "traction": 32.37,
+        "recency": 22.99,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T00:41:43Z"
     },
     {
       "source": "rss",
@@ -447,6 +447,32 @@
       "last_seen_at": "2026-12-28T16:43:46Z"
     },
     {
+      "source": "rss",
+      "title": "[Google Trends CR] posiciones de aston villa contra liverpool fc",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 84.19,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 24.31,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T00:41:43Z"
+    },
+    {
       "source": "hackernews",
       "title": "AI is going to kill us all",
       "url": "https://news.ycombinator.com/item?id=51123267",
@@ -524,10 +550,10 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] fulham - arsenal",
+      "title": "[Google Trends CR] ipswich - chelsea",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
+      "published_at": "Wed, 30 Dec 2026 12:20:00 -0800",
       "metrics": {
         "approx_traffic": 2000,
         "geo": "CR"
@@ -537,16 +563,16 @@
         "google_trends_cr",
         "cr"
       ],
-      "score": 83.32,
+      "score": 83.42,
       "score_breakdown": {
         "traction": 28.89,
-        "recency": 23.43,
+        "recency": 23.53,
         "commercial": 25.0,
         "local_boost": 6.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2026-12-30T23:29:32Z"
+      "last_seen_at": "2026-12-31T00:41:43Z"
     },
     {
       "source": "rss",
@@ -576,6 +602,58 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends CR] fulham - arsenal",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 82.93,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.05,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T00:41:43Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] saprissa vs cartago",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 2000+.",
+      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
+      "metrics": {
+        "approx_traffic": 2000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 82.93,
+      "score_breakdown": {
+        "traction": 28.89,
+        "recency": 23.05,
+        "commercial": 25.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T00:41:43Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] instituto meteorológico nacional",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -599,84 +677,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T18:41:15Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] is amon ra st brown playing tonight",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Mon, 28 Dec 2026 12:20:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.95,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 24.59,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T21:31:58Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] gordo navideño",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 5000+.",
-      "published_at": "Sun, 20 Dec 2026 16:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 5000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 81.88,
-      "score_breakdown": {
-        "traction": 32.37,
-        "recency": 21.51,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-28T12:48:57Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] lakers standings",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Mon, 21 Dec 2026 21:30:00 -0800",
-      "metrics": {
-        "approx_traffic": 10000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 81.86,
-      "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.86,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-30T06:54:32Z"
     }
   ]
 }
