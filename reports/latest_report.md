@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-31T22:31:23Z`
-- **Fetched:** 171 | **New:** 14 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-31T23:29:01Z`
+- **Fetched:** 171 | **New:** 14 | **Alerts:** 4
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 9 (fatiga)
-- **Evolución de keywords:** 567 promovidas · 20 podadas · 1148 en seguimiento
+- **Alertas guardián:** enviadas 4 · diferidas 7 (fatiga)
+- **Evolución de keywords:** 568 promovidas · 20 podadas · 1169 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -21,6 +21,7 @@
 | **86.9** | `rss` | [[Google Trends US] ipswich town vs chelsea](https://trends.google.com/trending/rss?geo=US) | `40/25/22/0/-0` | — |
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **86.4** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
+| **86.0** | `hackernews` | [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) | `36/25/25/0/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
@@ -32,4 +33,3 @@
 | **83.9** | `hackernews` | [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/) | `34/25/25/0/-0` | — |
 | **83.7** | `rss` | [[Google Trends CR] aston villa - liverpool](https://trends.google.com/trending/rss?geo=CR) | `29/24/25/6/-0` | — |
 | **83.3** | `rss` | [[Google Trends CR] cartaginés - lda](https://trends.google.com/trending/rss?geo=CR) | `40/21/16/6/-0` | — |
-| **82.9** | `rss` | [[Google Trends CR] fulham - arsenal](https://trends.google.com/trending/rss?geo=CR) | `29/23/25/6/-0` | — |

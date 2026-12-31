@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-31T22:30:31Z",
-    "finished_at": "2026-12-31T22:31:23Z",
+    "started_at": "2026-12-31T23:28:55Z",
+    "finished_at": "2026-12-31T23:29:01Z",
     "fetched_count": 171,
     "new_count": 14,
-    "alert_count": 3,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 9
+      "sent": 4,
+      "deferred": 7
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 54,
-      "mean": 51.6,
-      "cycle_mean": 52.47,
+      "samples": 55,
+      "mean": 51.62,
+      "cycle_mean": 52.7,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1148,
-      "promoted": 567,
+      "tracked": 1169,
+      "promoted": 568,
       "pruned": 20
     },
     "errors": []
@@ -369,6 +369,31 @@
       "last_seen_at": "2026-12-31T00:41:43Z"
     },
     {
+      "source": "hackernews",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "HN points=52, comments=22. Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &",
+      "published_at": "2026-12-31T22:33:02Z",
+      "metrics": {
+        "points": 52,
+        "comments": 22
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 85.97,
+      "score_breakdown": {
+        "traction": 36.3,
+        "recency": 24.68,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T23:29:01Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -650,32 +675,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T14:28:10Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] fulham - arsenal",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 2000+.",
-      "published_at": "Wed, 30 Dec 2026 10:50:00 -0800",
-      "metrics": {
-        "approx_traffic": 2000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 82.93,
-      "score_breakdown": {
-        "traction": 28.89,
-        "recency": 23.05,
-        "commercial": 25.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T00:41:43Z"
     }
   ]
 }
