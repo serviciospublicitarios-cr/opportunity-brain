@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-31T10:44:33Z",
-    "finished_at": "2026-12-31T10:44:40Z",
+    "started_at": "2026-12-31T11:39:24Z",
+    "finished_at": "2026-12-31T11:39:32Z",
     "fetched_count": 171,
-    "new_count": 17,
+    "new_count": 15,
     "alert_count": 3,
     "alerts_detail": {
       "sent": 3,
-      "deferred": 12
+      "deferred": 11
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 42,
-      "mean": 51.31,
-      "cycle_mean": 52.03,
+      "samples": 43,
+      "mean": 51.33,
+      "cycle_mean": 52.13,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1031,
-      "promoted": 522,
+      "tracked": 1034,
+      "promoted": 523,
       "pruned": 19
     },
     "errors": []
@@ -188,32 +188,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] cartaginés - saprissa",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 87.52,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 21.89,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T10:44:40Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends US] nfl standings lions",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "summary": "Traffic: 20000+.",
@@ -237,6 +211,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T05:46:16Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cartaginés - saprissa",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 87.24,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 21.61,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T11:39:32Z"
     },
     {
       "source": "rss",
