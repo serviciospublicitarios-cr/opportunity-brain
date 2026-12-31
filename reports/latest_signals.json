@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2026-12-31T11:39:24Z",
-    "finished_at": "2026-12-31T11:39:32Z",
+    "started_at": "2026-12-31T12:44:42Z",
+    "finished_at": "2026-12-31T12:44:49Z",
     "fetched_count": 171,
-    "new_count": 15,
-    "alert_count": 3,
+    "new_count": 22,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
+      "sent": 4,
       "deferred": 11
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 43,
-      "mean": 51.33,
-      "cycle_mean": 52.13,
+      "samples": 44,
+      "mean": 51.35,
+      "cycle_mean": 52.36,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1034,
+      "tracked": 1047,
       "promoted": 523,
       "pruned": 19
     },
@@ -214,32 +214,6 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends CR] cartaginés - saprissa",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 87.24,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 21.61,
-        "commercial": 22.0,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T11:39:32Z"
-    },
-    {
-      "source": "rss",
       "title": "[Google Trends CR] posiciones de everton fc contra manchester city",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -289,6 +263,32 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
+    },
+    {
+      "source": "rss",
+      "title": "[Google Trends CR] cartaginés - saprissa",
+      "url": "https://trends.google.com/trending/rss?geo=CR",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Wed, 30 Dec 2026 17:10:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "CR"
+      },
+      "tags": [
+        "rss",
+        "google_trends_cr",
+        "cr"
+      ],
+      "score": 86.92,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 21.29,
+        "commercial": 22.0,
+        "local_boost": 6.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2026-12-31T12:44:49Z"
     },
     {
       "source": "rss",

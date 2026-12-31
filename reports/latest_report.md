@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2026-12-31T11:39:32Z`
-- **Fetched:** 171 | **New:** 15 | **Alerts:** 3
+- **Updated (UTC):** `2026-12-31T12:44:49Z`
+- **Fetched:** 171 | **New:** 22 | **Alerts:** 4
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 11 (fatiga)
-- **Evolución de keywords:** 523 promovidas · 19 podadas · 1034 en seguimiento
+- **Alertas guardián:** enviadas 4 · diferidas 11 (fatiga)
+- **Evolución de keywords:** 523 promovidas · 19 podadas · 1047 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -15,9 +15,9 @@
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
-| **87.2** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/22/22/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
+| **86.9** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/21/22/6/-0` | — |
 | **86.9** | `rss` | [[Google Trends US] ipswich town vs chelsea](https://trends.google.com/trending/rss?geo=US) | `40/25/22/0/-0` | — |
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **86.4** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
