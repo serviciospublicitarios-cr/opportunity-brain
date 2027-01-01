@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-01T08:11:20Z",
-    "finished_at": "2027-01-01T08:11:28Z",
+    "started_at": "2027-01-01T09:44:19Z",
+    "finished_at": "2027-01-01T09:44:26Z",
     "fetched_count": 171,
-    "new_count": 15,
-    "alert_count": 3,
+    "new_count": 20,
+    "alert_count": 5,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 13
+      "sent": 5,
+      "deferred": 11
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 1,
-      "mean": 56.48,
-      "cycle_mean": 56.48,
+      "samples": 2,
+      "mean": 56.41,
+      "cycle_mean": 56.33,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1328,
-      "promoted": 682,
+      "tracked": 1346,
+      "promoted": 692,
       "pruned": 20
     },
     "errors": []
