@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-01T15:41:58Z`
-- **Fetched:** 171 | **New:** 21 | **Alerts:** 5
+- **Updated (UTC):** `2027-01-01T16:39:51Z`
+- **Fetched:** 171 | **New:** 28 | **Alerts:** 5
 - **Errors:** 0
 - **Alertas guardián:** enviadas 5 · diferidas 6 (fatiga)
-- **Evolución de keywords:** 758 promovidas · 20 podadas · 1466 en seguimiento
+- **Evolución de keywords:** 778 promovidas · 20 podadas · 1504 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -28,8 +28,8 @@
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
+| **85.1** | `hackernews` | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | `38/25/22/0/-0` | — |
 | **84.8** | `rss` | [[Google Trends US] california new years countdown live](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
 | **84.3** | `hackernews` | [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing) | `37/22/25/0/-0` | — |
 | **84.3** | `rss` | [[Google Trends US] houston rockets vs golden state warriors](https://trends.google.com/trending/rss?geo=US) | `38/25/22/0/-0` | — |
-| **84.1** | `hackernews` | [AI is going to kill us all](https://news.ycombinator.com/item?id=51123267) | `35/24/25/0/-0` | — |
