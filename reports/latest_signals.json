@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-01T20:30:17Z",
-    "finished_at": "2027-01-01T20:30:41Z",
+    "started_at": "2027-01-01T21:28:50Z",
+    "finished_at": "2027-01-01T21:28:59Z",
     "fetched_count": 171,
-    "new_count": 20,
+    "new_count": 25,
     "alert_count": 5,
     "alerts_detail": {
       "sent": 5,
-      "deferred": 8
+      "deferred": 10
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 13,
+      "samples": 14,
       "mean": 56.52,
-      "cycle_mean": 56.8,
+      "cycle_mean": 56.55,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1562,
-      "promoted": 794,
+      "tracked": 1583,
+      "promoted": 808,
       "pruned": 20
     },
     "errors": []
@@ -444,6 +444,31 @@
       "last_seen_at": "2026-12-31T00:41:43Z"
     },
     {
+      "source": "hackernews",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "summary": "HN points=267, comments=3.",
+      "published_at": "2027-01-01T18:32:25Z",
+      "metrics": {
+        "points": 267,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 86.0,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.0,
+        "commercial": 22.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-01T21:28:59Z"
+    },
+    {
       "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -600,6 +625,32 @@
     },
     {
       "source": "rss",
+      "title": "[Google Trends US] spurs vs wizards",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Fri, 1 Jan 2027 13:00:00 -0800",
+      "metrics": {
+        "approx_traffic": 20000,
+        "geo": "US"
+      },
+      "tags": [
+        "rss",
+        "google_trends_us",
+        "us"
+      ],
+      "score": 84.47,
+      "score_breakdown": {
+        "traction": 37.63,
+        "recency": 24.83,
+        "commercial": 22.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-01T21:28:59Z"
+    },
+    {
+      "source": "rss",
       "title": "[Google Trends CR] premio consolacion 2026",
       "url": "https://trends.google.com/trending/rss?geo=CR",
       "summary": "Traffic: 5000+.",
@@ -623,57 +674,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T16:43:46Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
-      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
-      "summary": "HN points=59, comments=28. got tired of apple&#x27;s native screen sharing and I already had a helper app I built for running local ci&#x2F;cd over Tailscale so I added screen sharing to it. For context - I have a few Macs that I originally built strict to run CI on. ssh gets you pretty far until you inevitably need to dismis",
-      "published_at": "2026-12-30T19:16:35Z",
-      "metrics": {
-        "points": 59,
-        "comments": 28
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 84.34,
-      "score_breakdown": {
-        "traction": 37.45,
-        "recency": 21.89,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T04:49:52Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] houston rockets vs golden state warriors",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Wed, 30 Dec 2026 22:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 84.31,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.68,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T06:56:29Z"
     }
   ]
 }

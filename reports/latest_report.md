@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-01T20:30:41Z`
-- **Fetched:** 171 | **New:** 20 | **Alerts:** 5
+- **Updated (UTC):** `2027-01-01T21:28:59Z`
+- **Fetched:** 171 | **New:** 25 | **Alerts:** 5
 - **Errors:** 0
-- **Alertas guardián:** enviadas 5 · diferidas 8 (fatiga)
-- **Evolución de keywords:** 794 promovidas · 20 podadas · 1562 en seguimiento
+- **Alertas guardián:** enviadas 5 · diferidas 10 (fatiga)
+- **Evolución de keywords:** 808 promovidas · 20 podadas · 1583 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -24,12 +24,12 @@
 | **86.9** | `rss` | [[Google Trends US] ipswich town vs chelsea](https://trends.google.com/trending/rss?geo=US) | `40/25/22/0/-0` | — |
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **86.4** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
+| **86.0** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/24/22/0/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.1** | `hackernews` | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | `38/25/22/0/-0` | — |
 | **84.8** | `rss` | [[Google Trends US] california new years countdown live](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
+| **84.5** | `rss` | [[Google Trends US] spurs vs wizards](https://trends.google.com/trending/rss?geo=US) | `38/25/22/0/-0` | — |
 | **84.4** | `rss` | [[Google Trends CR] premio consolacion 2026](https://trends.google.com/trending/rss?geo=CR) | `32/24/22/6/-0` | — |
-| **84.3** | `hackernews` | [Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale](https://strict.ai/blog/peer-to-peer-mac-screen-sharing) | `37/22/25/0/-0` | — |
-| **84.3** | `rss` | [[Google Trends US] houston rockets vs golden state warriors](https://trends.google.com/trending/rss?geo=US) | `38/25/22/0/-0` | — |
