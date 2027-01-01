@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-01T21:28:59Z`
-- **Fetched:** 171 | **New:** 25 | **Alerts:** 5
+- **Updated (UTC):** `2027-01-01T22:29:53Z`
+- **Fetched:** 171 | **New:** 24 | **Alerts:** 5
 - **Errors:** 0
-- **Alertas guardián:** enviadas 5 · diferidas 10 (fatiga)
-- **Evolución de keywords:** 808 promovidas · 20 podadas · 1583 en seguimiento
+- **Alertas guardián:** enviadas 5 · diferidas 13 (fatiga)
+- **Evolución de keywords:** 808 promovidas · 20 podadas · 1602 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -24,8 +24,8 @@
 | **86.9** | `rss` | [[Google Trends US] ipswich town vs chelsea](https://trends.google.com/trending/rss?geo=US) | `40/25/22/0/-0` | — |
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **86.4** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
-| **86.0** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/24/22/0/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
+| **85.7** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/24/22/0/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |

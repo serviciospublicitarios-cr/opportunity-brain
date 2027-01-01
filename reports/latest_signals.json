@@ -1,26 +1,26 @@
 {
   "run": {
-    "started_at": "2027-01-01T21:28:50Z",
-    "finished_at": "2027-01-01T21:28:59Z",
+    "started_at": "2027-01-01T22:29:43Z",
+    "finished_at": "2027-01-01T22:29:53Z",
     "fetched_count": 171,
-    "new_count": 25,
+    "new_count": 24,
     "alert_count": 5,
     "alerts_detail": {
       "sent": 5,
-      "deferred": 10
+      "deferred": 13
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 14,
-      "mean": 56.52,
-      "cycle_mean": 56.55,
+      "samples": 15,
+      "mean": 56.53,
+      "cycle_mean": 56.65,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1583,
+      "tracked": 1602,
       "promoted": 808,
       "pruned": 20
     },
@@ -444,31 +444,6 @@
       "last_seen_at": "2026-12-31T00:41:43Z"
     },
     {
-      "source": "hackernews",
-      "title": "OoOpsie: watch a CPU run code out of order",
-      "url": "https://ooopsie.dev/#program=sum-array",
-      "summary": "HN points=267, comments=3.",
-      "published_at": "2027-01-01T18:32:25Z",
-      "metrics": {
-        "points": 267,
-        "comments": 3
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 86.0,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 24.0,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2027-01-01T21:28:59Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -493,6 +468,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-27T23:26:27Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "summary": "HN points=271, comments=3.",
+      "published_at": "2027-01-01T18:32:25Z",
+      "metrics": {
+        "points": 271,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 85.66,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.66,
+        "commercial": 22.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-01T22:29:53Z"
     },
     {
       "source": "rss",
