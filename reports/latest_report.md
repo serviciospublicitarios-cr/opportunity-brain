@@ -1,10 +1,11 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-01T05:51:34Z`
-- **Fetched:** 171 | **New:** 19 | **Alerts:** 3
+- **Updated (UTC):** `2027-01-01T06:58:22Z`
+- **Fetched:** 171 | **New:** 19 | **Alerts:** 5
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 11 (fatiga)
-- **Evolución de keywords:** 656 promovidas · 20 podadas · 1276 en seguimiento
+- **Alertas guardián:** enviadas 5 · diferidas 14 (fatiga)
+- **⚠️ CONCEPT DRIFT detectado** (#2) — la distribución del mercado cambió (media del ciclo 56.92)
+- **Evolución de keywords:** 680 promovidas · 20 podadas · 1328 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
