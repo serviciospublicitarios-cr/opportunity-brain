@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2026-12-31T23:28:55Z",
-    "finished_at": "2026-12-31T23:29:01Z",
+    "started_at": "2027-01-01T00:45:47Z",
+    "finished_at": "2027-01-01T00:45:56Z",
     "fetched_count": 171,
-    "new_count": 14,
+    "new_count": 22,
     "alert_count": 4,
     "alerts_detail": {
       "sent": 4,
-      "deferred": 7
+      "deferred": 4
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 55,
-      "mean": 51.62,
-      "cycle_mean": 52.7,
+      "samples": 56,
+      "mean": 51.64,
+      "cycle_mean": 52.38,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1169,
-      "promoted": 568,
+      "tracked": 1184,
+      "promoted": 573,
       "pruned": 20
     },
     "errors": []
@@ -134,6 +134,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T22:28:59Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "HN points=174, comments=108. Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &",
+      "published_at": "2026-12-31T22:33:02Z",
+      "metrics": {
+        "points": 174,
+        "comments": 108
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 89.24,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 24.24,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-01T00:45:56Z"
     },
     {
       "source": "rss",
@@ -369,31 +394,6 @@
       "last_seen_at": "2026-12-31T00:41:43Z"
     },
     {
-      "source": "hackernews",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "summary": "HN points=52, comments=22. Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &",
-      "published_at": "2026-12-31T22:33:02Z",
-      "metrics": {
-        "points": 52,
-        "comments": 22
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 85.97,
-      "score_breakdown": {
-        "traction": 36.3,
-        "recency": 24.68,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-31T23:29:01Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends CR] al-nassr - al wasl",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -496,6 +496,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T03:51:29Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "summary": "HN points=30, comments=28. Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that &quot;Claude should be allowed to kill in some circumstances,&quot; and later that &quot;The elite who are in control do not need to b",
+      "published_at": "2026-12-31T23:58:38Z",
+      "metrics": {
+        "points": 30,
+        "comments": 28
+      },
+      "tags": [
+        "hackernews",
+        "show hn"
+      ],
+      "score": 84.81,
+      "score_breakdown": {
+        "traction": 35.08,
+        "recency": 24.73,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-01T00:45:56Z"
     },
     {
       "source": "rss",
@@ -649,32 +674,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T23:29:32Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends CR] cartaginés - lda",
-      "url": "https://trends.google.com/trending/rss?geo=CR",
-      "summary": "Traffic: 50000+.",
-      "published_at": "Sat, 26 Dec 2026 17:10:00 -0800",
-      "metrics": {
-        "approx_traffic": 50000,
-        "geo": "CR"
-      },
-      "tags": [
-        "rss",
-        "google_trends_cr",
-        "cr"
-      ],
-      "score": 83.28,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 20.78,
-        "commercial": 16.5,
-        "local_boost": 6.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2026-12-27T14:28:10Z"
     }
   ]
 }
