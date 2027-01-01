@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-01T01:58:03Z`
-- **Fetched:** 171 | **New:** 18 | **Alerts:** 3
+- **Updated (UTC):** `2027-01-01T02:51:14Z`
+- **Fetched:** 171 | **New:** 14 | **Alerts:** 5
 - **Errors:** 0
-- **Alertas guardián:** enviadas 3 · diferidas 8 (fatiga)
-- **Evolución de keywords:** 596 promovidas · 20 podadas · 1198 en seguimiento
+- **Alertas guardián:** enviadas 5 · diferidas 10 (fatiga)
+- **Evolución de keywords:** 611 promovidas · 20 podadas · 1207 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -12,10 +12,10 @@
 | **90.0** | `hackernews` | [Show HN: Local-first privacy firewall for AI agents reading email and calendar](https://news.ycombinator.com/item?id=999999) | `40/25/25/0/-0` | — |
 | **89.5** | `hackernews` | [Claude 5.6 now bans genealogical research?](https://imgur.com/a/3YQon9a) | `40/25/25/0/-0` | — |
 | **89.4** | `hackernews` | [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) | `40/24/25/0/-0` | — |
-| **89.3** | `hackernews` | [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) | `40/24/25/0/-0` | — |
-| **88.8** | `hackernews` | [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) | `40/24/25/0/-0` | — |
+| **89.0** | `hackernews` | [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) | `40/24/25/0/-0` | — |
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
+| **88.5** | `hackernews` | [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) | `40/24/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |

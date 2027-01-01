@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-01T01:57:55Z",
-    "finished_at": "2027-01-01T01:58:03Z",
+    "started_at": "2027-01-01T02:51:08Z",
+    "finished_at": "2027-01-01T02:51:14Z",
     "fetched_count": 171,
-    "new_count": 18,
-    "alert_count": 3,
+    "new_count": 14,
+    "alert_count": 5,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 8
+      "sent": 5,
+      "deferred": 10
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 57,
-      "mean": 51.66,
-      "cycle_mean": 53.07,
+      "samples": 58,
+      "mean": 51.69,
+      "cycle_mean": 53.25,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1198,
-      "promoted": 596,
+      "tracked": 1207,
+      "promoted": 611,
       "pruned": 20
     },
     "errors": []
@@ -139,51 +139,26 @@
       "source": "hackernews",
       "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
       "url": "https://news.ycombinator.com/item?id=51140488",
-      "summary": "HN points=62, comments=66. Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that &quot;Claude should be allowed to kill in some circumstances,&quot; and later that &quot;The elite who are in control do not need to b",
+      "summary": "HN points=83, comments=95. Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that &quot;Claude should be allowed to kill in some circumstances,&quot; and later that &quot;The elite who are in control do not need to b",
       "published_at": "2026-12-31T23:58:38Z",
       "metrics": {
-        "points": 62,
-        "comments": 66
+        "points": 83,
+        "comments": 95
       },
       "tags": [
         "hackernews",
         "show hn"
       ],
-      "score": 89.32,
+      "score": 89.02,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 24.32,
+        "recency": 24.02,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2027-01-01T01:58:03Z"
-    },
-    {
-      "source": "hackernews",
-      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
-      "summary": "HN points=262, comments=168. Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &",
-      "published_at": "2026-12-31T22:33:02Z",
-      "metrics": {
-        "points": 262,
-        "comments": 168
-      },
-      "tags": [
-        "hackernews",
-        "agent"
-      ],
-      "score": 88.84,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 23.84,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2027-01-01T01:58:03Z"
+      "last_seen_at": "2027-01-01T02:51:14Z"
     },
     {
       "source": "rss",
@@ -235,6 +210,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "HN points=305, comments=221. Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &",
+      "published_at": "2026-12-31T22:33:02Z",
+      "metrics": {
+        "points": 305,
+        "comments": 221
+      },
+      "tags": [
+        "hackernews",
+        "agent"
+      ],
+      "score": 88.55,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 23.55,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-01T02:51:14Z"
     },
     {
       "source": "rss",
