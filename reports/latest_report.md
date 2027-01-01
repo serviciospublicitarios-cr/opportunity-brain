@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-01T22:29:53Z`
-- **Fetched:** 171 | **New:** 24 | **Alerts:** 5
+- **Updated (UTC):** `2027-01-01T23:27:36Z`
+- **Fetched:** 171 | **New:** 19 | **Alerts:** 5
 - **Errors:** 0
-- **Alertas guardián:** enviadas 5 · diferidas 13 (fatiga)
-- **Evolución de keywords:** 808 promovidas · 20 podadas · 1602 en seguimiento
+- **Alertas guardián:** enviadas 5 · diferidas 14 (fatiga)
+- **Evolución de keywords:** 817 promovidas · 20 podadas · 1644 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -25,9 +25,9 @@
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **86.4** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
-| **85.7** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/24/22/0/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
+| **85.3** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/23/22/0/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.1** | `hackernews` | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | `38/25/22/0/-0` | — |
 | **84.8** | `rss` | [[Google Trends US] california new years countdown live](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
