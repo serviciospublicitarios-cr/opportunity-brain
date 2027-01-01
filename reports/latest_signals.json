@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-01T02:51:08Z",
-    "finished_at": "2027-01-01T02:51:14Z",
+    "started_at": "2027-01-01T03:49:43Z",
+    "finished_at": "2027-01-01T03:49:50Z",
     "fetched_count": 171,
-    "new_count": 14,
+    "new_count": 17,
     "alert_count": 5,
     "alerts_detail": {
       "sent": 5,
-      "deferred": 10
+      "deferred": 15
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 1,
-      "samples": 58,
-      "mean": 51.69,
-      "cycle_mean": 53.25,
+      "samples": 59,
+      "mean": 51.72,
+      "cycle_mean": 53.17,
       "last_drift_at": "2026-12-29T15:42:27Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1207,
-      "promoted": 611,
+      "tracked": 1270,
+      "promoted": 623,
       "pruned": 20
     },
     "errors": []
@@ -215,26 +215,26 @@
       "source": "hackernews",
       "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
       "url": "https://news.ycombinator.com/item?id=51139671",
-      "summary": "HN points=305, comments=221. Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &",
+      "summary": "HN points=338, comments=261. Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md &",
       "published_at": "2026-12-31T22:33:02Z",
       "metrics": {
-        "points": 305,
-        "comments": 221
+        "points": 338,
+        "comments": 261
       },
       "tags": [
         "hackernews",
         "agent"
       ],
-      "score": 88.55,
+      "score": 88.23,
       "score_breakdown": {
         "traction": 40.0,
-        "recency": 23.55,
+        "recency": 23.23,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2027-01-01T02:51:14Z"
+      "last_seen_at": "2027-01-01T03:49:50Z"
     },
     {
       "source": "rss",
