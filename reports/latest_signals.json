@@ -1,33 +1,30 @@
 {
   "run": {
-    "started_at": "2027-01-02T10:28:18Z",
-    "finished_at": "2027-01-02T10:28:24Z",
-    "fetched_count": 136,
-    "new_count": 12,
-    "alert_count": 3,
+    "started_at": "2027-01-02T11:26:04Z",
+    "finished_at": "2027-01-02T11:26:13Z",
+    "fetched_count": 171,
+    "new_count": 16,
+    "alert_count": 5,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 5
+      "sent": 5,
+      "deferred": 2
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 27,
-      "mean": 56.43,
-      "cycle_mean": 53.5,
+      "samples": 28,
+      "mean": 56.41,
+      "cycle_mean": 55.95,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1751,
-      "promoted": 928,
+      "tracked": 1752,
+      "promoted": 934,
       "pruned": 20
     },
-    "errors": [
-      "hf_model: HTTP Error 429: Too Many Requests",
-      "hf_space: HTTP Error 429: Too Many Requests"
-    ]
+    "errors": []
   },
   "top_signals": [
     {
@@ -238,6 +235,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-29T18:43:23Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "summary": "HN points=84, comments=29.",
+      "published_at": "2027-01-02T08:15:53Z",
+      "metrics": {
+        "points": 84,
+        "comments": 29
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 87.99,
+      "score_breakdown": {
+        "traction": 39.06,
+        "recency": 23.92,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-02T11:26:13Z"
     },
     {
       "source": "hackernews",
@@ -651,32 +673,6 @@
       },
       "arbitration": null,
       "last_seen_at": "2027-01-01T08:11:28Z"
-    },
-    {
-      "source": "rss",
-      "title": "[Google Trends US] spurs vs wizards",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 20000+.",
-      "published_at": "Fri, 1 Jan 2027 13:00:00 -0800",
-      "metrics": {
-        "approx_traffic": 20000,
-        "geo": "US"
-      },
-      "tags": [
-        "rss",
-        "google_trends_us",
-        "us"
-      ],
-      "score": 84.47,
-      "score_breakdown": {
-        "traction": 37.63,
-        "recency": 24.83,
-        "commercial": 22.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2027-01-01T21:28:59Z"
     }
   ]
 }

@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-02T10:28:24Z`
-- **Fetched:** 136 | **New:** 12 | **Alerts:** 3
-- **Errors:** 2
-- **Alertas guardián:** enviadas 3 · diferidas 5 (fatiga)
-- **Evolución de keywords:** 928 promovidas · 20 podadas · 1751 en seguimiento
+- **Updated (UTC):** `2027-01-02T11:26:13Z`
+- **Fetched:** 171 | **New:** 16 | **Alerts:** 5
+- **Errors:** 0
+- **Alertas guardián:** enviadas 5 · diferidas 2 (fatiga)
+- **Evolución de keywords:** 934 promovidas · 20 podadas · 1752 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -16,6 +16,7 @@
 | **89.0** | `hackernews` | [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) | `40/24/25/0/-0` | — |
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
+| **88.0** | `hackernews` | [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8) | `39/24/25/0/-0` | — |
 | **87.6** | `hackernews` | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) | `40/23/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
@@ -32,9 +33,3 @@
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.1** | `hackernews` | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | `38/25/22/0/-0` | — |
 | **84.8** | `rss` | [[Google Trends US] california new years countdown live](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
-| **84.5** | `rss` | [[Google Trends US] spurs vs wizards](https://trends.google.com/trending/rss?geo=US) | `38/25/22/0/-0` | — |
-
-## Errors / Rate Limits Encountered
-
-- `hf_model: HTTP Error 429: Too Many Requests`
-- `hf_space: HTTP Error 429: Too Many Requests`
