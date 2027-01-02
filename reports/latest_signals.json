@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-02T11:26:04Z",
-    "finished_at": "2027-01-02T11:26:13Z",
+    "started_at": "2027-01-02T12:36:58Z",
+    "finished_at": "2027-01-02T12:37:18Z",
     "fetched_count": 171,
-    "new_count": 16,
-    "alert_count": 5,
+    "new_count": 21,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 5,
+      "sent": 4,
       "deferred": 2
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 28,
-      "mean": 56.41,
-      "cycle_mean": 55.95,
+      "samples": 29,
+      "mean": 56.4,
+      "cycle_mean": 56.21,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1752,
-      "promoted": 934,
+      "tracked": 1755,
+      "promoted": 935,
       "pruned": 20
     },
     "errors": []
@@ -240,26 +240,26 @@
       "source": "hackernews",
       "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
       "url": "https://font.subf.dev/?v=8",
-      "summary": "HN points=84, comments=29.",
+      "summary": "HN points=118, comments=38.",
       "published_at": "2027-01-02T08:15:53Z",
       "metrics": {
-        "points": 84,
-        "comments": 29
+        "points": 118,
+        "comments": 38
       },
       "tags": [
         "hackernews",
         "mcp"
       ],
-      "score": 87.99,
+      "score": 88.53,
       "score_breakdown": {
-        "traction": 39.06,
-        "recency": 23.92,
+        "traction": 40.0,
+        "recency": 23.53,
         "commercial": 25.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2027-01-02T11:26:13Z"
+      "last_seen_at": "2027-01-02T12:37:18Z"
     },
     {
       "source": "hackernews",
