@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-01T23:27:36Z`
-- **Fetched:** 171 | **New:** 19 | **Alerts:** 5
+- **Updated (UTC):** `2027-01-02T00:42:09Z`
+- **Fetched:** 171 | **New:** 22 | **Alerts:** 4
 - **Errors:** 0
-- **Alertas guardián:** enviadas 5 · diferidas 14 (fatiga)
-- **Evolución de keywords:** 817 promovidas · 20 podadas · 1644 en seguimiento
+- **Alertas guardián:** enviadas 4 · diferidas 14 (fatiga)
+- **Evolución de keywords:** 843 promovidas · 20 podadas · 1668 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -16,6 +16,7 @@
 | **89.0** | `hackernews` | [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) | `40/24/25/0/-0` | — |
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
+| **88.0** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/23/25/0/-0` | — |
 | **87.6** | `hackernews` | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) | `40/23/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
@@ -27,7 +28,6 @@
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
-| **85.3** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/23/22/0/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.1** | `hackernews` | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | `38/25/22/0/-0` | — |
 | **84.8** | `rss` | [[Google Trends US] california new years countdown live](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
