@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-02T03:39:51Z",
-    "finished_at": "2027-01-02T03:40:01Z",
+    "started_at": "2027-01-02T04:40:00Z",
+    "finished_at": "2027-01-02T04:40:11Z",
     "fetched_count": 171,
-    "new_count": 10,
-    "alert_count": 3,
+    "new_count": 13,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 14
+      "sent": 4,
+      "deferred": 12
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 20,
-      "mean": 56.58,
-      "cycle_mean": 56.82,
+      "samples": 21,
+      "mean": 56.59,
+      "cycle_mean": 56.72,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1703,
-      "promoted": 909,
+      "tracked": 1717,
+      "promoted": 921,
       "pruned": 20
     },
     "errors": []
@@ -340,31 +340,6 @@
       "last_seen_at": "2026-12-28T00:45:38Z"
     },
     {
-      "source": "hackernews",
-      "title": "OoOpsie: watch a CPU run code out of order",
-      "url": "https://ooopsie.dev/#program=sum-array",
-      "summary": "HN points=274, comments=3.",
-      "published_at": "2027-01-01T18:32:25Z",
-      "metrics": {
-        "points": 274,
-        "comments": 3
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 87.02,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 22.02,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2027-01-02T03:40:01Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends CR] cartaginés - saprissa",
       "url": "https://trends.google.com/trending/rss?geo=CR",
@@ -441,6 +416,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-30T19:44:22Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "summary": "HN points=274, comments=3.",
+      "published_at": "2027-01-01T18:32:25Z",
+      "metrics": {
+        "points": 274,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 86.72,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 21.72,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-02T04:40:11Z"
     },
     {
       "source": "rss",
