@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-02T06:42:41Z`
-- **Fetched:** 171 | **New:** 15 | **Alerts:** 4
+- **Updated (UTC):** `2027-01-02T07:46:42Z`
+- **Fetched:** 171 | **New:** 13 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 4 · diferidas 12 (fatiga)
-- **Evolución de keywords:** 923 promovidas · 20 podadas · 1735 en seguimiento
+- **Alertas guardián:** enviadas 3 · diferidas 12 (fatiga)
+- **Evolución de keywords:** 925 promovidas · 20 podadas · 1741 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -31,5 +31,5 @@
 | **85.4** | `rss` | [[Google Trends CR] washington ortega](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.3** | `rss` | [[Google Trends CR] crystal palace - arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.1** | `hackernews` | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | `38/25/22/0/-0` | — |
-| **84.9** | `rss` | [[Google Trends US] how many episodes in season 3 of p valley](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
 | **84.8** | `rss` | [[Google Trends US] california new years countdown live](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
+| **84.5** | `rss` | [[Google Trends US] how many episodes in season 3 of p valley](https://trends.google.com/trending/rss?geo=US) | `35/24/25/0/-0` | — |
