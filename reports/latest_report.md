@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-02T04:40:11Z`
-- **Fetched:** 171 | **New:** 13 | **Alerts:** 4
+- **Updated (UTC):** `2027-01-02T05:37:04Z`
+- **Fetched:** 171 | **New:** 15 | **Alerts:** 3
 - **Errors:** 0
-- **Alertas guardián:** enviadas 4 · diferidas 12 (fatiga)
-- **Evolución de keywords:** 921 promovidas · 20 podadas · 1717 en seguimiento
+- **Alertas guardián:** enviadas 3 · diferidas 11 (fatiga)
+- **Evolución de keywords:** 922 promovidas · 20 podadas · 1719 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -23,8 +23,8 @@
 | **86.9** | `rss` | [[Google Trends CR] cartaginés - saprissa](https://trends.google.com/trending/rss?geo=CR) | `38/21/22/6/-0` | — |
 | **86.9** | `rss` | [[Google Trends US] times square](https://trends.google.com/trending/rss?geo=US) | `40/25/22/0/-0` | — |
 | **86.9** | `rss` | [[Google Trends US] ipswich town vs chelsea](https://trends.google.com/trending/rss?geo=US) | `40/25/22/0/-0` | — |
-| **86.7** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/22/25/0/-0` | — |
 | **86.6** | `rss` | [[Google Trends CR] everton - manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
+| **86.4** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/21/25/0/-0` | — |
 | **86.4** | `rss` | [[Google Trends CR] manchester united - sunderland afc](https://trends.google.com/trending/rss?geo=CR) | `32/23/25/6/-0` | — |
 | **85.7** | `rss` | [[Google Trends CR] al-nassr - al wasl](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
 | **85.5** | `rss` | [[Google Trends CR] manchester united - nottingham forest](https://trends.google.com/trending/rss?geo=CR) | `32/22/25/6/-0` | — |
