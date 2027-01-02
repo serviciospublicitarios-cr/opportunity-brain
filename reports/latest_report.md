@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-02T09:30:47Z`
-- **Fetched:** 171 | **New:** 17 | **Alerts:** 4
-- **Errors:** 0
-- **Alertas guardián:** enviadas 4 · diferidas 8 (fatiga)
-- **Evolución de keywords:** 926 promovidas · 20 podadas · 1750 en seguimiento
+- **Updated (UTC):** `2027-01-02T10:28:24Z`
+- **Fetched:** 136 | **New:** 12 | **Alerts:** 3
+- **Errors:** 2
+- **Alertas guardián:** enviadas 3 · diferidas 5 (fatiga)
+- **Evolución de keywords:** 928 promovidas · 20 podadas · 1751 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -33,3 +33,8 @@
 | **85.1** | `hackernews` | [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) | `38/25/22/0/-0` | — |
 | **84.8** | `rss` | [[Google Trends US] california new years countdown live](https://trends.google.com/trending/rss?geo=US) | `35/25/25/0/-0` | — |
 | **84.5** | `rss` | [[Google Trends US] spurs vs wizards](https://trends.google.com/trending/rss?geo=US) | `38/25/22/0/-0` | — |
+
+## Errors / Rate Limits Encountered
+
+- `hf_model: HTTP Error 429: Too Many Requests`
+- `hf_space: HTTP Error 429: Too Many Requests`
