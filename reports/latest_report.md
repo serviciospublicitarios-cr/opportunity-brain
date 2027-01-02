@@ -1,10 +1,10 @@
 # Opportunity Brain — Live Intelligence Report
 
-- **Updated (UTC):** `2027-01-02T01:50:26Z`
-- **Fetched:** 171 | **New:** 15 | **Alerts:** 4
+- **Updated (UTC):** `2027-01-02T02:40:48Z`
+- **Fetched:** 171 | **New:** 18 | **Alerts:** 4
 - **Errors:** 0
 - **Alertas guardián:** enviadas 4 · diferidas 14 (fatiga)
-- **Evolución de keywords:** 868 promovidas · 20 podadas · 1684 en seguimiento
+- **Evolución de keywords:** 891 promovidas · 20 podadas · 1697 en seguimiento
 
 | Score | Source | Opportunity / Signal | Breakdown (T/R/C/L/P) | LLM Consensus |
 | :---: | :--- | :--- | :--- | :---: |
@@ -16,8 +16,8 @@
 | **89.0** | `hackernews` | [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) | `40/24/25/0/-0` | — |
 | **88.8** | `rss` | [[Google Trends CR] cartago vs saprissa](https://trends.google.com/trending/rss?geo=CR) | `35/23/25/6/-0` | — |
 | **88.6** | `hackernews` | [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) | `40/24/25/0/-0` | — |
-| **87.6** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/23/25/0/-0` | — |
 | **87.6** | `hackernews` | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) | `40/23/25/0/-0` | — |
+| **87.3** | `hackernews` | [OoOpsie: watch a CPU run code out of order](https://ooopsie.dev/#program=sum-array) | `40/22/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends US] nfl standings lions](https://trends.google.com/trending/rss?geo=US) | `38/25/25/0/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de everton fc contra manchester city](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
 | **87.2** | `rss` | [[Google Trends CR] posiciones de crystal palace contra arsenal](https://trends.google.com/trending/rss?geo=CR) | `32/24/25/6/-0` | — |
