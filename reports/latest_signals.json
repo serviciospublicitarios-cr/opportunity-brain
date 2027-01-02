@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-02T07:46:33Z",
-    "finished_at": "2027-01-02T07:46:42Z",
+    "started_at": "2027-01-02T08:37:08Z",
+    "finished_at": "2027-01-02T08:37:16Z",
     "fetched_count": 171,
-    "new_count": 13,
-    "alert_count": 3,
+    "new_count": 9,
+    "alert_count": 4,
     "alerts_detail": {
-      "sent": 3,
-      "deferred": 12
+      "sent": 4,
+      "deferred": 10
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 24,
-      "mean": 56.58,
-      "cycle_mean": 56.56,
+      "samples": 25,
+      "mean": 56.56,
+      "cycle_mean": 56.23,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1741,
-      "promoted": 925,
+      "tracked": 1744,
+      "promoted": 926,
       "pruned": 20
     },
     "errors": []
@@ -651,12 +651,12 @@
     },
     {
       "source": "rss",
-      "title": "[Google Trends US] how many episodes in season 3 of p valley",
+      "title": "[Google Trends US] spurs vs wizards",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "summary": "Traffic: 10000+.",
-      "published_at": "Fri, 1 Jan 2027 22:20:00 -0800",
+      "summary": "Traffic: 20000+.",
+      "published_at": "Fri, 1 Jan 2027 13:00:00 -0800",
       "metrics": {
-        "approx_traffic": 10000,
+        "approx_traffic": 20000,
         "geo": "US"
       },
       "tags": [
@@ -664,16 +664,16 @@
         "google_trends_us",
         "us"
       ],
-      "score": 84.5,
+      "score": 84.47,
       "score_breakdown": {
-        "traction": 35.0,
-        "recency": 24.5,
-        "commercial": 25.0,
+        "traction": 37.63,
+        "recency": 24.83,
+        "commercial": 22.0,
         "local_boost": 0.0,
         "penalty": -0.0
       },
       "arbitration": null,
-      "last_seen_at": "2027-01-02T07:46:42Z"
+      "last_seen_at": "2027-01-01T21:28:59Z"
     }
   ]
 }
