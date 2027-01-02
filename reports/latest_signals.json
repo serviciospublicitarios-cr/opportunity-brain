@@ -1,27 +1,27 @@
 {
   "run": {
-    "started_at": "2027-01-02T02:40:38Z",
-    "finished_at": "2027-01-02T02:40:48Z",
+    "started_at": "2027-01-02T03:39:51Z",
+    "finished_at": "2027-01-02T03:40:01Z",
     "fetched_count": 171,
-    "new_count": 18,
-    "alert_count": 4,
+    "new_count": 10,
+    "alert_count": 3,
     "alerts_detail": {
-      "sent": 4,
+      "sent": 3,
       "deferred": 14
     },
     "concept_drift": {
       "enabled": true,
       "detected": false,
       "drift_count": 2,
-      "samples": 19,
-      "mean": 56.57,
-      "cycle_mean": 56.81,
+      "samples": 20,
+      "mean": 56.58,
+      "cycle_mean": 56.82,
       "last_drift_at": "2027-01-01T06:58:21Z"
     },
     "keyword_evolution": {
       "enabled": true,
-      "tracked": 1697,
-      "promoted": 891,
+      "tracked": 1703,
+      "promoted": 909,
       "pruned": 20
     },
     "errors": []
@@ -262,31 +262,6 @@
       "last_seen_at": "2027-01-01T05:51:34Z"
     },
     {
-      "source": "hackernews",
-      "title": "OoOpsie: watch a CPU run code out of order",
-      "url": "https://ooopsie.dev/#program=sum-array",
-      "summary": "HN points=274, comments=3.",
-      "published_at": "2027-01-01T18:32:25Z",
-      "metrics": {
-        "points": 274,
-        "comments": 3
-      },
-      "tags": [
-        "hackernews",
-        "mcp"
-      ],
-      "score": 87.33,
-      "score_breakdown": {
-        "traction": 40.0,
-        "recency": 22.33,
-        "commercial": 25.0,
-        "local_boost": 0.0,
-        "penalty": -0.0
-      },
-      "arbitration": null,
-      "last_seen_at": "2027-01-02T02:40:48Z"
-    },
-    {
       "source": "rss",
       "title": "[Google Trends US] nfl standings lions",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -363,6 +338,31 @@
       },
       "arbitration": null,
       "last_seen_at": "2026-12-28T00:45:38Z"
+    },
+    {
+      "source": "hackernews",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev/#program=sum-array",
+      "summary": "HN points=274, comments=3.",
+      "published_at": "2027-01-01T18:32:25Z",
+      "metrics": {
+        "points": 274,
+        "comments": 3
+      },
+      "tags": [
+        "hackernews",
+        "mcp"
+      ],
+      "score": 87.02,
+      "score_breakdown": {
+        "traction": 40.0,
+        "recency": 22.02,
+        "commercial": 25.0,
+        "local_boost": 0.0,
+        "penalty": -0.0
+      },
+      "arbitration": null,
+      "last_seen_at": "2027-01-02T03:40:01Z"
     },
     {
       "source": "rss",
